@@ -9,7 +9,6 @@
 
 ### [جرّب مورِد الآن · Open the live demo](https://khalidabdullah7.github.io/mowred-water-assistant/)
 
-مشروع تدريبي ضمن برنامج «بناء أنظمة وكلاء الذكاء الاصطناعي» في [أكاديمية سدايا · SDAIA Academy](https://github.com/SDAIAAcademy)
 
 [العربية](#العربية) · [English](#english) · [النتائج · Results](#النتائج--results) · [التفاصيل التقنية · Method](METHOD.md)
 
