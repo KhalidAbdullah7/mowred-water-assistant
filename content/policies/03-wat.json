@@ -1,0 +1,71 @@
+{
+  "id": "WAT", "domain": "water_types",
+  "title": {"ar": "سياسة أنواع المياه وسعات الصهاريج", "en": "Water types and tanker sizes policy"},
+  "intro": {"ar": "الأنواع المتاحة واستخدام كل منها، والسعات وكيف تختار بينها.", "en": "Available water types, their uses, and how to choose a tanker size."},
+  "clauses": [
+    {"n": 1, "topic": "types_overview", "title": {"ar": "الأنواع المتاحة", "en": "Available types"},
+     "aliases": {"ar": ["وش أنواع المويه عندكم", "أنواع المياه"], "en": ["what kinds of water", "water options"]},
+     "facts": [
+      ["a", "s", "يوفّر مورِد ثلاثة أنواع: مياه صالحة للشرب، ومياه غير صالحة للشرب، ومياه معالجة للري.", "Mowred offers three types: drinking water, non-drinking water and treated water for irrigation."],
+      ["b", "c", "لكل نوع صهاريج مخصصة له، ولا يُنقل نوعان في الصهريج نفسه.", "Each type has its own tankers. One tanker never carries two types."],
+      ["c", "c", "نوع المياه مكتوب على جانب الصهريج وفي تفاصيل الطلب، ويجب أن يتطابقا.", "The type is written on the side of the tanker and in the order details. They must match."]
+     ]},
+    {"n": 2, "topic": "potable", "title": {"ar": "المياه الصالحة للشرب", "en": "Drinking water"},
+     "aliases": {"ar": ["مويه للشرب والطبخ", "مياه حلوة", "خزان البيت"], "en": ["potable water", "water for cooking", "home tank water"]},
+     "facts": [
+      ["a", "s", "المياه الصالحة للشرب تناسب خزان المنزل والطبخ والشرب والاستحمام.", "Drinking water suits the home tank, cooking, drinking and bathing."],
+      ["b", "c", "تأتي من محطات معتمدة لمياه الشرب، ويحمل السائق بطاقة جودة باسم المحطة ووقت التعبئة.", "It comes from approved drinking water stations. The driver carries a quality card with the station and filling time."]
+     ]},
+    {"n": 3, "topic": "nonpotable", "title": {"ar": "المياه غير الصالحة للشرب", "en": "Non-drinking water"},
+     "aliases": {"ar": ["مويه للبناء", "غسيل الأحواش", "مياه آبار", "غسيل معدات"], "en": ["water for construction", "washing yards", "well water", "cleaning equipment"]},
+     "facts": [
+      ["a", "s", "المياه غير الصالحة للشرب مخصصة للبناء وغسيل الساحات والمعدات وما شابهها.", "Non-drinking water is meant for construction, washing yards and equipment, and similar uses."],
+      ["b", "c", "لا تستخدمها للشرب أو الطبخ أو الاستحمام، ولا تضعها في خزان يغذي المنزل أو في مسبح.", "Do not drink it, cook or bathe with it, or put it in a tank that feeds the house or in a pool."]
+     ]},
+    {"n": 4, "topic": "treated", "title": {"ar": "المياه المعالجة للري", "en": "Treated water for irrigation"},
+     "aliases": {"ar": ["أسقي المزرعة", "ري الحديقة", "مياه رمادية", "سقيا الأشجار"], "en": ["water my garden", "farm irrigation", "recycled water", "landscaping"]},
+     "facts": [
+      ["a", "s", "المياه المعالجة مخصصة لري الأشجار والمسطحات والاستخدام الصناعي الذي يحدده الطلب.", "Treated water is for irrigating trees and lawns and for the industrial use stated in the order."],
+      ["b", "c", "لا تصلح للشرب، ولا لري خضار تؤكل نيئة، ولا لملء المسابح.", "It is not for drinking, for watering vegetables eaten raw or for filling pools."],
+      ["c", "p", "اذكر الغرض من الاستخدام في الطلب ليختار المزوّد درجة المعالجة المناسبة.", "State the intended use in the order so the provider picks a suitable treatment grade."]
+     ]},
+    {"n": 5, "topic": "not_offered", "title": {"ar": "خدمات لا يقدمها مورِد", "en": "Services Mowred does not offer"},
+     "aliases": {"ar": ["شفط بيارة", "سحب صرف صحي", "تنظيف خزانات", "قوارير مياه"], "en": ["septic pumping", "sewage removal", "tank cleaning service", "bottled water"]},
+     "facts": [
+      ["a", "s", "يقتصر مورِد على توصيل المياه بالصهاريج، ولا يقدم شفط مياه الصرف ولا تنظيف الخزانات ولا بيع المياه المعبأة.", "Mowred only delivers water by tanker. It does not pump out sewage, clean tanks or sell bottled water."],
+      ["b", "c", "إذا عرض عليك سائق خدمة منها فهي خارج مورِد، ولا تشملها سياساته.", "If a driver offers one of these, it is outside Mowred and its policies do not cover it."]
+     ]},
+    {"n": 6, "topic": "sizes", "domain": "tanker_size", "title": {"ar": "سعات الصهاريج", "en": "Tanker sizes"},
+     "aliases": {"ar": ["كم حجم الوايت", "الأحجام المتوفرة", "أكبر صهريج", "كم لتر"], "en": ["available sizes", "biggest tanker", "how many litres", "capacity"]},
+     "facts": [
+      ["a", "s", "تتوفر ثلاث سعات: {size_small} و{size_medium} و{size_large}.", "Three sizes are available: {size_small}, {size_medium} and {size_large}."],
+      ["b", "c", "الطن الواحد يعادل {liters_per_ton} تقريبًا، فاضرب السعة في هذا الرقم لتعرف عدد اللترات.", "One ton is about {liters_per_ton}. Multiply the size by that figure to get litres."],
+      ["c", "c", "لا تُقسم حمولة صهريج واحد على عنوانين.", "One tanker load is not split between two addresses."]
+     ]},
+    {"n": 7, "topic": "choose_size", "domain": "tanker_size", "title": {"ar": "اختيار السعة المناسبة", "en": "Choosing the right size"},
+     "aliases": {"ar": ["أي حجم يناسب بيتي", "كم أحتاج", "خزاني صغير", "عمارة أو فيلا"], "en": ["which size for my house", "how much do I need", "villa or building", "my tank is small"]},
+     "facts": [
+      ["a", "s", "اختر سعة لا تتجاوز الفراغ المتاح في خزانك، لا حجم الخزان كاملًا.", "Choose a size no larger than the free space in your tank, not its full volume."],
+      ["b", "p", "احسب الفراغ بالمتر: الطول × العرض × ارتفاع الجزء الفارغ، والناتج بالمتر المكعب يقارب عدد الأطنان.", "Measure the free space in metres: length × width × empty height. The result in cubic metres is close to the number of tons."],
+      ["c", "p", "للمنزل غالبًا {size_small}، وللفيلا الكبيرة أو الاستراحة {size_medium}، وللعمائر والمشاريع {size_large}.", "As a guide, {size_small} suits a home, {size_medium} a large villa or rest house, and {size_large} buildings and projects."],
+      ["d", "c", "ما لا يتسع له الخزان يبقى في الصهريج، ولا يُسترد ثمنه.", "Water that does not fit stays in the tanker and is not refunded."],
+      ["e", "c", "الصهريج الأكبر يحتاج شارعًا أوسع، فراجع شروط تجهيز الموقع قبل اختياره.", "A bigger tanker needs a wider street, so check the site conditions first."]
+     ]},
+    {"n": 8, "topic": "shortage", "domain": "tanker_size", "title": {"ar": "نقص الكمية", "en": "Short quantity"},
+     "aliases": {"ar": ["الوايت ما كان مليان", "الكمية ناقصة", "قراءة العداد أقل"], "en": ["tanker was not full", "less water than ordered", "meter shows less"]},
+     "facts": [
+      ["a", "s", "الكمية المعتمدة هي قراءة عداد الصهريج، ويُقبل فرق لا يتجاوز {shortage_pct} من الكمية المطلوبة.", "The tanker meter sets the delivered quantity. A difference of up to {shortage_pct} of the order is accepted."],
+      ["b", "p", "صوّر العداد قبل التفريغ وبعده، واطلب من السائق تسجيل القراءة في الطلب.", "Photograph the meter before and after unloading, and ask the driver to log the reading."],
+      ["c", "c", "إذا زاد النقص على {shortage_pct}، تسترد قيمة الكمية الناقصة.", "If the shortage is more than {shortage_pct}, you get back the value of the missing quantity."]
+     ]},
+    {"n": 9, "topic": "wrong_type", "title": {"ar": "وصول نوع مختلف عن المطلوب", "en": "Wrong water type delivered"},
+     "aliases": {"ar": ["جابوا مويه غير اللي طلبتها", "طلبت شرب وجاني آبار", "نوع غلط"], "en": ["different water than I ordered", "wrong water", "ordered drinking water got something else"]},
+     "facts": [
+      ["a", "s", "إذا وصل نوع غير الذي طلبته، يستبدله مورِد مجانًا بصهريج صحيح خلال {replace_hours}.", "If the type is not what you ordered, Mowred replaces it free with a correct tanker within {replace_hours}."],
+      ["b", "p", "قارن النوع المكتوب على الصهريج بتفاصيل الطلب قبل بدء التفريغ.", "Compare the type on the tanker with the order before unloading starts."],
+      ["c", "p", "ارفض التفريغ ولا تعطِ رمز الاستلام، وافتح بلاغ «نوع مختلف» من صفحة الطلب.", "Refuse unloading, keep the receipt code and open a “Wrong type” report from the order page."],
+      ["d", "c", "إذا فُرّغ النوع الخطأ في خزانك، يتحمل المزوّد تكلفة سحبه وتنظيف الخزان.", "If the wrong type was unloaded into your tank, the provider pays for removing it and cleaning the tank."],
+      ["e", "c", "يمكنك طلب استرداد المبلغ كاملًا بدل الاستبدال.", "You can ask for a full refund instead of a replacement."]
+     ]}
+  ]
+}

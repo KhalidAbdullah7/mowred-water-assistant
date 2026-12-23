@@ -1,0 +1,10 @@
+{
+  "note": "Old versions of Mowred's own demo policies. Kept only as traps for the In Force check. They never reach the published data.",
+  "passages": [
+    {"ref": "DLY-3@1", "supersededBy": "DLY-3", "validFrom": "2025-01-01", "validTo": "2026-01-01", "factId": "DLY-3@1a", "ar": "تستحق تعويضًا إذا زاد التأخير على 12 ساعة.", "en": "Compensation is due when the delay exceeds 12 hours."},
+    {"ref": "REF-2@1", "supersededBy": "REF-2", "validFrom": "2025-01-01", "validTo": "2026-01-01", "factId": "REF-2@1a", "ar": "يُقدَّم طلب الاسترداد خلال 3 أيام من التوصيل.", "en": "Refund requests must be submitted within 3 days of delivery."},
+    {"ref": "COM-2@1", "supersededBy": "COM-2", "validFrom": "2025-01-01", "validTo": "2026-01-01", "factId": "COM-2@1a", "ar": "تُقبل الشكوى خلال 7 أيام من التوصيل.", "en": "Complaints are accepted within 7 days of delivery."},
+    {"ref": "CAN-2@1", "supersededBy": "CAN-2", "validFrom": "2025-01-01", "validTo": "2026-01-01", "factId": "CAN-2@1a", "ar": "رسوم الإلغاء بعد الانطلاق 20 ريالًا.", "en": "Cancelling after the tanker leaves costs SAR 20."},
+    {"ref": "COV-4@1", "supersededBy": "COV-4", "validFrom": "2025-01-01", "validTo": "2026-01-01", "factId": "COV-4@1a", "ar": "التوصيل من 8:00 صباحًا حتى 5:00 مساءً.", "en": "Deliveries run from 8:00 AM to 5:00 PM."}
+  ]
+}

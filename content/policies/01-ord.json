@@ -1,0 +1,64 @@
+{
+  "id": "ORD", "domain": "ordering",
+  "title": {"ar": "سياسة الطلب والجدولة", "en": "Ordering and scheduling policy"},
+  "intro": {"ar": "كيف يُنشأ طلب الصهريج، ومتى يُعد مؤكدًا، وما المطلوب من العميل قبل الوصول.", "en": "How a tanker order is created, when it is confirmed and what the customer prepares."},
+  "clauses": [
+    {"n": 1, "topic": "order_steps", "title": {"ar": "خطوات الطلب", "en": "Order steps"},
+     "aliases": {"ar": ["أطلب وايت مويه", "طريقة الطلب", "أول مرة أستخدم مورد", "أبغى صهريج"], "en": ["place an order", "book a tanker", "buy water", "first order"]},
+     "facts": [
+      ["a", "s", "يبدأ طلب الصهريج بتحديد موقعك، ويُعد مؤكدًا عند نجاح الدفع وظهور رقم الطلب.", "A tanker order starts with your location and is confirmed once payment succeeds and an order number appears."],
+      ["b", "p", "حدد موقع التوصيل على الخريطة أو اختر عنوانًا محفوظًا.", "Set the delivery point on the map or pick a saved address."],
+      ["c", "p", "اختر نوع المياه، ثم سعة الصهريج: {size_small} أو {size_medium} أو {size_large}.", "Choose the water type, then the tanker size: {size_small}, {size_medium} or {size_large}."],
+      ["d", "p", "قارن عروض المزوّدين حسب التقييم وموعد الوصول، واختر العرض المناسب.", "Compare provider offers by rating and arrival time, then select one."],
+      ["e", "p", "ادفع خلال {pay_window_minutes} ليبدأ المزوّد تجهيز الصهريج.", "Pay within {pay_window_minutes} so the provider starts preparing the tanker."],
+      ["f", "c", "إذا انتهت مهلة الدفع سقط الطلب بلا رسوم، ويمكنك اختيار العرض من جديد.", "If the payment window runs out, the order lapses at no charge and you can pick an offer again."]
+     ]},
+    {"n": 2, "topic": "order_timing", "title": {"ar": "الطلب الفوري والمجدول", "en": "On-demand and scheduled orders"},
+     "aliases": {"ar": ["أحجز موعد", "طلب لبكرة", "جدولة", "أحدد وقت التوصيل"], "en": ["schedule for tomorrow", "book ahead", "pick a time slot", "advance booking"]},
+     "facts": [
+      ["a", "s", "يمكنك طلب صهريج فوري أو حجز موعد قبل التوصيل بمدة تصل إلى {schedule_ahead_days}.", "You can order a tanker right away or book up to {schedule_ahead_days} ahead."],
+      ["b", "p", "للحجز المسبق، اختر «موعد لاحق» ثم اليوم وفترة الوصول المناسبة.", "To book ahead, choose “Later”, then the day and arrival window that suit you."],
+      ["c", "c", "فترة الوصول في الطلب المجدول طولها {slot_hours}، والتزام المزوّد يكون بالفترة كاملة لا بدقيقة محددة.", "A scheduled arrival window lasts {slot_hours}. The provider commits to the window, not to an exact minute."],
+      ["d", "c", "المواعيد المعروضة تكون بين {delivery_start} و{delivery_end}.", "Available slots fall between {delivery_start} and {delivery_end}."]
+     ]},
+    {"n": 3, "topic": "site_prep", "title": {"ar": "تجهيز الموقع قبل الوصول", "en": "Preparing the site"},
+     "aliases": {"ar": ["وش أجهز قبل ما يجي الوايت", "الشارع ضيق", "مدخل البيت", "الخزان بعيد"], "en": ["narrow street", "prepare before the tanker arrives", "hose reach", "access to my tank"]},
+     "facts": [
+      ["a", "s", "جهّز مدخلًا خاليًا بعرض {access_width_m} على الأقل، وخزانًا مفتوحًا يمكن الوصول إليه.", "Keep a clear access at least {access_width_m} wide and an open, reachable tank."],
+      ["b", "p", "تأكد أن فتحة الخزان لا تبعد أكثر من {hose_m} عن موقف الصهريج، فهذا طول الخرطوم.", "Check that the tank opening is within {hose_m} of where the tanker parks. That is the hose length."],
+      ["c", "p", "أبعد السيارات والعوائق، ونبّه السائق إلى أي خطر مثل حفرة أو سلك مكشوف.", "Move cars and obstacles, and warn the driver about hazards such as a pit or an exposed cable."],
+      ["d", "p", "احرص على وجود شخص يستلم ويعطي السائق رمز الاستلام بعد التفريغ.", "Have someone on site to receive the water and give the driver the receipt code after unloading."],
+      ["e", "c", "إذا تعذر دخول الصهريج بسبب الموقع، تُحسب زيارة متعذرة رسومها {late_cancel_fee}.", "If the site stops the tanker from entering, it counts as a missed visit with a {late_cancel_fee} fee."]
+     ]},
+    {"n": 4, "topic": "no_offers", "title": {"ar": "عدم توفر عروض أو صهاريج", "en": "No offers or tankers available"},
+     "aliases": {"ar": ["ما فيه عروض", "ما لقيت صهريج", "الحجم غير متوفر", "كل الوايتات محجوزة"], "en": ["no offers found", "size out of stock", "fully booked", "cannot find a tanker"]},
+     "facts": [
+      ["a", "s", "عدم ظهور عروض يعني أن الصهاريج القريبة محجوزة أو أن السعة المختارة غير متاحة الآن.", "No offers means nearby tankers are booked or the chosen size is not free right now."],
+      ["b", "p", "جرّب سعة أخرى أو فترة وصول مختلفة خلال اليوم نفسه.", "Try another size or a different arrival window on the same day."],
+      ["c", "p", "فعّل «نبهني عند التوفر» ليصلك إشعار عندما يظهر عرض لعنوانك.", "Turn on “Notify me” to hear when an offer opens for your address."],
+      ["d", "c", "لا يُخصم أي مبلغ ما دمت لم تختر عرضًا ولم تكمل الدفع.", "Nothing is charged until you select an offer and complete payment."]
+     ]},
+    {"n": 5, "topic": "contracts", "title": {"ar": "التوريد المنتظم للمنشآت", "en": "Regular supply for businesses"},
+     "aliases": {"ar": ["عقد شهري لشركة", "توريد لمشروع", "مطعم أو مدرسة", "تعاقد"], "en": ["monthly contract", "business account", "recurring delivery", "construction site supply"]},
+     "facts": [
+      ["a", "s", "تستطيع المنشآت توقيع عقد توريد منتظم يبدأ من {contract_min_orders}، بخصم {contract_discount_pct} على أسعار الصهاريج.", "Businesses can sign a regular supply contract from {contract_min_orders}, with {contract_discount_pct} off tanker prices."],
+      ["b", "p", "قدّم الطلب من حساب الأعمال، وأرفق السجل التجاري وعناوين التوصيل والكميات المتوقعة.", "Apply from a business account with the commercial registration, delivery addresses and expected volumes."],
+      ["c", "c", "تُدفع طلبات العقد بفاتورة مجمّعة في نهاية كل شهر.", "Contract orders are paid through one combined invoice at the end of each month."],
+      ["d", "c", "يمكن لأي طرف إنهاء العقد بإشعار مدته {contract_notice_days}.", "Either side can end the contract with {contract_notice_days} of notice."]
+     ]},
+    {"n": 6, "topic": "order_for_other", "title": {"ar": "الطلب لشخص آخر وملاحظات السائق", "en": "Orders for someone else and driver notes"},
+     "aliases": {"ar": ["أطلب لأهلي", "أطلب لبيت الوالد", "ملاحظة للسائق", "تعليمات خاصة"], "en": ["order for my parents", "send to a relative", "instructions for the driver", "special notes"]},
+     "facts": [
+      ["a", "s", "يمكنك الطلب لشخص آخر بإضافة اسم المستلم ورقم جواله عند إدخال العنوان.", "You can order for someone else by adding the recipient's name and mobile with the address."],
+      ["b", "p", "اكتب في خانة الملاحظات ما يفيد السائق، مثل لون الباب أو مكان فتحة الخزان.", "Use the notes field for what helps the driver, such as the gate colour or where the tank opening is."],
+      ["c", "c", "يصل رمز الاستلام إلى المستلم، ويبقى صاحب الحساب مسؤولًا عن الدفع والإلغاء.", "The recipient gets the receipt code. The account holder stays responsible for payment and cancellation."]
+     ]},
+    {"n": 7, "topic": "addresses", "title": {"ar": "العناوين المحفوظة", "en": "Saved addresses"},
+     "aliases": {"ar": ["أضيف عنوان جديد", "عنوان افتراضي", "أحفظ موقع البيت"], "en": ["add an address", "default address", "delete an old address"]},
+     "facts": [
+      ["a", "s", "يتسع حسابك لحفظ {addresses_max}، ويمكنك جعل أحدها افتراضيًا.", "Your account holds up to {addresses_max}, and one can be the default."],
+      ["b", "p", "افتح «عناويني»، ثم «إضافة عنوان»، وثبّت الدبوس على مدخل الموقع.", "Open “My addresses”, then “Add address”, and drop the pin at the entrance."],
+      ["c", "c", "تعديل عنوان محفوظ لا يغيّر عنوان طلب قائم.", "Editing a saved address does not change the address of an open order."]
+     ]}
+  ]
+}

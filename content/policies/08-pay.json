@@ -1,0 +1,58 @@
+{
+  "id": "PAY", "domain": "payment",
+  "title": {"ar": "سياسة الأسعار والدفع", "en": "Prices and payment policy"},
+  "intro": {"ar": "أسعار الصهاريج، وطرق الدفع، وما يحدث عند فشل العملية.", "en": "Tanker prices, payment methods and what happens when a payment fails."},
+  "clauses": [
+    {"n": 1, "topic": "methods", "title": {"ar": "طرق الدفع", "en": "Payment methods"},
+     "aliases": {"ar": ["أدفع كاش", "الدفع عند الاستلام", "كيف أدفع"], "en": ["pay cash", "cash on delivery", "how can I pay"]},
+     "facts": [
+      ["a", "s", "تدفع إلكترونيًا بالبطاقة البنكية أو الائتمانية، أو من رصيد محفظة مورِد.", "You pay online by debit or credit card, or from your Mowred wallet balance."],
+      ["b", "c", "لا يتوفر الدفع نقدًا ولا الدفع للسائق عند الاستلام.", "Cash and paying the driver on delivery are not available."],
+      ["c", "c", "يُدفع المبلغ كاملًا قبل انطلاق الصهريج دون تقسيط، ما عدا عقود المنشآت التي تُدفع بفاتورة شهرية.", "The full amount is paid before the tanker leaves, with no instalments. Business contracts are the exception and are invoiced monthly."]
+     ]},
+    {"n": 2, "topic": "prices", "title": {"ar": "أسعار الصهاريج", "en": "Tanker prices"},
+     "aliases": {"ar": ["بكم الوايت", "كم سعر الصهريج", "قائمة الأسعار"], "en": ["how much is a tanker", "price list", "cost of water"]},
+     "facts": [
+      ["a", "s", "مياه صالحة للشرب: {price_potable_small} لسعة {size_small}، و{price_potable_medium} لسعة {size_medium}، و{price_potable_large} لسعة {size_large}.", "Drinking water: {price_potable_small} for {size_small}, {price_potable_medium} for {size_medium} and {price_potable_large} for {size_large}."],
+      ["b", "s", "مياه غير صالحة للشرب: {price_nonpotable_small} لسعة {size_small}، و{price_nonpotable_medium} لسعة {size_medium}، و{price_nonpotable_large} لسعة {size_large}.", "Non-drinking water: {price_nonpotable_small} for {size_small}, {price_nonpotable_medium} for {size_medium} and {price_nonpotable_large} for {size_large}."],
+      ["c", "s", "مياه معالجة للري: {price_treated_small} لسعة {size_small}، و{price_treated_medium} لسعة {size_medium}، و{price_treated_large} لسعة {size_large}.", "Treated irrigation water: {price_treated_small} for {size_small}, {price_treated_medium} for {size_medium} and {price_treated_large} for {size_large}."],
+      ["d", "c", "الأسعار موحدة في المدن المغطاة، وتشمل التوصيل داخل المدينة وضريبة القيمة المضافة {vat_pct}.", "Prices are the same in all covered cities and include delivery within the city and {vat_pct} VAT."]
+     ]},
+    {"n": 3, "topic": "price_rules", "title": {"ar": "ثبات السعر والرسوم الإضافية", "en": "Fixed price and extra fees"},
+     "aliases": {"ar": ["زاد السعر علي", "رسوم مخفية", "تفاصيل المبلغ", "ملخص السعر"], "en": ["hidden fees", "price went up", "extra charges", "price breakdown"]},
+     "facts": [
+      ["a", "s", "السعر الذي تؤكده هو ما تدفعه، ولا يتغير بعد تأكيد الطلب.", "The price you confirm is the price you pay. It does not change after confirmation."],
+      ["b", "c", "الإضافة الوحيدة على السعر المعلن هي رسوم الأحياء الطرفية، {outskirts_fee}، وتظهر قبل الدفع.", "The only addition to the listed price is the outskirts fee, {outskirts_fee}, shown before you pay."],
+      ["c", "p", "راجع ملخص السعر قبل الدفع: قيمة المياه، والتوصيل، والضريبة، والإجمالي.", "Review the summary before paying: water, delivery, tax and total."]
+     ]},
+    {"n": 4, "topic": "payment_failed", "title": {"ar": "فشل الدفع أو تكرار الخصم", "en": "Failed or repeated charges"},
+     "aliases": {"ar": ["انخصم المبلغ وما تأكد الطلب", "البطاقة مرفوضة", "انسحب مني مرتين"], "en": ["card declined", "charged but no order", "payment error", "double charge"]},
+     "facts": [
+      ["a", "s", "إذا خُصم المبلغ ولم يظهر رقم طلب، يُلغى الخصم تلقائيًا ويعود خلال {card_refund_days}.", "If you were charged and no order number appeared, the charge is reversed automatically within {card_refund_days}."],
+      ["b", "p", "راجع «طلباتي» قبل إعادة المحاولة حتى لا تدفع مرتين.", "Check “My orders” before trying again so you do not pay twice."],
+      ["c", "p", "إذا رُفضت البطاقة، تأكد من الرصيد وتفعيل الشراء عبر الإنترنت، أو ادفع من المحفظة.", "If the card is declined, check the balance and online purchases, or pay from the wallet."],
+      ["d", "c", "إذا تكرر الخصم لطلب واحد، يُعاد المبلغ الزائد كاملًا بعد التحقق.", "If one order was charged more than once, the extra amount is returned in full after a check."]
+     ]},
+    {"n": 5, "topic": "wallet", "title": {"ar": "محفظة مورِد", "en": "Mowred wallet"},
+     "aliases": {"ar": ["أشحن المحفظة", "رصيدي في المحفظة", "أسحب رصيد المحفظة"], "en": ["top up wallet", "wallet balance", "withdraw wallet money"]},
+     "facts": [
+      ["a", "s", "تشحن المحفظة بالبطاقة، وأقل مبلغ للشحن {wallet_topup_min}، ويُستخدم الرصيد لدفع الطلبات.", "Top up the wallet by card, from {wallet_topup_min}, and use the balance to pay for orders."],
+      ["b", "p", "افتح «المحفظة»، ثم «شحن»، وأدخل المبلغ وأكّد الدفع.", "Open “Wallet”, then “Top up”, enter the amount and confirm."],
+      ["c", "c", "المبلغ الذي شحنته يمكن رده إلى بطاقتك، أما رصيد التعويضات والقسائم فيُستخدم داخل مورِد فقط.", "Money you added can go back to your card. Compensation and coupon credit can only be spent in Mowred."]
+     ]},
+    {"n": 6, "topic": "invoice", "title": {"ar": "الفاتورة", "en": "Invoices"},
+     "aliases": {"ar": ["أبغى فاتورة ضريبية", "وين الفاتورة", "فاتورة باسم الشركة"], "en": ["tax invoice", "download invoice", "receipt for my company"]},
+     "facts": [
+      ["a", "s", "تصدر فاتورة ضريبية لكل طلب مكتمل، وتجدها في صفحة الطلب جاهزة للتحميل. أما طلبات عقود التوريد فتجمعها فاتورة واحدة نهاية كل شهر.", "A tax invoice is issued for each completed order and can be downloaded from the order page. Supply contract orders are combined in one invoice at the end of each month."],
+      ["b", "p", "لإظهار اسم المنشأة، أضف بياناتها والرقم الضريبي في «بيانات الفوترة» قبل الدفع.", "To show a business name, add its details and tax number under “Billing details” before paying."],
+      ["c", "c", "لا يمكن تغيير اسم المنشأة في الفاتورة بعد إصدارها.", "The business name cannot be changed after the invoice is issued."]
+     ]},
+    {"n": 7, "topic": "coupons", "title": {"ar": "القسائم والخصومات", "en": "Coupons and discounts"},
+     "aliases": {"ar": ["كود خصم", "الكوبون ما يشتغل", "عروض وتخفيضات"], "en": ["promo code", "coupon not working", "discount code"]},
+     "facts": [
+      ["a", "s", "تُستخدم قسيمة واحدة لكل طلب، وتُدخل قبل الدفع في خانة «رمز القسيمة».", "One coupon can be used per order. Enter it under “Coupon code” before paying."],
+      ["b", "c", "تُرفض القسيمة إذا انتهت مدتها، أو لم يبلغ الطلب حدها الأدنى، أو كانت لمدينة أخرى.", "A coupon is rejected if it has expired, the order is below its minimum or it is for another city."],
+      ["c", "c", "لا تُضاف القسيمة بعد إتمام الدفع، ولا تُجمع مع خصم العقود.", "A coupon cannot be added after payment or combined with a contract discount."]
+     ]}
+  ]
+}

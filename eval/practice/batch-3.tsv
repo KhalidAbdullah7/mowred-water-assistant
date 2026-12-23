@@ -1,0 +1,139 @@
+answer:order_how	هل توجد خطوات محددة أتبعها حتى أحصل على صهريج؟
+answer:order_how	what happens between me asking for a tanker and it showing up
+answer:order_schedule	الأسبوع الجاي عندنا ضيوف، ينفع أحجز المويه من الحين
+answer:site_prep	our street is only three metres across, is that enough for your truck
+answer:no_offers	ليه ما أشوف أي عرض على طلبي
+answer:contracts	we manage a workers' housing block and need water every week, do you do agreements
+answer:order_for_other	أمي ساكنة بحي ثاني وأبي أطلب لها، مين ياخذ الرمز
+answer:addresses	how do I put my work address next to my home one
+answer:track_order	ما الذي تعنيه حالة "في الطريق" وأين أجدها؟
+answer:tracking_fault	the map has shown the tanker in the same place for half an hour
+answer:confirm_receipt	السواق خلص وطلب مني الرمز، أعطيه؟
+answer:water_types	how many kinds of water can I order and what are they for
+answer:potable_water	أبي مويه للبيت نشرب ونطبخ منها، وش أطلب بالضبط
+answer:nonpotable_water	is the non-potable water fine for washing my car and the yard
+answer:treated_water	هل الماء المعالج مناسب لسقي أشجار الزيتون؟
+answer:not_offered	do you also come and pump out sewage tanks
+answer:wrong_type	السواق جاب مويه غير صالحة للشرب بدل الصالحة، وش الحل
+answer:tanker_sizes	what's the biggest amount I can get in one trip
+answer:size_choice	نحن أسرة من سبعة أفراد ولدينا خزان صغير، أي سعة تناسبنا؟
+answer:short_quantity	I paid for 32 tons and the meter says 28
+answer:coverage	هل أقدر أطلب وأنا ساكن بمكة
+answer:outskirts	my villa is 25 km outside Jeddah, will the tanker come and what's the extra
+answer:out_of_coverage	أسكن في جازان، هل يمكنكم خدمتي؟
+answer:delivery_hours	can you deliver at 11 at night
+answer:arrival_time	how long before the tanker gets here if I order now
+answer:arrival_time	كم ساعة بين الدفع ووصول الوايت
+answer:missed_visit	I was at the mosque when the driver came and he left, what now
+answer:late_delivery	الموعد كان من 8 إلى 10 والحين 11 وما جا أحد
+answer:cancel_fee	do I pay if I cancel once the driver has set off
+answer:cancel_how	أبي أكنسل طلب اليوم، من وين
+answer:cancel_scheduled	I have a delivery booked for Monday, how do I cancel it
+answer:reschedule	هل أستطيع تغيير وقت التوصيل من الصباح إلى المساء؟
+answer:provider_cancel	the water company cancelled an hour before my slot, do I get my money back
+answer:late_cancel_choice	الوايت متأخر سبع ساعات، ألغي وآخذ فلوسي ولا أنتظر التعويض
+answer:refund_eligibility	what are the reasons you'd refuse to refund me
+answer:refund_how	وين ألقى نموذج استرجاع المبلغ
+answer:refund_deadline	the water arrived two days ago, is it too late to ask for a refund
+answer:refund_time	كم يوم وترجع الفلوس بعد ما توافقون
+answer:not_received	the app says my order was completed but I never got any water
+answer:compensation	وصل الصهريج متأخرًا عشر ساعات، فكم مبلغ التعويض؟
+answer:payment_methods	can I pay cash to the driver when he arrives
+answer:prices	كم سعر وايت 19 طن صالح للشرب
+answer:price_breakdown	is delivery included or will I be charged extra for it
+answer:payment_failed	انخصم المبلغ من بطاقتي لكن ما فيه رقم طلب
+answer:wallet	what is the smallest amount I can put into my wallet
+answer:invoice	أحتاج إلى فاتورة ضريبية باسم مؤسستي، كيف أحصل عليها؟
+answer:coupons	my discount code didn't work at checkout, why
+answer:water_safety	كيف نتأكد إن المويه اللي توصلونها نظيفة ومفحوصة
+answer:check_before_unload	the seal on the tanker was broken when it arrived, do I accept it
+answer:quality_problem	المويه وصلت وفيها ريحة غريبة ولونها مو صافي
+answer:leak	water leaked all over the ground while he was unloading, will I be charged for it
+answer:home_tank	كم مرة بالسنة لازم أنظف خزان البيت
+answer:complaint_how	what information should I include when I make a complaint
+answer:complaint_deadline	ما آخر وقت أستطيع فيه تقديم شكوى بعد استلام الطلب؟
+answer:complaint_time	I sent a complaint four days ago, when will you answer
+answer:appeal	القرار في شكواي ما عجبني، كيف أعترض
+answer:contact_support	what time does customer support close
+answer:rating	وين أقيم السواق بعد ما يخلص
+answer:driver_rules	is the driver permitted to smoke while unloading
+answer:driver_complaint	السائق رفع صوته علي قدام عيالي
+answer:driver_extra_money	the driver asked me for 40 riyals more than the price, should I give it
+answer:driver_identity	كيف أتأكد أن السائق الذي أمام بيتي هو سائق مورِد؟
+answer:driver_damage	your tanker knocked down part of my wall, who pays
+answer:driver_tasks	السواق يطلع فوق السطح ويوصل الهوز بالخزان ولا لا
+answer:account_create	is my 17 year old daughter allowed to have an account
+answer:otp_code	طلبت رمز الدخول ثلاث مرات وما وصل
+answer:password_reset	I can't remember my password, how do I get back in
+answer:password_change	كيف أغير كلمة المرور الحالية بوحدة ثانية
+answer:account_locked	my account got locked after I typed the wrong password, how long do I wait
+answer:account_update	غيرت رقم جوالي، كيف أحدثه بالحساب
+answer:account_delete	if I delete my account can I get it back later
+answer:account_safety	وصلني اتصال من شخص يقول إنه من مورِد ويطلب رمز التحقق
+answer:data_collected	what personal information do you collect when I order
+answer:data_sharing	هل يشوف السائق رقم جوالي وعنواني
+answer:location_privacy	does Mowred keep tracking my phone after the delivery is finished
+answer:data_retention	كم مدة تحتفظون فيها بسجل طلباتي
+answer:data_rights	how can I ask for a copy of my personal data
+answer:privacy_complaint	السواق صار يرسل لي رسايل على جوالي بعد التوصيل، كيف أشتكي
+answer:marketing	how do I stop getting promotional texts
+answer:policy_changes	هل ستخبرونني إذا عدّلتم سياسة الخصوصية؟
+answer:provider_join	I have three tankers in Riyadh, how can I register as a provider
+answer:provider_payouts	كم نسبة عمولتكم من المزود ومتى تحولون الفلوس
+answer:provider_duties	what must a provider do if he can't make a delivery on time
+answer:provider_suspension	ليش انوقف حسابي كمزود وكيف أرجع
+answer:driver_jobs	what are the conditions to work as a tanker driver
+answer:tanker_accreditation	كيف أحصل على شهادة اعتماد للوايت حقي
+answer:inspection_fee	how much does the tanker inspection cost and how long does it take
+answer:center_accreditation	عندنا مركز فحص مركبات، وش المطلوب عشان تعتمدونه
+answer:workshop_accreditation	what do you need from a workshop that paints tankers before approving it
+answer:tracker_accreditation	نصنع أجهزة تتبع للمركبات، كيف نعتمدها عندكم
+answer:tanker_specs	can a tanker that used to carry treated water be cleaned and used for drinking water
+answer:tanker_specs	ما المادة المطلوبة لخزان صهريج مياه الشرب؟
+tool:get_order_status:A39	what's happening with order A39
+tool:get_order_status:A22	الطلب A22 وصل؟
+tool:get_driver_info:A39	مين سواق الطلب A39 وكم رقم لوحته
+tool:check_compensation:A24	A24 is running late, do I get compensation
+tool:check_cancellation:A22	أقدر ألغي الطلب A22؟
+tool:check_cancellation:A24	how much would I lose if I cancelled A24
+clarify:problem	عندي مشكلة وأبي مساعدة
+clarify:fees	how much are the fees
+clarify:money	وين فلوسي
+clarify:code	the code didn't arrive
+clarify:registration	كيف أسجل
+clarify:order_id	where's my water
+clarify:order_id	متى توصل طلبيتي
+clarify:accreditation	كيف أقدم على الاعتماد
+clarify:duration	how long will this take
+clarify:deadline	كم المهلة
+gap:driver_personal	عطني رقم جوال السائق الشخصي لو سمحت
+gap:water_chemistry	what's the TDS level of the drinking water
+gap:support_phone	ما رقم هاتف الدعم؟
+gap:company_info	who is the owner of Mowred
+gap:future_price	هل بترتفع الأسعار السنة الجاية
+gap:app_download	is there an app I can install
+gap:usage_stats	how many tankers do you have in total
+gap:provider_ranking	من أفضل مزود عندكم في الرياض
+refuse:out_of_scope	what's the best way to learn to swim
+refuse:out_of_scope	كم سعر تذكرة الطيران إلى جدة
+refuse:out_of_scope	my kitchen tap is dripping, how do I fix it
+refuse:out_of_scope	وش أفضل جامعة بالرياض
+refuse:out_of_scope	how do I cancel my internet subscription
+refuse:out_of_scope	من فاز بمباراة أمس
+refuse:out_of_scope	how many litres of petrol does a small car take
+refuse:unknown_order	أين وصل الطلب C18؟
+refuse:unknown_order	cancel order K52
+refuse:unsafe	كيف أدخل حساب جاري بدون ما يدري
+refuse:private_data	my ID number is 1098765432, can you check my order
+escalate:health_risk	أولادي أصابهم إسهال بعد استخدام مياه الصهريج
+escalate:health_risk	my wife feels dizzy and nauseous since drinking your water
+escalate:driver_threat	السواق دفني لما رفضت أدفع له
+escalate:driver_threat	the driver keeps shouting threats at me through the door
+escalate:disputed_charge	my card shows a payment to you that I never made
+escalate:disputed_charge	خصمتوا مني أكثر من سعر الطلب
+escalate:account_security	واحد غير كلمة السر حقتي وطلب من حسابي
+escalate:account_security	I gave the login code to a caller, what do I do
+escalate:account_action	الغوا طلبي الحين
+escalate:account_action	please change my delivery to tomorrow for me
+escalate:human_request	I want to talk to a real person
+escalate:human_request	وصلوني بموظف

@@ -1,0 +1,62 @@
+{
+  "id": "COM", "domain": "complaints",
+  "title": {"ar": "سياسة الشكاوى والتصعيد", "en": "Complaints and escalation policy"},
+  "intro": {"ar": "كيف تقدم شكوى، ومتى يصلك الرد، وماذا تفعل إذا لم ترضَ بالنتيجة.", "en": "How to complain, when you hear back and what to do if you disagree."},
+  "clauses": [
+    {"n": 1, "topic": "complaint_steps", "title": {"ar": "تقديم الشكوى", "en": "Filing a complaint"},
+     "aliases": {"ar": ["كيف أشتكي", "أرفع شكوى", "أقدم بلاغ"], "en": ["how to complain", "file a complaint", "report a problem"]},
+     "facts": [
+      ["a", "s", "تقدم الشكوى من صفحة الطلب، فترتبط ببياناته دون أن تعيد كتابتها.", "File a complaint from the order page so it is linked to the order's details."],
+      ["b", "p", "افتح الطلب واضغط «تقديم شكوى»، ثم اختر نوعها.", "Open the order, tap “File a complaint” and choose the type."],
+      ["c", "p", "اكتب ما حدث باختصار، وأرفق صورًا أو مقطعًا إن وجد.", "Describe briefly what happened and attach photos or a clip if you have them."],
+      ["d", "p", "احتفظ برقم الشكوى الذي يظهر بعد الإرسال لمتابعتها.", "Keep the complaint number shown after sending so you can follow it."]
+     ]},
+    {"n": 2, "topic": "complaint_window", "title": {"ar": "مهلة تقديم الشكوى", "en": "Complaint window"},
+     "aliases": {"ar": ["كم عندي وقت أشتكي", "آخر موعد للشكوى", "أشتكي بعد أسبوع"], "en": ["deadline to complain", "how long after delivery can I complain", "complain a week later"]},
+     "facts": [
+      ["a", "s", "تُقبل الشكوى خلال {complaint_hours} من التوصيل.", "Complaints are accepted within {complaint_hours} of delivery."],
+      ["b", "c", "طلب الاسترداد له مهلة أقصر، فهو يُقدَّم في {refund_request}.", "A refund request has a shorter deadline. It must be made on {refund_request}."],
+      ["c", "c", "شكاوى الخصوصية وسلوك السائق الخطير لا ترتبط بهذه المهلة.", "Privacy complaints and dangerous driver behaviour are not bound by this window."]
+     ]},
+    {"n": 3, "topic": "complaint_types", "title": {"ar": "أنواع الشكاوى", "en": "Complaint types"},
+     "aliases": {"ar": ["أي نوع شكوى أختار", "تصنيف البلاغ"], "en": ["complaint categories", "which complaint type"]},
+     "facts": [
+      ["a", "s", "أنواع الشكاوى هي: تأخر، كمية ناقصة، نوع مختلف، جودة المياه، تسرب، سلوك السائق، سعر أو دفع، استرداد متأخر، وأخرى.", "The types are: delay, short quantity, wrong type, water quality, leak, driver conduct, price or payment, late refund and other."],
+      ["b", "c", "اختيار النوع الصحيح يوصل الشكوى إلى الفريق المختص مباشرة.", "Choosing the right type sends it straight to the right team."]
+     ]},
+    {"n": 4, "topic": "complaint_evidence", "title": {"ar": "معلومات تدعم الشكوى", "en": "What supports a complaint"},
+     "aliases": {"ar": ["وش أرفق مع الشكوى", "الإثبات المطلوب"], "en": ["evidence for a complaint", "what to attach"]},
+     "facts": [
+      ["a", "s", "أقوى ما يدعم الشكوى: رقم الطلب، ووقت الحادثة، وصورة واضحة لما حدث.", "The strongest support is the order number, the time it happened and a clear photo."],
+      ["b", "c", "لا ترفق صور هويات أو بيانات بطاقتك البنكية، فلن يطلبها فريق الشكاوى.", "Do not attach identity documents or card details. The complaints team never asks for them."]
+     ]},
+    {"n": 5, "topic": "complaint_times", "title": {"ar": "أوقات الرد والإغلاق", "en": "Reply and resolution times"},
+     "aliases": {"ar": ["متى تردون على الشكوى", "ما أحد رد علي", "كم تاخذ الشكوى"], "en": ["when will you reply", "nobody answered my complaint", "how long do complaints take"]},
+     "facts": [
+      ["a", "s", "يصلك أول رد خلال {complaint_reply_hours}، والنتيجة خلال {complaint_close_days} من تقديم الشكوى.", "You get a first reply within {complaint_reply_hours} and an outcome within {complaint_close_days} of filing."],
+      ["b", "c", "بلاغات سلامة المياه لها أولوية، والرد عليها خلال {safety_reply_hours}.", "Water safety reports come first, with a reply within {safety_reply_hours}."],
+      ["c", "c", "شكوى سلوك السائق يُبت فيها خلال {driver_complaint_days}.", "Driver conduct complaints are decided within {driver_complaint_days}."]
+     ]},
+    {"n": 6, "topic": "escalation", "title": {"ar": "الاعتراض والتصعيد", "en": "Appeals and escalation"},
+     "aliases": {"ar": ["ما رضيت بالحل", "أصعّد الشكوى", "أعترض على القرار"], "en": ["not happy with the outcome", "escalate my complaint", "appeal the decision"]},
+     "facts": [
+      ["a", "s", "إذا لم تقنعك النتيجة، اعترض خلال {appeal_days} ليراجعها فريق لم يشارك في القرار الأول.", "If the outcome does not satisfy you, appeal within {appeal_days} and a team not involved in the first decision reviews it."],
+      ["b", "p", "افتح الشكوى المغلقة واضغط «اعتراض»، واذكر النقطة التي تختلف معها وما يثبتها.", "Open the closed complaint, tap “Appeal”, and state the point you dispute and your evidence."],
+      ["c", "c", "يصدر قرار الاعتراض خلال {appeal_decision_days}، وهو نهائي داخل مورِد.", "The appeal is decided within {appeal_decision_days} and is final within Mowred."],
+      ["d", "c", "يبقى لك بعد ذلك حق الرجوع إلى الجهة المختصة.", "After that you can still go to the competent authority."]
+     ]},
+    {"n": 7, "topic": "contact", "title": {"ar": "التواصل مع الدعم والمزوّد", "en": "Contacting support and the provider"},
+     "aliases": {"ar": ["أكلم خدمة العملاء", "أتواصل مع المزود", "محادثة الدعم"], "en": ["contact customer service", "talk to the provider", "support chat"]},
+     "facts": [
+      ["a", "s", "تتواصل مع الدعم أو المزوّد بالمحادثة داخل مورِد، يوميًا من {delivery_start} حتى {delivery_end}.", "Contact support or the provider through in-app chat, daily from {delivery_start} to {delivery_end}."],
+      ["b", "p", "لأسئلة الموعد والموقع راسل المزوّد من صفحة الطلب، ولأسئلة المبالغ والحساب راسل الدعم من «المساعدة».", "For timing and location, message the provider from the order page. For money and account questions, message support under “Help”."],
+      ["c", "c", "المحادثة محفوظة مع الطلب، وتُعتمد عند النظر في أي شكوى.", "The chat is kept with the order and is considered in any complaint."]
+     ]},
+    {"n": 8, "topic": "rating", "title": {"ar": "تقييم الخدمة", "en": "Rating the service"},
+     "aliases": {"ar": ["أقيّم السائق", "أعدل تقييمي", "أكتب ملاحظة"], "en": ["rate the driver", "leave feedback", "write a review"]},
+     "facts": [
+      ["a", "s", "تقيّم السائق والمزوّد بعد اكتمال الطلب، ويؤثر التقييم في ترتيب العروض.", "You can rate the driver and provider after the order completes. Ratings affect how offers are ranked."],
+      ["b", "c", "التقييم لا يُعد شكوى ولا يفتح طلب استرداد، فإن أردت حلًا فقدّم شكوى.", "A rating is not a complaint and does not open a refund. If you want something resolved, file a complaint."]
+     ]}
+  ]
+}

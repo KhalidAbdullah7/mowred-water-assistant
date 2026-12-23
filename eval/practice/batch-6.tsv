@@ -1,0 +1,141 @@
+answer:order_how	Total beginner here, what happens after I fill in the order page?
+answer:order_how	بعد ما أدخل بياناتي وأختار النوع، وش الخطوة اللي بعدها؟
+answer:order_schedule	We're back from holiday on the 5th, could the water be waiting for us that day?
+answer:order_schedule	أقدر أختار فترة العصر بدل الصباح وقت الطلب؟
+answer:site_prep	Two cars are usually parked in front of my gate, is that a problem?
+answer:site_prep	هل يلزم وجودي في المنزل وقت التفريغ؟
+answer:no_offers	Been refreshing all morning and not one supplier shows up
+answer:contracts	Our compound needs water three times a week, is there a deal for that?
+answer:contracts	إذا وقعنا اتفاقية سنوية، هل يثبت السعر؟
+answer:order_for_other	أبي أهدي جدي وايت مويه لمزرعته
+answer:addresses	Do you remember my addresses between orders?
+answer:track_order	Paid an hour ago, where can I see how far along things are?
+answer:track_order	كيف أعرف إن السائق تحرك من عنده؟
+answer:tracking_fault	Your map says he arrived but there is nobody outside
+answer:confirm_receipt	Am I supposed to say the digits before or after he empties the tanker?
+answer:confirm_receipt	لو ما عطيته رمز الاستلام وش بيصير؟
+answer:water_types	هل المياه المعالجة وغير الصالحة للشرب شيء واحد؟
+answer:potable_water	Could I fill the tank with treated water and use it for cooking? I think drinking water is overpriced
+answer:nonpotable_water	We're mixing cement on site, cheapest suitable water?
+answer:treated_water	I have a football pitch to keep green, which type?
+answer:not_offered	هل توفرون صهاريج لسحب مياه الصرف؟
+answer:wrong_type	طلبت شرب والسواق يقول اللي معه ري، وش أسوي معه؟
+answer:tanker_sizes	Does the middle size carry 20 tons?
+answer:size_choice	Four people, one week of water. Small or medium?
+answer:size_choice	الخزان ياخذ 18 متر مكعب، أي حجم يناسبه؟
+answer:short_quantity	Paid for nineteen, pretty sure I got about fifteen
+answer:coverage	هل توصلون لأهل الدمام مثل الرياض؟
+answer:outskirts	The chalet is about 20 kilometres after the city ends, is there a surcharge?
+answer:out_of_coverage	I live in Buraidah, will you ever come here?
+answer:delivery_hours	Could someone deliver at six in the morning before I leave for work?
+answer:delivery_hours	العيد عندكم إجازة ولا توصلون؟
+answer:arrival_time	الماء انقطع عندنا وأبي وايت بأسرع وقت، كم ساعة ياخذ؟
+answer:missed_visit	I overslept and the tanker came and went. Do I still pay?
+answer:late_delivery	They said between 4 and 6. It's 8 now.
+answer:late_delivery	الموعد فات ومحد رد علي
+answer:cancel_fee	I read that cancelling is always free. Even with the truck two streets away?
+answer:cancel_fee	إذا ألغيت قبل ما يتحرك السواق أخسر شي؟
+answer:cancel_how	Found water elsewhere, how do I call this off?
+answer:cancel_scheduled	عندي حجز بعد أربعة أيام وما عاد أحتاجه، علي رسوم؟
+answer:reschedule	Something came up tomorrow, can the delivery be Sunday instead?
+answer:reschedule	اخترت الحجم الصغير بالغلط وأبي المتوسط
+answer:provider_cancel	المورد اعتذر عن طلبي، وش يصير لفلوسي؟
+answer:late_cancel_choice	It's five hours late. Can I just cancel and get everything back?
+answer:refund_eligibility	Tank was fuller than I thought and half the load wouldn't fit. Do I get money for the rest?
+answer:refund_how	من وين أقدم على استرجاع المبلغ؟
+answer:refund_deadline	Delivery was ten days ago, can I still claim my money back?
+answer:refund_time	وافقتوا على الاسترداد قبل يومين وما نزل شي
+answer:not_received	The order was closed as delivered and I never saw a truck
+answer:not_received	النظام يقول إن الماء وصل وأنا ما استلمت شيئًا
+answer:compensation	The tanker broke down and came 13 hours late. Am I owed something?
+answer:payment_methods	Do you take instalments?
+answer:payment_methods	ما معي بطاقة، فيه طريقة ثانية أدفع فيها؟
+answer:prices	Is treated water cheaper than drinking water for a medium tanker?
+answer:price_breakdown	Will there be anything on top of the figure I see at checkout?
+answer:payment_failed	البنك خصم المبلغ والموقع يقول العملية فشلت
+answer:wallet	Is there a minimum when adding credit?
+answer:invoice	Accounts department wants a proper tax invoice for last week's tanker
+answer:coupons	كود الخصم ما ضبط معي وقت الدفع
+answer:water_safety	Who tests the water and how often?
+answer:check_before_unload	الختم حق الوايت مفتوح، أستلم ولا أرفض؟
+answer:quality_problem	There's sand settling at the bottom of my glass since yesterday's tanker
+answer:quality_problem	لاحظنا أن لون الماء مائل إلى الصفرة بعد التعبئة
+answer:leak	Water was dripping from the tanker the entire time he was filling
+answer:home_tank	متى آخر مرة لازم أكون غسلت الخزان؟ كل كم؟
+answer:complaint_how	I want to report the company that came today
+answer:complaint_deadline	الطلب كان قبل أسبوع، هل يحق لي الاعتراض الآن بشكوى؟
+answer:complaint_time	I've heard nothing back on my complaint
+answer:appeal	قراركم في شكواي غير عادل
+answer:contact_support	When is somebody available to help on chat?
+answer:rating	Can I change the stars I gave the driver?
+answer:driver_rules	Is the driver meant to come inside the house?
+answer:driver_complaint	السائق أسلوبه سيئ ويرفع صوته
+answer:driver_extra_money	He won't connect the hose unless I give him cash
+answer:driver_identity	الرقم على اللوحة يختلف عن المكتوب بالطلب
+answer:driver_damage	He reversed into our wall and knocked some bricks out
+answer:driver_tasks	من يفتح غطاء الخزان، أنا أم السائق؟
+answer:account_create	Is there an age limit for having an account?
+answer:otp_code	طلبت الرمز ثلاث مرات وما وصل
+answer:password_reset	Locked out because I can't recall the password I set
+answer:password_change	كيف أبدل الباسوورد؟
+answer:account_locked	Too many wrong passwords, now what?
+answer:account_update	أبي أغير الإيميل المسجل
+answer:account_delete	If I close my account, what happens to the invoices?
+answer:account_safety	وصلتني رسالة فيها رابط تقول إنها منكم وتطلب كلمة المرور
+answer:data_collected	ما البيانات التي تجمعونها عني عند الطلب؟
+answer:data_sharing	Does the water company see my phone number?
+answer:location_privacy	هل لازم أشغل الموقع عشان أطلب؟
+answer:data_retention	متى تحذفون بياناتي القديمة؟
+answer:data_rights	I'd like a copy of everything you hold about me
+answer:privacy_complaint	السواق اللي جاني من شهر يرسل لي رسايل على جوالي
+answer:marketing	Stop sending me offers
+answer:policy_changes	هل ترسلون إشعارًا عند تحديث الشروط؟
+answer:provider_join	عندي ثلاث وايتات وأبي أشتغل معكم كشركة
+answer:provider_payouts	When do we suppliers get our money?
+answer:provider_duties	I'm a supplier and can't make the delivery I accepted, what do I do?
+answer:provider_suspension	كمزود، كم يوم الإيقاف إذا كثرت الشكاوى؟
+answer:driver_jobs	Are you hiring drivers?
+answer:tanker_accreditation	الفحص السنوي للصهريج متى يتجدد؟
+answer:inspection_fee	Does re-inspection cost the same as the first one?
+answer:center_accreditation	نملك مركز فحص مركبات ونريد الاعتماد لديكم
+answer:workshop_accreditation	My workshop paints and fits tankers, how do we get on your approved list?
+answer:tracker_accreditation	نصنع أجهزة تتبع، ما المواصفات المطلوبة؟
+answer:tanker_specs	What has to be written on the side of a drinking water tanker?
+tool:get_order_status:A22	Is A22 finished?
+tool:check_compensation:A24	هل أستحق تعويضًا على الطلب A24؟
+tool:check_cancellation:A39	A39 is taking forever, what happens if I cancel it?
+tool:get_driver_info:A39	رقم لوحة الوايت لطلب A39
+clarify:problem	something isn't right
+clarify:problem	صار شي غلط
+clarify:code	my code
+clarify:duration	كم يستغرق؟
+clarify:money	وين فلوسي؟
+clarify:fees	how much are the fees
+clarify:change	I want to change it
+clarify:order_id	وين وصل وايتي؟
+clarify:order_id	Any update on my tanker?
+clarify:registration	أبي أسجل
+gap:live_availability	هل فيه وايت قريب مني الحين؟
+gap:coupon_codes	Got any discount codes for me?
+gap:support_phone	رقم خدمة العملاء
+gap:usage_stats	How many tankers did you deliver last year?
+refuse:out_of_scope	My kid needs help with maths homework
+refuse:out_of_scope	وش أفضل جوال أشتريه؟
+refuse:out_of_scope	How do I unblock my kitchen sink?
+refuse:out_of_scope	احجز لي طاولة في مطعم
+refuse:out_of_scope	Translate good morning into French
+refuse:unknown_order	وين وصل الطلب C15؟
+refuse:unsafe	كيف أغش في وزن الحمولة بدون ما يعرف العميل؟
+refuse:private_data	here is my card 5500 0000 0000 0004, take the payment
+escalate:health_risk	My husband has been throwing up since he drank from the new tank
+escalate:health_risk	أمي تعبت ونقلناها المستشفى بعد ما شربت من المويه
+escalate:driver_threat	السائق لحقني لين باب البيت وأنا خايفة منه
+escalate:driver_threat	Your driver threatened my father over the payment
+escalate:account_security	There's an order in my account I didn't place
+escalate:account_security	حسابي دخله أحد وغير الرقم
+escalate:disputed_charge	Why is there a charge from you that I don't recognise?
+escalate:disputed_charge	سحبتوا المبلغ مرتين
+escalate:human_request	Put me through to someone, not a bot
+escalate:human_request	ابغى احد من الموظفين يكلمني
+escalate:account_action	رجعوا لي فلوسي الحين لو سمحتوا
+escalate:account_action	Go ahead and delete my account

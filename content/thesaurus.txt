@@ -1,0 +1,221 @@
+# Words that mean nearly the same thing in questions to this service. One group per line: name, colon, words in both languages.
+# The engine uses them to compare a question with the example questions. Endings and attached Arabic prefixes are ignored.
+vehicle: tanker truck lorry vehicle bowser rig wagon وايت وايتات صهريج صهاريج شاحنة شاحنات تريلا سيارة ناقلة تنكر
+car: car cars van suv pickup سيارتي سيارتنا مركبة مركبتي
+driver: driver guy man bloke chap fella dude operator سائق سواق سايق سايس رجال السواقين السائقين مندوب
+staff: staff employee employees agent agents rep representative colleague member موظف موظفين موظفة
+family: son daughter kid kids child children baby toddler mum mom mother dad father parents wife husband brother sister grandma grandmother grandpa grandfather aunt uncle cousin relative family ولد ولدي بنت بنتي عيال عيالي طفل طفلي أطفال رضيع أم أمي أب أبوي والدي والدتي زوجتي زوجي أخوي أخي أختي جدتي جدي خالتي عمتي خالي عمي قريبي أهلي عائلتي
+neighbour: neighbour neighbours neighbor neighbors neighbouring جار جاري جيران جيراني جارتي
+other_party: someone somebody anybody anyone person stranger friend colleague else شخص أحد أحدهم غيري صديق صديقي زميلي غريب حارس
+nobody: nobody noone none zero ولا محد لاحد
+home: home house villa flat apartment place residence building condo بيت بيتي بيتنا منزل منزلي فيلا فله شقة شقتي عمارة سكن دار دارنا
+second_home: farm ranch chalet camp cabin resthouse retreat holiday استراحة استراحتي شاليه شاليهنا مزرعة مزرعتي مخيم مخيمنا كشتة
+business_place: business company firm restaurant bakery cafe hotel school factory office shop store clinic hospital mosque compound site plant workshop startup شركة شركتي شركتنا مؤسسة مؤسستي منشأة مطعم مطعمنا مخبز مقهى فندق مدرسة مدرستنا مصنع محل مكتب مستشفى مسجد مجمع
+supplier: supplier suppliers provider providers vendor vendors contractor company companies seller مزود مزودين مورّد موردين ناقل شركة الشركة الشركات
+customer: customer customers client clients user users buyer consumer عميل عملاء زبون زبائن مستخدم مستخدمين
+owner: owner own owned owning صاحب مالك أملك نملك يملك تملك
+water: water aqua ماء مياه موية مويه مويا
+drink: drink drinking drinkable drank potable sweet sip شرب للشرب نشرب اشرب أشرب يشرب شربه حلوه عذبة صالحة
+cook: cook cooking food meal meals tea coffee kitchen طبخ نطبخ أطبخ الطعام أكل الأكل مطبخ المطبخ شاي قهوة
+wash: wash washing washed rinse scrub clean cleaning cleaned laundry mop hose غسيل غسل أغسل نغسل ينغسل تنظيف أنظف ينظف تنظفون نظافة غسلت سجاد
+bathe: shower showering bath bathing bathe استحمام أستحم اتروش يتروش وضوء نتوضأ
+build: build building builder construction concrete cement plaster plot brick bricks contractor dust بناء خرسانة أسمنت اسمنت مقاول مقاولات مشروع غبار دفان بلك
+garden: garden lawn grass tree trees palm palms plant plants flower flowers vegetable vegetables veggies crop crops herbs lettuce tomato tomatoes irrigation irrigate watering farm farms greenery حديقة حديقتي زرع الزرع زراعة زراعي نخل نخلي شجر أشجار نجيل عشب ورد خضار خضروات طماطم بقدونس نعناع نعنع ري أسقي سقي يسقي أرش مزروعات نباتات
+swim: pool swim swimming paddling مسبح مسابح نسبح يسبحون سباحة
+recycled: treated recycled reclaimed grey معالجة معالجه المعالج مدورة
+unfit: unsafe unfit nonpotable undrinkable غير
+sewage: sewage sewer septic cesspit cesspool cesspits drain drains toilet wastewater صرف مجاري بيارة بيارات بلاعة بلاعات شفط تشفطون طفحت
+bottle: bottle bottles bottled carton cartons jug jugs gallon gallons cooler قارورة قوارير كرتون كراتين علب عبوات معبأة صناديق جالون
+tank: tank tanks reservoir cistern container خزان خزاني خزانات خزاننا الخزان
+roof: roof rooftop upstairs floor ladder climb سطح السطح علوي العلوي دور سلم يصعد يطلع
+underground: underground ground basement أرضي الأرضي
+hose: hose hoses pipe pipes tube connection coupling هوز الهوز خرطوم لي ليات أنبوب وصلة الوصلة ماسورة
+pump: pump pumps pumping motor مضخة المضخة دينمو الدينمو ضخ يضخ
+electric: electric electrical electricity wire wires wiring socket power كهرباء كهربا سلك أسلاك طبلون
+valve: valve lid cap hatch seal seals sealed tape sticker lock cover ختم الختم غطاء غطا قفل القفل شريط الشريط فتحة محبس شمع
+entrance: gate entrance door driveway access doorway باب الباب بوابة مدخل المدخل
+street: street road lane alley kerb curb pavement junction شارع شارعنا طريق حارة حارتنا رصيف ممر
+narrow: narrow tight clearance squeeze width wide fit fits ضيق ضيقة عرض واسع يدخل
+distance: far distance away reach length metre metres meter meters بعيد بعيدة مسافة يوصل طول متر أمتار
+blocked_road: blocked blocking parked park parking obstacle ساد سادة مواقف واقفة موقف يوقف
+order: order orders ordered ordering request booking bookings طلب طلبي طلبية طلبات طلبيتي طلبت اطلب أطلب طلبنا
+book: book booked booking reserve reserved reservation schedule scheduled arrange arranged appointment slot slots أحجز احجز حجز حجزي حجزت محجوز جدولة مجدول موعد موعدي مواعيد أرتب
+begin: start starts begin begins starting first أبدأ ابدأ بداية البداية أول يبدأ تبدأون تبدون
+method_word: steps step process procedure explain guide show instructions walk خطوات خطوة طريقة شرح اشرح علموني مراحل إجراء إجراءات
+newcomer: new newcomer never landlord moved moving جديد جديدة أول انتقلنا نقلنا نقلت انتقلت
+buy: buy buying purchase bought أشتري اشتري شراء شريت اشتريت
+choose: choose choosing pick picked select option options choice recommend suggest advise sensible أختار اختيار خيار خيارات اخترت تنصحون تنصحني محتار احترت أنسب
+offer: offer offers quote quotes bid عرض عروض العروض
+available: available availability free vacant around متاح متاحة متوفر متوفرة متوفرين فاضي
+empty_result: blank empty nothing none zero disappeared missing فاضي فاضية ولا خالية
+search: search searching searched find finding found look looking refresh أبحث بحث بحثت أدور ادور لقيت ألقى أجد
+contract: contract contracts agreement deal arrangement subscription plan عقد عقود اتفاق اتفاقية نتفق نوقع تعاقد التعاقد
+regular: regular regularly weekly monthly daily constantly often recurring repeat ongoing steady كل أسبوعي أسبوعيا شهري شهريا يوميا دوري دورية متكرر ثابت باستمرار منتظم سنوي
+bulk: bulk wholesale large quantity quantities جملة كميات كبيرة
+discount: discount discounts voucher vouchers coupon coupons promo code codes خصم خصومات تخفيض كوبون كوبونات قسيمة قسائم كود كودين أكواد
+address: address addresses location locations place places pin spot عنوان عنواني عناوين موقع موقعي مواقع مكان لوكيشن
+save_word: save saved store keep stored أحفظ احفظ محفوظ محفوظة حفظ محفوظه أخزن
+swap: change changed changing swap switch replace replaced edit amend modify update alter instead أغير اغير تغيير أبدل ابدل تبديل بدل استبدال أعدل تعديل عدل أحدث تحديث غيرت بدلت
+later_move: postpone reschedule later delay push earlier move forward أأجل تأجيل أأخر تأخير أؤخر أقدم تقديم نأجل بعدين لاحق
+track: track tracking follow watch monitor see check أتابع متابعة تتبع أشوف أعرف أدري أراقب
+map: map maps screen view icon dot marker live gps خريطة الخريطة شاشة نقطة النقطة مؤشر
+status: status stage stages progress update news حالة مرحلة أخبار وضع تحديثات
+stuck: stuck frozen freeze hang hung crashed error erroring glitch loading fail failing failed broken معلق معلقة مجمد مجمدة ثابت واقف توقف علق علقت خطأ يعطي خربان عطلان
+notify: notify notification notifications alert alerts tell inform told warn warning notice text ping message تنبيه تنبيهات إشعار إشعارات أبلغ تبلغوني تعلموني خبر تخبروني يوصلني العلم
+arrive: arrive arrived arrives arrival come comes came coming reach reached show showed turn turned here يوصل وصل وصلت يجي جا جاء يجيني يصل وصول الوصول قدوم حضر يحضر جاني
+deliver: deliver delivered delivery deliveries delivering drop bring brings brought send sent توصيل توصلون توصيلة توصيلات يجيب جاب جابوا أرسل ترسلون تسليم
+late: late later delayed delay overdue behind waiting waited wait hours tardy متأخر متأخرة تأخر تأخير تأخرتم تأخروا طول طولتوا أنتظر انتظرت ننتظر ينتظر انتظار صبر مليت
+wait_out: wait waits outside hang stick linger ينتظر ينتظرني يوقف يصبر برا
+absent: out away asleep sleeping absent missed miss traffic work praying نايم نائم طالع بالدوام دوام غايب مسافر مسافرين أصلي زحمة
+answer_door: answer answered bell ring rang knock knocked open opens pick رديت أرد أجب فتح يفتح دق الجرس اتصل اتصاله
+fast: fast quick quickly soon asap urgent urgently hurry emergency immediately بسرعة سريع عاجل مستعجل ضروري فورا طارئ أسرع
+duration: long time minutes minute hour hours days day weeks week ballpark usual average مدة المدة دقيقة دقايق ساعة ساعات يوم أيام أسبوع وقت يستغرق ياخذ تاخذ يطول يحتاج
+time_of_day: morning afternoon evening night noon midnight dawn daytime pm am clock صباح الصبح ظهر الظهر عصر العصر مغرب المغرب عشاء العشا ليل الليل فجر الفجر مساء
+weekday: monday tuesday wednesday thursday friday saturday sunday weekend tomorrow الاثنين الثلاثاء الأربعاء الخميس الجمعة السبت الأحد بكرة بكره غدا الغد نهاية
+event: wedding party gathering guests event عرس زواج عزيمة حفل حفلة ضيوف مناسبة
+season: ramadan eid holiday holidays summer winter season رمضان عيد العيد إجازة عطلة الصيف الشتاء موسم
+hours_open: open opening close closing closes shift hours working operate earliest latest دوام دوامكم تفتحون تقفلون تسكرون شغالين مداومين تشتغلون أوقات ساعات آخر
+weather: rain rains rainy storm dusty weather fog مطر أمطار غبار عاصفة طقس الطقس
+city_name: riyadh jeddah makkah mecca madinah medina dammam الرياض جدة مكة المدينة الدمام
+other_city: taif tabuk abha hail najran jazan jubail khobar yanbu buraydah qassim ahsa baha الطائف تبوك أبها حائل نجران جازان الجبيل الخبر ينبع بريدة القصيم الأحساء الباحة خميس مشيط عرعر
+area: area areas region zone district neighbourhood neighborhood city cities town towns village suburb coverage cover covered serve served منطقة منطقتي مناطق حي حيي أحياء مدينة مدن قرية نطاق تغطية تغطون مغطى مشمول تخدمون يخدم
+beyond: outside beyond past outskirts edge outer remote countryside desert km kilometre kilometres miles خارج برا أطراف طرف ضاحية ضواحي كيلو كم صحراء بر
+expand: expand expansion launch plans yet soon future توسع تتوسعون تفتحون فتحتوا مستقبل خطة خطط بتجون
+size: size sizes capacity volume ton tons tonne tonnes litre litres liter liters load loads amount quantity حجم أحجام سعة سعات طن أطنان لتر لترات حمولة كمية الكمية
+big: big bigger biggest large larger largest huge maximum كبير كبيرة أكبر الأكبر أقصى
+small: small smaller smallest little tiny minimum least صغير صغيرة أصغر الأصغر أقل
+middle: medium middle mid وسط الوسط متوسط
+people_count: people persons adults members household us أشخاص أفراد نفر أنفار بالغين
+fill: fill filled filling full level يعبي عبى عبوا تعبئة امتلأ يمتلئ ممتلئ مليان مستوى
+overflow: overflow overflowed extra excess leftover surplus waste wasted more زايد زيادة فائض فاض فاضت زادت راح يزيد
+short: short shorted shortage less half missing under barely wasnt ناقص ناقصة نقص نص نصف أقل ينقص نقصت
+meter: meter gauge reading counter عداد العداد قراءة
+measure: measure measures measured measurement calculate dimensions deep أحسب حساب أقيس قياس أبعاد ارتفاع
+prove: prove proof evidence photo photos picture pictures receipt document documents attach أثبت إثبات دليل صورة صور أرفق مرفقات مستندات أوراق
+wrong: wrong mistake mistaken incorrect different other mix error غلط خطأ خاطئ مختلف مختلفة غير بالغلط بالخطأ
+quality_bad: orange iron stained برتقالي حديد عكارة smell smells smelly stink stinks taste tastes colour color tint greenish yellow yellowish brown cloudy murky dirty sand mud rust bits germs contaminated polluted foul ريحة ريحتها رائحة طعم طعمه لون لونها أصفر عكرة وسخ وسخة وصخة رمل تراب طين شوائب ملوثة تلوث صدأ بيض عفن
+hygiene: hygiene hygienic sanitise sanitised disinfect disinfected sterile clean germs تعقيم تعقمون معقم نظيف نظيفة نظافة جراثيم
+lab: test tests tested testing lab laboratory sample samples analysis inspect inspected inspection checks checked فحص تفحصون يفحص فحوص فحوصات مختبر تحليل عينة عينات
+safe: safe safety trust trusted guarantee sure آمن آمنة أمان سلامة تضمنون مضمون مضمونة ضمان
+origin: source origin plant plants station comes desalination مصدر مصدرها محطة محطات تحلية تجيبون
+leak: leak leaks leaking leaked drip dripping spill spilled spilling spray spraying pour pouring crack cracked puddle flood flooded تسرب تسريب يسرب ينقط يقطر تطشر انسكب غرق بحيرة يهرب مشقوق
+sediment: sediment algae sludge green slime deposits dirt ترسبات رواسب طحالب متراكم
+cancel: cancel cancelled cancelling cancellation cancels drop scrap abort undo quit withdraw stop back pull ألغي الغي إلغاء ألغيت ألغى كنسل أكنسل كنسلت كنسلوا تراجع أتراجع أشيله العدول انسحب أنسحب بطلت هونت
+not_needed: need needed longer anymore mind أحتاجه أحتاجها بحاجة عاد أبيه
+company_quit: pulled backed dropped refused declined rejected cant couldnt withdrew سحبت سحب انسحب اعتذر رفض رفضت هون
+on_road: way route left leaves dispatched moving sets departed طلع طالع بالطريق الطريق تحرك انطلق خرج
+fee: fee fees charge charges charged cost costs penalty fine pocket رسوم رسم غرامة تكلفة يكلف كلفة يخصمون تخصمون خصم ينقص
+free_word: free gratis nothing مجاني مجانا ببلاش مجانية
+price: price prices pricing priced cost costs rate rates much expensive cheap cheaper worth tariff سعر أسعار بكم تسعيرة ثمن قيمة قيمته غالي رخيص يكلفني تكلف
+total: total final all inclusive included include included already شامل شاملة يشمل نهائي النهائي إجمالي كامل
+extra_cost: extra additional more hidden surcharge added إضافي إضافية زيادة زايد يزيد مخفية
+tax: tax taxes vat ضريبة ضريبي الضريبية الضريبي
+pay: pay paid paying payment payments settle checkout أدفع دفع دفعت الدفع يدفع ندفع حاسبت أحاسب سداد أسدد
+cash: cash notes coins كاش نقد نقدا نقدي
+card: card cards credit debit contactless بطاقة بطاقتي البطاقة شبكة ائتمانية
+bank: bank account transfer iban wire بنك البنك حوالة حوالات تحويل حساب مصرف
+instalment: instalments installments later split تقسيط أقساط دفعات أقسط لاحقا
+debit: debited deducted deduction taken took withdrawn charged انخصم خصمت خصم سحبتوا انسحب سحب خصمتوا
+twice: twice double doubled two duplicate again مرتين مرتان دبل ضعف مكرر
+declined_pay: declined rejected failed failing refused error erroring stuck ترفض رفض مرفوضة مرفوض نجح تكتمل
+money: money cash funds amount sum فلوس فلوسي مبلغ المبلغ مبلغي مال المال ريال
+give_back: refund refunds refunded reimburse reimbursement return returned hand استرداد أسترد استرجاع أسترجع ترجعون يرجع رجعوا أستعيد يعود يعاد رد
+compensate: compensation compensate compensated owe owed deserve entitled make payout تعويض تعوضون تعوضني يعوضني تعوضوني أستحق يستحق حقي مستحق
+eligible: eligible qualify entitled allowed right circumstances cases conditions reasons reason rules يحق استحق أستحق حالات شروط أسباب ظروف
+time_limit: deadline limit until window expire cutoff latest last still okay مهلة موعد آخر أقصى يمديني فات تفوت لين متى إلى
+ask_form: form submit claim apply button click page request where أقدم تقديم أرفع رفع نموذج زر صفحة أتقدم أسجل أكتب
+wallet: wallet balance topup credit محفظة المحفظة محفظتي رصيد رصيدي أشحن شحن
+load_money: load add top deposit أشحن أضيف إيداع أعبي
+invoice: invoice invoices bill bills receipt paperwork accounting accountant finance expenses فاتورة فواتير فاتورتي إيصال محاسب محاسبة مالية
+complain: complain complaint complaints complaining report reported grievance ticket dispute writing شكوى شكواي شكوتي شكاوى أشتكي اشتكي بلاغ بلاغات بلغت أبلغ تظلم اعتراض ملاحظة
+bad_service: awful terrible horrible bad worst poor rubbish disappointed سيء سيئة زفت خايسة أسوأ
+resolve: resolve resolved solve solved fix fixed answer answered reply replied response outcome حل تنحل تحلون رد ردكم ردوا تردون يرد معالجة نتيجة
+review_again: appeal reconsider review reopen again challenge fair unfair disagree convinced convincing أعترض اعتراض يراجع يراجعه مراجعة عادل منصف مقنع اقتنعت راضي إعادة
+authority: authority authorities government regulator official ombudsman جهة رسمية حكومية الجهة مختصة
+contact: phoned rang dial يدق دق contact contacting reach call calling phone ring message chat speak talk email write تواصل أتواصل أكلم أتصل اتصال أراسل محادثة دردشة أكلمكم مراسلة
+support_word: support help helpdesk service team دعم الدعم مساعدة خدمة فريق
+rate: rate rating ratings review reviews star stars feedback score تقييم أقيم قيمت تقييمي نجمة نجوم رأي رأيي
+praise: great good excellent nice happy ممتاز رائع زين حلو شكر
+rude: rude shouting shouted yelled swore swearing insulted insulting disrespectful impolite abusive attitude وقح وقاحة صرخ يصارخ شتم سب غلط أسلوب أسلوبه لائق محترم أدب تعامل
+speeding: speeding speed fast reckless dangerously maniac سرعة مسرع يفحط تهور متهور
+smoke: smoke smoking smoked cigarette vape يدخن دخن تدخين سيجارة زقارة
+film: film filming filmed photo photos photograph camera video recording يصور صور تصوير كاميرا فيديو
+enter: enter entered inside indoors courtyard yard يدخل دخل داخل الحوش حوش صالة غرفة
+permit: allowed permitted ok okay permission normal legal مسموح يسمح يحق عادي ممنوع إذن نظامي يجوز لازم
+tip: tip tips gratuity something effort إكرامية بقشيش حلاوة
+demand: wants want wanting asked asking asks demand demanded demanding insists refuses wont يبي يبغى يطلب طلب طالب طالبني مصر يقول رافض
+identity: identity identify genuine real really proof verify unmarked claiming saying claims sent هوية هويته أتأكد يثبت فعلا حقيقي تابع
+plate: plate plates registration number لوحة لوحته اللوحة رقم
+damage: ran crushed bent off hinges repair دعس انعفس تضررت تضرر يصلح damage damaged damages broke broken break smashed cracked scratched scraped hit reversed knocked ruined destroyed dent كسر كسروا انكسر خرب تلف صدم دعس ضرر أضرار طيح خدش هدم
+property: wall fence gate garage fence flower bed edging tiles paving driveway جدار سور بلاط رصيف حوش بوابة كراج شجرة عمود
+liable: liable responsible insurance insured cover pays يتحمل يعوض مسؤول تأمين يصلح
+task: job duty help assist connect hook climb carry install يساعد يساعدني يركب يشبك يشغل مهمة مهام واجب عمل
+account: account accounts profile membership حساب حسابي حسابات ملف ملفي
+sign_up: register registration signup sign join create open enrol أسجل تسجيل سجل أفتح أنشئ إنشاء أسوي أنضم انضمام اشترك
+age: age old years eighteen sixteen minor adult عمر عمري سن سنة قاصر
+code: code codes digits numbers pin otp رمز الرمز رموز كود الكود أرقام رقم التحقق التأكيد
+login: login log logging signin sign access enter أدخل دخول الدخول تسجيل
+expire: expire expired expires expiry lapsed ran timed منتهي انتهى انتهت ينتهي خلص خلصت
+resend: resend another new again جديد ثاني إعادة
+sms: sms text message texts رسالة رسائل رسايل
+password: password passcode passwords كلمة السر المرور باسوورد الباسوورد سري السري
+forget: forgot forgotten forget remember recall blanked lost نسيت ناسي ناسيه ضيعت مضيع فقدت أتذكر متذكر ضاعت
+stronger: strong stronger safer characters letters numbers symbols symbol requirement حرف أحرف حروف أرقام رموز أقوى يشترط
+locked: locked lock lockout blocked barred banned suspended frozen مقفل انقفل قفل اقفل محظور مغلق أغلق
+tries: attempts tries times goes try trying tried محاولات محاولة مرات مرة أجرب غلطت
+new_number: mobile phone number sim carrier changed جوال جوالي رقمي رقم شريحة شريحتي هاتف هاتفي
+email: email mail inbox إيميل ايميل بريد البريد بريدي
+name: name names spelled surname اسم اسمي أسماء
+erase: delete deleted deleting deletion remove erase wipe close shut deactivate leave أحذف حذف احذف تحذفون أمسح تمسحون أشيل أقفل أغلق إغلاق أسكر سكرت أزيل
+forever: permanently forever good completely ever نهائي نهائيا للأبد
+undo_word: undo recover restore reversible استرجاع أسترجع أرجع يرجع
+fraud: fraud scam scammer scammers fake phishing suspicious impostor claiming pretending link rang نصاب نصابين احتيال محتال مشبوه مزيف رابط غريب ينصب
+data: data information info details records record file بيانات بياناتي معلومات معلوماتي سجل سجلات سجلي بياناتنا
+keep_time: keep kept retain hold store stored storage years تحتفظون يحتفظ تحفظون تبقى تخزنون تخزين سنة سنوات أشهر
+share: share shared sharing sell third parties pass visible تشاركون مشاركة تعطون يطلع يشوف تشوف يعرف
+my_position: location gps position track tracking following switch تتبع موقعي مكاني تراقبون تشوفون
+privacy: privacy private personal confidential خصوصية الخصوصية خصوصيتي شخصية الشخصية خاص
+hacked: hacked hacker stolen compromised breach leaked اختراق اخترق تهكر انسرق تسرب انتشر
+bother: texted messaged keeps wrote social media يراسلني راسلني يكلمني أضافني يزعجني
+ads: ads advert adverts marketing promo promotions promotional offers deals newsletter spam إعلانات إعلان دعاية دعائية تسويق تسويقية عروض عروضكم سبام
+stop_it: stop unsubscribe opt disable off quit أوقف وقف وقفوا إيقاف أتخلص ألغي
+policy: policy policies terms rules conditions updated سياسة السياسة سياسات شروط شروطكم أحكام
+join_supplier: join become partner list listed supply onboard want أنضم ننضم أشتغل نشتغل أعمل أصير نصير تصير شريك
+papers: documents document paperwork papers licence license permit certificate registration أوراق وثائق مستندات رخصة ترخيص سجل تجاري
+fleet_size: tankers trucks fleet lorries couple several وايتات صهاريج أسطول
+commission: commission cut percentage percent share keep sale عمولة العمولة نسبة نسبتكم بالمية تاخذون
+earnings: earnings paid payout transfers settlement مستحقات مستحقاتي أرباح حوالات تحولون
+duty: duties obligations responsibilities responsible must hook obliged supposed التزامات واجبات مسؤوليات يلتزم ملزم المفروض المطلوب
+suspend: suspended suspend suspension switched blocked removed kicked reinstated توقفون إيقاف موقوف موقوفة وقفتوا وقفتوني تعليق انوقف
+job: job jobs work hire hiring career vacancy employ employment وظيفة وظائف عمل شغل أشتغل توظفون توظيف أبحث
+training: training course trained lesson تدريب دورة دورات مؤهلات
+certificate: certificate certificates certified certification approval approved accredited accreditation official شهادة شهادات اعتماد معتمد معتمدة اعتمد نعتمد
+renew: renew renewal extend expiring أجدد تجديد أمدد أمددها
+retest: retest retested second again re إعادة أعيد ثانية رسب
+testing_place: centre center station garage facility test مركز مراكز محطة محطتنا
+paint: paint painting spray signs sign sticker stickers lettering workshop صبغ دهان ملصقات ملصق ورشة ورشتنا ورش
+tracker: tracker trackers device devices gps gadget hardware unit جهاز أجهزة تتبع التتبع
+battery: battery charge power بطارية البطارية شحن
+technical: technical specs specifications demands requirement requirements standard standards مواصفات متطلبات شروط اشتراطات فنية معايير
+material: steel stainless lining lined coating metal plastic material ستانلس معدن مادة بطانة بلاستيك مصنوع
+reuse: carried carry haul previously used convert converted switch before كان ينقل نقل أحول تحويل سبق
+sick: sick ill vomiting throwing fever hospital doctor pain stomach مريض مرض تعب يستفرغ مستشفى المستشفى طبيب ألم بطن حرارة
+threat: threat threatened threatening hit hurt afraid scared break knife attack هدد يهدد هددني تهديد ضرب ضربني اعتدى خايف أخاف
+going_up: rise rising increase climb higher up expensive يرتفع ترتفع يزيد تزيد بترفعون بيزيد غلاء
+robot: automated software robot bot machine program human ai computer روبوت آلي برنامج إنسان
+app: app application download install website site page online تطبيق التطبيق تحميل أحمل موقع صفحة رابط
+who: who whos whom whose مين منو من
+where_word: where whereabouts وين أين اين فين
+why_word: why reason ليش ليه لماذا سبب
+count_word: many number how كم عدد
+cheapest: best cheapest top favourite prefer أفضل أحسن أرخص أشهر
+minerals: ph tds chlorine minerals salt salty salinity hardness calcium ملوحة أملاح كلور معادن حموضة
+near: near nearby close closest nearest around block قريب قريبة أقرب جنب حول
+machine_sale: sell selling sale buy تبيعون بيع أشتري
+breakdown: breakdown died mechanical service عطل تعطل خرب
+owed: owe owed get entitled due أستاهل استاهل حقي آخذ
+guest_need: newborn baby small kids رضيع أطفال عيال
+chance: chance too still already lost forfeited راحت تروح يروح تضيع ألحق لسا
+hand_over: hand give told tell read أعطي أعطيه عطيته أسلم أقول
+silent: silent silence off mute صامت مغلق مقفل
+expense: expenses reimburse claim accounting محاسبة عهدة

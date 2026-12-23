@@ -1,0 +1,93 @@
+{
+  "id": "PRO", "domain": "providers",
+  "title": {"ar": "سياسة المزوّدين والاعتماد", "en": "Provider and accreditation policy"},
+  "intro": {"ar": "شروط الانضمام مزوّدًا، واعتماد الصهاريج والمراكز وأجهزة التتبع.", "en": "Joining as a provider, and accreditation of tankers, centres and trackers."},
+  "clauses": [
+    {"n": 1, "topic": "provider_requirements", "title": {"ar": "شروط الانضمام مزوّدًا", "en": "Requirements to join"},
+     "aliases": {"ar": ["عندي وايت أبغى أشتغل معكم", "شروط المزود", "المستندات المطلوبة"], "en": ["join as a provider", "documents required", "I own tankers"]},
+     "facts": [
+      ["a", "s", "ينضم إلى مورِد من لديه سجل تجاري سارٍ وترخيص من الجهة المختصة لنقل المياه، وأسطول لا يقل عن {provider_min_tankers}.", "To join, you need a valid commercial registration, a water transport licence from the competent authority and at least {provider_min_tankers}."],
+      ["b", "c", "يلزم تأمين سارٍ على كل صهريج يغطي الأضرار التي تلحق بالغير.", "Each tanker needs valid insurance covering damage to others."],
+      ["c", "c", "يلزم أن يكون في كل صهريج عداد مياه وجهاز تتبع معتمد وشهادة اعتماد سارية.", "Each tanker needs a water meter, an approved tracker and a valid accreditation certificate."]
+     ]},
+    {"n": 2, "topic": "provider_steps", "title": {"ar": "خطوات تسجيل المزوّد", "en": "Provider registration steps"},
+     "aliases": {"ar": ["كيف أسجل كمزود", "أنضم لكم", "أقدم كشركة نقل"], "en": ["how to register as a provider", "apply as a supplier", "provider application"]},
+     "facts": [
+      ["a", "p", "افتح بوابة المزوّدين، وأنشئ حساب منشأة، وارفع السجل والترخيص ووثائق التأمين.", "Open the provider portal, create a business account, and upload the registration, licence and insurance."],
+      ["b", "p", "سجّل بيانات كل صهريج وسائق، ثم احجز موعد فحص الصهاريج.", "Add each tanker and driver, then book tanker inspections."],
+      ["c", "p", "انتظر نتيجة المراجعة خلال {provider_review_days}، ثم وقّع الاتفاقية إلكترونيًا.", "Wait for the review, within {provider_review_days}, then sign the agreement online."],
+      ["d", "c", "تبدأ بفترة تجريبية مدتها {provider_trial_days} قبل التفعيل الكامل.", "You start with a trial of {provider_trial_days} before full activation."]
+     ]},
+    {"n": 3, "topic": "payouts", "title": {"ar": "العمولة والمستحقات", "en": "Commission and payouts"},
+     "aliases": {"ar": ["كم تاخذون نسبة", "متى تنزل مستحقاتي"], "en": ["commission rate", "when are providers paid", "payout schedule"]},
+     "facts": [
+      ["a", "s", "عمولة مورِد {commission_pct} من قيمة كل طلب مكتمل، وتُحوّل المستحقات كل {payout_days}.", "Mowred takes {commission_pct} of each completed order and pays providers every {payout_days}."],
+      ["b", "c", "تُخصم من التحويل مبالغ الاسترداد والتعويض التي ثبتت مسؤولية المزوّد عنها.", "Refunds and compensation caused by the provider are deducted from the payout."]
+     ]},
+    {"n": 4, "topic": "provider_duties", "title": {"ar": "التزامات المزوّد", "en": "Provider duties"},
+     "aliases": {"ar": ["وش المطلوب من المزود", "المزود ما قدر يوصل"], "en": ["provider responsibilities", "provider cannot fulfil an order"]},
+     "facts": [
+      ["a", "s", "يلتزم المزوّد بالكمية والنوع والموعد المؤكد، وبالسعر المعلن دون زيادة.", "Providers must meet the confirmed quantity, type and time, at the published price."],
+      ["b", "p", "إذا تعذر التوصيل، يبلغ المزوّد مورِد قبل الموعد ليوفر صهريجًا بديلًا.", "If a delivery cannot be made, the provider tells Mowred before the time so a replacement can be arranged."],
+      ["c", "c", "يحتفظ المزوّد بسجل التعبئة والتعقيم والفحص لكل صهريج، ويقدمه عند الطلب.", "The provider keeps filling, sanitising and inspection records for each tanker and shows them on request."]
+     ]},
+    {"n": 5, "topic": "provider_suspension", "title": {"ar": "مستوى الخدمة وإيقاف المزوّد", "en": "Service level and suspension"},
+     "aliases": {"ar": ["متى يتوقف المزود", "مزود سيئ", "انوقف حسابي كمزود"], "en": ["provider suspended", "bad provider", "minimum rating"]},
+     "facts": [
+      ["a", "s", "يتوقف حساب المزوّد إذا نزل تقييمه عن {min_rating}، أو سُجلت عليه {suspend_complaints} خلال {suspend_window_days}.", "A provider is suspended if its rating falls below {min_rating} or it reaches {suspend_complaints} within {suspend_window_days}."],
+      ["b", "c", "انتهاء الترخيص أو التأمين أو شهادة الصهريج يوقف استقبال الطلبات فورًا.", "An expired licence, insurance or tanker certificate stops new orders immediately."],
+      ["c", "n", "لاستعادة الحساب، يقدم المزوّد خطة تصحيح ويجتاز فترة تجريبية جديدة.", "To return, the provider submits a correction plan and passes a new trial period."]
+     ]},
+    {"n": 6, "topic": "driver_requirements", "title": {"ar": "متطلبات السائقين", "en": "Driver requirements"},
+     "aliases": {"ar": ["أبغى أشتغل سائق", "شروط السائق", "تدريب السائقين"], "en": ["become a driver", "driver requirements", "driver training"]},
+     "facts": [
+      ["a", "s", "يعمل السائق تحت حساب مزوّد مسجل، ويحتاج رخصة قيادة سارية تناسب وزن الصهريج.", "Drivers work under a registered provider and need a valid licence for the tanker's weight."],
+      ["b", "p", "يجتاز السائق تدريب مورِد على سلامة المياه والتفريغ والتعامل مع العملاء قبل أول طلب.", "Drivers complete Mowred training on water safety, unloading and customer service before the first order."],
+      ["c", "c", "لا يوظف مورِد السائقين مباشرة.", "Mowred does not employ drivers directly."]
+     ]},
+    {"n": 7, "topic": "tanker_cert", "domain": "accreditation", "title": {"ar": "اعتماد الصهريج", "en": "Tanker accreditation"},
+     "aliases": {"ar": ["شهادة اعتماد الصهريج", "أفحص الوايت", "تجديد الشهادة"], "en": ["tanker certificate", "tanker inspection", "renew certification"]},
+     "facts": [
+      ["a", "s", "شهادة اعتماد الصهريج سارية لمدة {cert_months}، وتصدر بعد اجتياز الفحص في مركز معتمد.", "A tanker certificate lasts {cert_months} and is issued after passing inspection at an approved centre."],
+      ["b", "p", "احجز الموعد من بوابة المزوّدين، وأحضر الصهريج فارغًا ونظيفًا مع وثائقه.", "Book through the provider portal, and bring the tanker empty and clean with its papers."],
+      ["c", "p", "يشمل الفحص جسم الخزان وإحكام الإغلاق والعداد والخراطيم وجهاز التتبع والكتابة على الجوانب.", "Inspection covers the tank body, seals, meter, hoses, tracker and side markings."],
+      ["d", "c", "تتوقف الطلبات على الصهريج في يوم انتهاء شهادته.", "The tanker stops receiving orders the day its certificate expires."]
+     ]},
+    {"n": 8, "topic": "inspection_fee", "domain": "accreditation", "title": {"ar": "رسوم الفحص وإعادته", "en": "Inspection fee and re-inspection"},
+     "aliases": {"ar": ["كم رسوم الفحص", "الصهريج ما اجتاز الفحص"], "en": ["inspection cost", "failed inspection", "re-inspection"]},
+     "facts": [
+      ["a", "s", "رسوم فحص الصهريج {inspection_fee}، ويستغرق الفحص {inspection_minutes} تقريبًا.", "A tanker inspection costs {inspection_fee} and takes about {inspection_minutes}."],
+      ["b", "c", "إذا لم يجتز الصهريج، تكون إعادة الفحص مجانية خلال {reinspect_days}.", "If the tanker fails, re-inspection is free within {reinspect_days}."],
+      ["c", "c", "يدفع المزوّد هذه الرسوم، ولا علاقة لها بسعر التوصيل للعميل.", "The provider pays this fee. It has nothing to do with the customer's delivery price."]
+     ]},
+    {"n": 9, "topic": "centers", "domain": "accreditation", "title": {"ar": "اعتماد مراكز الفحص", "en": "Approving inspection centres"},
+     "aliases": {"ar": ["أفتح مركز فحص", "شروط مركز الاعتماد"], "en": ["become an inspection centre", "centre requirements"]},
+     "facts": [
+      ["a", "s", "يُعتمد مركز الفحص إذا كان نشاطه المسجل فحص المركبات أو تصنيع الخزانات، وطاقته لا تقل عن {center_daily}.", "A centre qualifies if its registered activity is vehicle inspection or tank manufacturing and it can handle at least {center_daily}."],
+      ["b", "p", "يقدم المركز طلبه مع السجل التجاري وقائمة الفنيين وصور الموقع ومعدات السلامة.", "The centre applies with its registration, technician list, site photos and safety equipment."],
+      ["c", "c", "يصدر القرار خلال {accreditation_days} بعد زيارة ميدانية.", "A decision is made within {accreditation_days}, after a site visit."],
+      ["d", "c", "لا يفحص المركز صهاريج يملكها أو يشغلها.", "A centre may not inspect tankers it owns or operates."]
+     ]},
+    {"n": 10, "topic": "workshops", "domain": "accreditation", "title": {"ar": "اعتماد ورش التجهيز", "en": "Approving fitting workshops"},
+     "aliases": {"ar": ["ورشة دهان الصهاريج", "كتابة نوع المياه على الصهريج"], "en": ["workshop approval", "tanker painting and markings"]},
+     "facts": [
+      ["a", "s", "تُعتمد ورشة الدهان والكتابة إذا كان نشاطها تصنيع الصهاريج أو تجهيزها، وتستطيع إنجاز {workshop_weekly} على الأقل.", "A painting and marking workshop qualifies if it builds or fits tankers and can finish at least {workshop_weekly}."],
+      ["b", "p", "ترفق الورشة نماذج من عملها، وتتعهد باستخدام ألوان مورِد وعباراته المعتمدة لكل نوع مياه.", "The workshop attaches work samples and commits to Mowred's approved colours and wording for each water type."],
+      ["c", "c", "يصدر القرار خلال {accreditation_days}.", "A decision is made within {accreditation_days}."]
+     ]},
+    {"n": 11, "topic": "trackers", "domain": "accreditation", "title": {"ar": "اعتماد أجهزة التتبع", "en": "Approving tracking devices"},
+     "aliases": {"ar": ["شركة أجهزة تتبع", "مواصفات جهاز التتبع"], "en": ["tracking device company", "GPS tracker requirements"]},
+     "facts": [
+      ["a", "s", "يُعتمد جهاز التتبع قبل تركيبه إذا كان يرسل الموقع كل {tracker_seconds}، وبطاريته تكفي {tracker_battery_days} دون شحن.", "A tracker is approved before installation if it reports every {tracker_seconds} and its battery lasts {tracker_battery_days} without charging."],
+      ["b", "p", "ترسل الشركة جهازًا للتجربة ووثائق الربط التقني، ثم يُختبر على صهريج فعلي.", "The company sends a test unit and integration documents, and it is tried on a real tanker."],
+      ["c", "c", "تلتزم الشركة بتركيب الجهاز في مركزها أو في موقع الصهريج، وبإصلاح الأعطال.", "The company installs the device at its centre or at the tanker's location and repairs faults."]
+     ]},
+    {"n": 12, "topic": "tanker_specs", "domain": "accreditation", "title": {"ar": "مواصفات الصهريج", "en": "Tanker specifications"},
+     "aliases": {"ar": ["من وش مصنوع الخزان", "شروط صهريج مياه الشرب", "ألوان الصهاريج"], "en": ["tanker material", "drinking water tanker requirements", "tanker colours"]},
+     "facts": [
+      ["a", "s", "خزان مياه الشرب يكون مبطنًا بمادة آمنة للغذاء ومقاومة للصدأ، وله فتحة علوية بغطاء محكم.", "A drinking water tank has a food-safe, rust-resistant lining and a top opening with a tight lid."],
+      ["b", "c", "تُكتب السعة ونوع المياه ورقم الشهادة بخط واضح على الجانبين والخلف.", "Size, water type and certificate number are clearly written on both sides and the back."],
+      ["c", "c", "الصهريج الذي نقل مياهًا غير صالحة للشرب أو معالجة لا يُحوّل إلى مياه الشرب.", "A tanker that has carried non-drinking or treated water cannot be switched to drinking water."]
+     ]}
+  ]
+}

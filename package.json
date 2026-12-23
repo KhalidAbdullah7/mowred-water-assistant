@@ -1,0 +1,32 @@
+{
+  "name": "mowred-water-assistant",
+  "version": "1.2.0",
+  "private": true,
+  "description": "Mowred, a bilingual cited guide to ordering water tankers. Educational demo.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "python scripts/build.py",
+    "start": "node scripts/serve.mjs 8080",
+    "test": "python scripts/build.py --check && node --test tests/engine.test.mjs tests/safety.test.mjs tests/integrity.test.mjs tests/wording.test.mjs",
+    "test:ui": "playwright test",
+    "vendor:model": "node scripts/vendor-model.mjs",
+    "measure:wording": "node scripts/measure-wording.mjs",
+    "review:lines": "node scripts/review-lines.mjs",
+    "tune": "node scripts/tune.mjs",
+    "eval:dev": "node scripts/evaluate.mjs dev",
+    "eval:seen": "node scripts/evaluate.mjs round1 && node scripts/evaluate.mjs round2",
+    "practice": "node scripts/practice.mjs",
+    "scorecard": "node scripts/evaluate.mjs card && node scripts/readme.mjs",
+    "parity": "node scripts/parity.mjs",
+    "shots": "node scripts/shots.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "4.3.2"
+  }
+}

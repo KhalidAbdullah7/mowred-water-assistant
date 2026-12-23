@@ -1,0 +1,64 @@
+{
+  "id": "ACC", "domain": "account",
+  "title": {"ar": "سياسة الحساب", "en": "Account policy"},
+  "intro": {"ar": "إنشاء الحساب والدخول إليه وحمايته وحذفه.", "en": "Creating, signing in to, protecting and deleting an account."},
+  "clauses": [
+    {"n": 1, "topic": "create_account", "title": {"ar": "إنشاء الحساب", "en": "Creating an account"},
+     "aliases": {"ar": ["أسوي حساب", "تسجيل عميل جديد", "فتح حساب"], "en": ["sign up", "new customer account", "register as a customer"]},
+     "facts": [
+      ["a", "s", "تنشئ حساب العميل برقم جوالك مجانًا، ويُشترط ألا يقل عمرك عن {min_age}.", "Create a customer account with your mobile number for free. You must be at least {min_age} old."],
+      ["b", "p", "اضغط «حساب جديد» وأدخل الاسم ورقم الجوال.", "Tap “New account” and enter your name and mobile number."],
+      ["c", "p", "اكتب رمز التحقق الذي يصلك، ثم اختر كلمة مرور لا تقل عن {password_min}، فيها حروف إنجليزية كبيرة وصغيرة ورقم.", "Type the verification code you receive, then choose a password of at least {password_min}, with upper and lower case letters and a number."],
+      ["d", "c", "لكل رقم جوال حساب واحد.", "Each mobile number can have one account."]
+     ]},
+    {"n": 2, "topic": "otp", "title": {"ar": "رمز التحقق", "en": "Verification code"},
+     "aliases": {"ar": ["ما وصلني رمز التحقق", "الكود منتهي", "رسالة التفعيل"], "en": ["did not get the code", "OTP expired", "resend the code"]},
+     "facts": [
+      ["a", "s", "رمز التحقق صالح لمدة {otp_minutes}، ثم تحتاج إلى رمز جديد.", "A verification code is valid for {otp_minutes}. After that you need a new one."],
+      ["b", "p", "تأكد من رقم الجوال وقوة الشبكة، ثم اطلب رمزًا جديدًا بعد انتهاء العداد.", "Check the mobile number and signal, then request a new code when the countdown ends."],
+      ["c", "c", "استخدم آخر رمز وصلك، لأن طلب رمز جديد يلغي ما قبله.", "Use the latest code. Requesting a new one cancels the earlier ones."]
+     ]},
+    {"n": 3, "topic": "forgot_password", "title": {"ar": "استعادة كلمة المرور", "en": "Recovering a password"},
+     "aliases": {"ar": ["نسيت الباسوورد", "ما أقدر أدخل", "ضاعت كلمة السر"], "en": ["forgot my password", "cannot log in", "reset password"]},
+     "facts": [
+      ["a", "p", "في صفحة الدخول اختر «نسيت كلمة المرور» وأدخل رقم جوالك.", "On the sign-in page choose “Forgot password” and enter your mobile number."],
+      ["b", "p", "أدخل رمز التحقق خلال {otp_minutes}، ثم اكتب كلمة مرور جديدة.", "Enter the verification code within {otp_minutes}, then type a new password."],
+      ["c", "c", "بعد التغيير تنتهي الجلسات المفتوحة على كل الأجهزة.", "After the change, open sessions end on all devices."]
+     ]},
+    {"n": 4, "topic": "change_password", "title": {"ar": "تغيير كلمة المرور", "en": "Changing a password"},
+     "aliases": {"ar": ["أغير الرقم السري", "شروط كلمة المرور"], "en": ["change my password", "password requirements"]},
+     "facts": [
+      ["a", "p", "افتح «ملفي»، ثم «الأمان»، ثم «تغيير كلمة المرور».", "Open “Profile”, then “Security”, then “Change password”."],
+      ["b", "p", "أدخل الكلمة الحالية ثم الجديدة، وأكّد التغيير.", "Enter the current password, then the new one, and confirm."],
+      ["c", "c", "يجب ألا تقل عن {password_min}، وأن تجمع حروفًا إنجليزية كبيرة وصغيرة ورقمًا.", "It needs at least {password_min}, with upper and lower case letters and a number."]
+     ]},
+    {"n": 5, "topic": "locked", "title": {"ar": "قفل الحساب", "en": "Locked account"},
+     "aliases": {"ar": ["حسابي مقفل", "انقفل علي الدخول", "محاولات كثيرة"], "en": ["account locked", "too many attempts", "locked out"]},
+     "facts": [
+      ["a", "s", "يُقفل الدخول {lock_minutes} بعد {lock_attempts} غير صحيحة، ثم يُفتح تلقائيًا.", "Sign-in locks for {lock_minutes} after {lock_attempts} fail, then unlocks by itself."],
+      ["b", "p", "انتظر انتهاء المدة، أو استعد كلمة المرور من «نسيت كلمة المرور» لفتحه مباشرة.", "Wait it out, or reset the password through “Forgot password” to unlock it right away."],
+      ["c", "c", "إذا لم تكن أنت من حاول الدخول، غيّر كلمة المرور وأبلغ الدعم.", "If those attempts were not yours, change the password and tell support."]
+     ]},
+    {"n": 6, "topic": "update_details", "title": {"ar": "تحديث بيانات الحساب", "en": "Updating account details"},
+     "aliases": {"ar": ["غيرت رقم جوالي", "أعدل اسمي", "تحديث الإيميل"], "en": ["change my phone number", "edit my name", "update email"]},
+     "facts": [
+      ["a", "p", "افتح «ملفي»، ثم «بياناتي»، وعدّل الاسم أو البريد أو رقم الجوال.", "Open “Profile”, then “My details”, and edit the name, email or mobile number."],
+      ["b", "c", "تغيير رقم الجوال يحتاج إلى رمز تحقق على الرقمين القديم والجديد.", "Changing the mobile number needs a verification code on both the old and new numbers."],
+      ["c", "c", "إذا لم يعد الرقم القديم معك، يتحقق الدعم من هويتك قبل التغيير.", "If you no longer have the old number, support verifies your identity first."]
+     ]},
+    {"n": 7, "topic": "delete_account", "title": {"ar": "حذف الحساب", "en": "Deleting an account"},
+     "aliases": {"ar": ["أحذف حسابي", "إغلاق الحساب نهائيًا"], "en": ["delete my account", "close my account"]},
+     "facts": [
+      ["a", "s", "يُحذف الحساب خلال {account_delete_days} من طلبك، ولا يمكن استرجاعه بعدها.", "The account is deleted within {account_delete_days} of your request and cannot be recovered."],
+      ["b", "p", "أكمل الطلبات القائمة واسترد رصيد المحفظة أولًا، ثم اختر «حذف الحساب» من «ملفي».", "Finish open orders and take out your wallet balance first, then choose “Delete account” in “Profile”."],
+      ["c", "c", "تبقى الفواتير وسجل الطلبات محفوظة لمدة {retention_months}، ثم تُمحى.", "Invoices and order records are kept for {retention_months}, then erased."]
+     ]},
+    {"n": 8, "topic": "account_safety", "title": {"ar": "حماية الحساب", "en": "Keeping the account safe"},
+     "aliases": {"ar": ["أحد يطلب الكود مني", "رسالة احتيال", "انسرق حسابي"], "en": ["someone asked for my code", "scam message", "account hacked"]},
+     "facts": [
+      ["a", "s", "لن يطلب منك أي موظف أو سائق كلمة المرور أو رمز التحقق.", "No employee or driver will ever ask for your password or verification code."],
+      ["b", "p", "إذا شاركت الرمز مع أحد، غيّر كلمة المرور فورًا وأنهِ الجلسات من صفحة «الأمان».", "If you shared a code, change your password at once and end all sessions under “Security”."],
+      ["c", "c", "رمز الاستلام مختلف، فهو للسائق وبعد التفريغ فقط.", "The receipt code is different. It is for the driver, and only after unloading."]
+     ]}
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "ar": [
+    {
+      "id": "ORD-1f",
+      "source": "إذا انتهت مهلة الدفع سقط الطلب بلا رسوم، ويمكنك اختيار العرض من جديد.",
+      "output": "إذا انتهت مهلة الدفع، سقط الطلب بلا رسوم، ويمكنك اختيار العرض من جديد."
+    },
+    {
+      "id": "ORD-2b",
+      "source": "للحجز المسبق، اختر «موعد لاحق» ثم اليوم وفترة الوصول المناسبة.",
+      "output": "للحجز المسبق، اختر «موعد لاحق»، ثم اليوم وفترة الوصول المناسبة."
+    },
+    {
+      "id": "ORD-3a",
+      "source": "جهّز مدخلًا خاليًا بعرض 4 أمتار على الأقل، وخزانًا مفتوحًا يمكن الوصول إليه.",
+      "output": "جهز مدخلًا خاليًا بعرض 4 أمتار على الأقل، وخزانًا مفتوحًا يمكن الوصول إليه."
+    },
+    {
+      "id": "ORD-3d",
+      "source": "احرص على وجود شخص يستلم ويعطي السائق رمز الاستلام بعد التفريغ.",
+      "output": "احرص على وجود شخص يستلم، ويعطي السائق رمز الاستلام بعد التفريغ."
+    },
+    {
+      "id": "ORD-3e",
+      "source": "إذا تعذر دخول الصهريج بسبب الموقع، تُحسب زيارة متعذرة رسومها 50 ريالًا.",
+      "output": "إذا تعذر دخول الصهريج بسبب الموقع، تُحسب الزيارة المتعذرة برسومها 50 ريالًا."
+    },
+    {
+      "id": "ORD-4a",
+      "source": "عدم ظهور عروض يعني أن الصهاريج القريبة محجوزة أو أن السعة المختارة غير متاحة الآن.",
+      "output": "عدم ظهور العروض يعني أن الصهاريج القريبة محجوزة أو أن السعة المختارة غير متاحة الآن."
+    },
+    {
+      "id": "ORD-5b",
+      "source": "قدّم الطلب من حساب الأعمال، وأرفق السجل التجاري وعناوين التوصيل والكميات المتوقعة.",
+      "output": "قدم الطلب من حساب الأعمال، وأرفق السجل التجاري وعناوين التوصيل والكميات المتوقعة."
+    },
+    {
+      "id": "TRK-4a",
+      "source": "يُثبت الاستلام برمز من 4 أرقام يظهر في صفحة الطلب، تعطيه للسائق بعد انتهاء التفريغ.",
+      "output": "يُثبت الاستلام برمز من 4 أرقام يظهر في صفحة الطلب، وتُعطيه للسائق بعد انتهاء التفريغ."
+    },
+    {
+      "id": "ORD-1a",
+      "source": "يبدأ طلب الصهريج بتحديد موقعك، ويُعد مؤكدًا عند نجاح الدفع وظهور رقم الطلب.",
+      "output": "يبدأ طلب الصهريج بتحديد موقعك، ويُعد مؤكدًا عند نجاح الدفع وظهور رقم الطلب."
+    },
+    {
+      "id": "ORD-1b",
+      "source": "حدد موقع التوصيل على الخريطة أو اختر عنوانًا محفوظًا.",
+      "output": "حدد موقع التوصيل على الخريطة أو اختر عنوانًا محفوظًا."
+    },
+    {
+      "id": "ORD-1c",
+      "source": "اختر نوع المياه، ثم سعة الصهريج: 12 طنًا أو 19 طنًا أو 32 طنًا.",
+      "output": "اختر نوع المياه، ثم سعة الصهريج: 12 طنًا أو 19 طنًا أو 32 طنًا."
+    },
+    {
+      "id": "ORD-1d",
+      "source": "قارن عروض المزوّدين حسب التقييم وموعد الوصول، واختر العرض المناسب.",
+      "output": "قارن عروض المزوّدين حسب التقييم وموعد الوصول، واختر العرض المناسب."
+    }
+  ],
+  "en": [
+    {
+      "id": "ORD-1c",
+      "source": "Choose the water type, then the tanker size: 12 tons, 19 tons or 32 tons.",
+      "output": "Choose the water type, then the tanker size: 12 tons, 19 tons, or 32 tons."
+    },
+    {
+      "id": "ORD-4a",
+      "source": "No offers means nearby tankers are booked or the chosen size is not free right now.",
+      "output": "No offers means nearby tankers are booked, or the chosen size is not free right now."
+    },
+    {
+      "id": "ORD-5d",
+      "source": "Either side can end the contract with 14 days of notice.",
+      "output": "Either side can end the contract with 14 days' notice."
+    },
+    {
+      "id": "TRK-1a",
+      "source": "Follow your order in “My orders”. It shows one state: confirmed, preparing, on the way, arrived, completed or cancelled.",
+      "output": "Follow your order in “My orders”. It shows one state: confirmed, preparing, on the way, arrived, completed, or cancelled."
+    },
+    {
+      "id": "TRK-1b",
+      "source": "Open “My orders” and select the order number to see its state and expected arrival.",
+      "output": "Open “My orders”, then select the order number to see its state and expected arrival."
+    },
+    {
+      "id": "TRK-2b",
+      "source": "On the order page tap “Map” to see the tanker and the remaining distance.",
+      "output": "On the order page, tap “Map” to see the tanker and the remaining distance."
+    },
+    {
+      "id": "TRK-3a",
+      "source": "A tanker location that stops updating does not mean the delivery stopped. Signal can drop on some roads.",
+      "output": "A tanker location that stops updating does not mean delivery stopped; signal can drop on some roads."
+    },
+    {
+      "id": "TRK-3d",
+      "source": "Message the provider from the order page if the expected time passes with no update.",
+      "output": "Message the provider from the order page if the expected time passes without any update."
+    },
+    {
+      "id": "ORD-1a",
+      "source": "A tanker order starts with your location and is confirmed once payment succeeds and an order number appears.",
+      "output": "A tanker order starts with your location and is confirmed once payment succeeds and an order number appears."
+    },
+    {
+      "id": "ORD-1b",
+      "source": "Set the delivery point on the map or pick a saved address.",
+      "output": "Set the delivery point on the map or pick a saved address."
+    },
+    {
+      "id": "ORD-1d",
+      "source": "Compare provider offers by rating and arrival time, then select one.",
+      "output": "Compare provider offers by rating and arrival time, then select one."
+    },
+    {
+      "id": "ORD-1e",
+      "source": "Pay within 15 minutes so the provider starts preparing the tanker.",
+      "output": "Pay within 15 minutes so the provider starts preparing the tanker."
+    }
+  ]
+}

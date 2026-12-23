@@ -1,0 +1,61 @@
+{
+  "id": "REF", "domain": "refund",
+  "title": {"ar": "سياسة الاسترداد", "en": "Refund policy"},
+  "intro": {"ar": "متى يعود المبلغ إليك، وكيف تطلبه، وكم يستغرق وصوله.", "en": "When you get money back, how to ask for it and how long it takes."},
+  "clauses": [
+    {"n": 1, "topic": "refund_cases", "title": {"ar": "حالات الاسترداد", "en": "Refund cases"},
+     "aliases": {"ar": ["متى يحق لي أسترد", "ترجعون الفلوس", "أبغى فلوسي"], "en": ["am I entitled to a refund", "money back", "when can I get a refund"]},
+     "facts": [
+      ["a", "s", "تسترد المبلغ كاملًا إذا لم يصل الصهريج، أو أُلغي الطلب قبل انطلاقه، أو وصل نوع مختلف، أو ثبتت مشكلة في جودة المياه.", "You get a full refund if the tanker never came, the order was cancelled before it left, the type was wrong or a quality problem was confirmed."],
+      ["b", "c", "تسترد جزءًا من المبلغ إذا نقصت الكمية عن الحد المسموح أو ألغيت بعد انطلاق الصهريج.", "You get a partial refund if the quantity was short beyond the allowed limit or you cancelled after the tanker left."]
+     ]},
+    {"n": 2, "topic": "refund_deadline", "title": {"ar": "مهلة طلب الاسترداد", "en": "Refund deadline"},
+     "aliases": {"ar": ["كم عندي وقت أطلب استرداد", "آخر موعد للاسترداد", "فات اليوم"], "en": ["how long do I have to claim", "deadline for refund", "is it too late to ask for a refund"]},
+     "facts": [
+      ["a", "s", "قدّم طلب الاسترداد في {refund_request}، قبل منتصف الليل.", "Submit the refund request on {refund_request}, before midnight."],
+      ["b", "c", "يُستثنى بلاغ جودة المياه، فيبقى الاسترداد متاحًا فيه خلال {complaint_hours} من التوصيل.", "Water quality reports are the exception. A refund stays open for them within {complaint_hours} of delivery."],
+      ["c", "c", "الإلغاء لا يحتاج إلى طلب استرداد لأن المبلغ يُعاد تلقائيًا، وبلاغ «لم أستلم الطلب» متاح حتى يُغلق الطلب.", "Cancellations need no request because the refund is automatic. The “I did not receive this” report stays open until the order closes."]
+     ]},
+    {"n": 3, "topic": "refund_steps", "title": {"ar": "خطوات طلب الاسترداد", "en": "How to request a refund"},
+     "aliases": {"ar": ["كيف أسترد المبلغ", "طريقة الاسترداد", "أرفع طلب استرداد"], "en": ["how to request a refund", "refund form", "steps to get my money back"]},
+     "facts": [
+      ["a", "p", "افتح الطلب من «طلباتي» واضغط «طلب استرداد».", "Open the order in “My orders” and tap “Request refund”."],
+      ["b", "p", "اختر السبب، وأرفق ما يوضح المشكلة مثل صورة العداد أو الصهريج.", "Choose the reason and attach proof such as a photo of the meter or the tanker."],
+      ["c", "p", "حدد هل تريد المبلغ في محفظة مورِد أم على البطاقة، ثم أرسل الطلب.", "Say whether you want the money in the Mowred wallet or on the card, then submit."],
+      ["d", "n", "تابع القرار من خانة «الاسترداد» في صفحة الطلب.", "Follow the decision under “Refund” on the order page."]
+     ]},
+    {"n": 4, "topic": "refund_time", "title": {"ar": "مدة المراجعة ووصول المبلغ", "en": "Review and payout time"},
+     "aliases": {"ar": ["متى ترجع فلوسي", "كم يوم ياخذ الاسترداد", "ما وصلني المبلغ المسترد"], "en": ["when will I get my money", "refund not received yet", "how many days for a refund"]},
+     "facts": [
+      ["a", "s", "يُراجع طلب الاسترداد خلال {refund_review_days}، وبعد قبوله يصل المبلغ إلى المحفظة خلال {wallet_refund_hours} أو إلى البطاقة خلال {card_refund_days}.", "A refund request is reviewed within {refund_review_days}. Once approved, the money reaches the wallet within {wallet_refund_hours} or the card within {card_refund_days}."],
+      ["b", "c", "الاسترداد التلقائي لا يمر بالمراجعة، فتبدأ مدة التحويل من وقت الإلغاء.", "Automatic refunds skip the review, so the transfer time starts when the order is cancelled."],
+      ["c", "n", "إذا انتهت المدة ولم يصل المبلغ، افتح شكوى واختر «استرداد متأخر».", "If the time passes and nothing arrives, open a complaint and choose “Late refund”."]
+     ]},
+    {"n": 5, "topic": "refund_method", "title": {"ar": "وسيلة إعادة المبلغ", "en": "Where the money goes"},
+     "aliases": {"ar": ["وين ترجع الفلوس", "يرجع على البطاقة ولا المحفظة", "تحويل لحساب ثاني"], "en": ["refund to card or wallet", "refund to another account", "original payment method"]},
+     "facts": [
+      ["a", "s", "يعود المبلغ إلى وسيلة الدفع الأصلية، أو إلى محفظة مورِد إذا اخترتها لأنها أسرع.", "The money returns to the original payment method, or to the Mowred wallet if you choose it for speed."],
+      ["b", "c", "لا يُحوّل المبلغ إلى بطاقة أو حساب باسم شخص آخر.", "Refunds are not sent to a card or account in someone else's name."]
+     ]},
+    {"n": 6, "topic": "not_received", "title": {"ar": "الدفع دون تأكد الاستلام", "en": "Paid but receipt not confirmed"},
+     "aliases": {"ar": ["دفعت وما وصل شي", "الطلب مكتمل وأنا ما استلمت", "ما تأكد الاستلام"], "en": ["paid but nothing arrived", "marked delivered but I got nothing", "receipt never confirmed"]},
+     "facts": [
+      ["a", "s", "إذا دفعت ولم يتأكد استلامك للمياه، يعود المبلغ كاملًا بعد مراجعة مسار الصهريج وعداده.", "If you paid and receipt was not confirmed, the full amount is returned after checking the tanker's route and meter."],
+      ["b", "p", "تأكد أن رمز الاستلام لم يُعطَ للسائق، ثم اضغط «لم أستلم الطلب» في صفحة الطلب.", "Make sure the receipt code was not given to the driver, then tap “I did not receive this” on the order page."],
+      ["c", "c", "إدخال رمز الاستلام يعني أن الطلب وصل، ويتحول الاعتراض بعده إلى شكوى.", "Entering the receipt code means the order arrived. Any objection after that becomes a complaint."]
+     ]},
+    {"n": 7, "topic": "partial_refund", "title": {"ar": "الاسترداد الجزئي", "en": "Partial refunds"},
+     "aliases": {"ar": ["يرجعون فرق الكمية", "كم أسترد إذا نقصت المويه"], "en": ["refund the difference", "refund for missing water", "part of the amount"]},
+     "facts": [
+      ["a", "s", "عند نقص الكمية يُحسب المبلغ المسترد بنسبة ما نقص من قيمة الطلب.", "For a short delivery, the refund equals the missing share of the order price."],
+      ["b", "c", "يحتاج الطلب إلى صورة العداد أو قراءته المسجلة، وأن يتجاوز النقص {shortage_pct}.", "It needs a photo of the meter or its logged reading, and a shortage above {shortage_pct}."]
+     ]},
+    {"n": 8, "topic": "no_refund", "title": {"ar": "حالات لا تُسترد", "en": "What is not refunded"},
+     "aliases": {"ar": ["رفضتم الاسترداد", "ليش ما أسترد", "زاد الماء عن خزاني"], "en": ["refund rejected", "non refundable", "why was my refund refused"]},
+     "facts": [
+      ["a", "s", "لا يُسترد ثمن مياه فُرّغت سليمة وبالكمية المطلوبة، ولا مياه زادت على سعة خزانك.", "There is no refund for sound water delivered in the right quantity, or for water your tank could not hold."],
+      ["b", "c", "لا تُسترد رسوم الزيارة المتعذرة إذا كان سببها غياب المستلم أو صعوبة الموقع.", "The missed visit fee is not returned when the cause was an absent recipient or a difficult site."],
+      ["c", "n", "إذا رأيت أن الرفض غير صحيح، اعترض عليه خلال {appeal_days} من القرار.", "If you think a rejection is wrong, appeal within {appeal_days} of the decision."]
+     ]}
+  ]
+}

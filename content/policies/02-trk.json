@@ -1,0 +1,43 @@
+{
+  "id": "TRK", "domain": "tracking",
+  "title": {"ar": "سياسة التتبع والاستلام", "en": "Tracking and receipt policy"},
+  "intro": {"ar": "حالات الطلب، وظهور الصهريج على الخريطة، وكيف يُثبت الاستلام.", "en": "Order states, the live map and how delivery is confirmed."},
+  "clauses": [
+    {"n": 1, "topic": "order_status", "title": {"ar": "متابعة حالة الطلب", "en": "Following the order status"},
+     "aliases": {"ar": ["وين طلبي", "وين وصل الوايت", "حالة الطلب"], "en": ["where is my order", "order progress", "check status"]},
+     "facts": [
+      ["a", "s", "تتابع طلبك من صفحة «طلباتي»، وتظهر حالته: مؤكد، قيد التجهيز، في الطريق، وصل، مكتمل، أو ملغى.", "Follow your order in “My orders”. It shows one state: confirmed, preparing, on the way, arrived, completed or cancelled."],
+      ["b", "p", "افتح «طلباتي» واختر رقم الطلب لترى الحالة والوقت المتوقع للوصول.", "Open “My orders” and select the order number to see its state and expected arrival."],
+      ["c", "c", "يصلك إشعار عند كل تغيّر في الحالة، والوقت المتوقع تقدير يتحدّث مع حركة الطريق.", "You get a notification at each change. The expected time is an estimate that updates with traffic."]
+     ]},
+    {"n": 2, "topic": "live_map", "title": {"ar": "الموقع المباشر على الخريطة", "en": "Live location on the map"},
+     "aliases": {"ar": ["أشوف السائق على الخريطة", "تتبع مباشر", "متى يظهر الموقع"], "en": ["see the driver on the map", "live tracking", "when does the map appear"]},
+     "facts": [
+      ["a", "s", "تظهر الخريطة المباشرة من لحظة تحرك الصهريج إليك حتى وصوله.", "The live map runs from the moment the tanker sets off until it arrives."],
+      ["b", "p", "من صفحة الطلب اضغط «الخريطة» لترى مكان الصهريج والمسافة المتبقية.", "On the order page tap “Map” to see the tanker and the remaining distance."],
+      ["c", "c", "يتحدّث الموقع كل {tracker_seconds}، ويختفي بعد اكتمال التفريغ.", "The position refreshes every {tracker_seconds} and disappears once unloading is done."]
+     ]},
+    {"n": 3, "topic": "tracking_fault", "title": {"ar": "تعذر ظهور الموقع", "en": "Location not showing"},
+     "aliases": {"ar": ["التتبع ما يشتغل", "الخريطة معلقة", "السائق ما يتحرك على الخريطة"], "en": ["tracking not working", "map is frozen", "driver not moving on the map"]},
+     "facts": [
+      ["a", "s", "توقف تحديث موقع الصهريج لا يعني توقف التوصيل، فقد تنقطع الإشارة في بعض الطرق.", "A tanker location that stops updating does not mean the delivery stopped. Signal can drop on some roads."],
+      ["b", "p", "حدّث صفحة الطلب وتأكد أن جوالك متصل بالإنترنت.", "Refresh the order page and check your phone's connection."],
+      ["c", "p", "إذا بقيت الحالة «قيد التجهيز» فالصهريج لم ينطلق بعد، ولهذا لا تظهر الخريطة.", "If the state is still “preparing”, the tanker has not left yet, so there is no map."],
+      ["d", "p", "راسل المزوّد من صفحة الطلب إذا مر الوقت المتوقع ولم يتحدّث الموقع.", "Message the provider from the order page if the expected time passes with no update."]
+     ]},
+    {"n": 4, "topic": "receipt_code", "title": {"ar": "رمز الاستلام", "en": "Receipt code"},
+     "aliases": {"ar": ["كيف أأكد الاستلام", "السائق طلب الرمز", "كود التسليم"], "en": ["confirm delivery", "driver asked for a code", "delivery code"]},
+     "facts": [
+      ["a", "s", "يُثبت الاستلام برمز من {receipt_code_digits} يظهر في صفحة الطلب، تعطيه للسائق بعد انتهاء التفريغ.", "Delivery is confirmed with a code of {receipt_code_digits} on the order page, given to the driver after unloading."],
+      ["b", "p", "راجع قراءة العداد ونوع المياه ونظافة المكان قبل إعطاء الرمز.", "Check the meter reading, the water type and the area before sharing the code."],
+      ["c", "c", "لا تعطِ الرمز قبل التفريغ، لأنه إقرار منك بأن الخدمة وصلت.", "Do not share the code before unloading. It is your confirmation that the service arrived."],
+      ["d", "c", "إذا كان التوصيل ناقصًا أو مختلفًا، فلا تعطِ الرمز وافتح بلاغًا من صفحة الطلب.", "If the delivery is short or wrong, keep the code and open a report from the order page."]
+     ]},
+    {"n": 5, "topic": "auto_close", "title": {"ar": "إغلاق الطلب تلقائيًا", "en": "Automatic closing"},
+     "aliases": {"ar": ["نسيت أعطي الرمز", "الطلب ما زال مفتوح", "اكتمل الطلب لحاله"], "en": ["forgot to confirm", "order still open", "order closed by itself"]},
+     "facts": [
+      ["a", "s", "إذا سجّل العداد تفريغًا ولم يُدخل الرمز ولم تعترض، يُغلق الطلب بعد {receipt_close_hours}.", "If the meter recorded unloading, no code was entered and you did not object, the order closes after {receipt_close_hours}."],
+      ["b", "c", "الإغلاق التلقائي لا يلغي حقك في الشكوى خلال {complaint_hours} من التوصيل.", "Automatic closing does not remove your right to complain within {complaint_hours} of delivery."]
+     ]}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "note": "Sample orders for the demo. Prices and compensation are not stored here. They are computed from the rulebook.",
+  "orders": {
+    "A24": {"id": "A24", "status": "on_the_way", "waterType": "nonpotable", "size": "small", "delayHours": 0, "delayCause": "none", "received": false, "driver": {"code": "D-07", "rating": 4.8, "plate": "T-214"}},
+    "A39": {"id": "A39", "status": "late", "waterType": "potable", "size": "medium", "delayHours": 9, "delayCause": "provider", "received": false, "driver": {"code": "D-12", "rating": 4.3, "plate": "T-388"}},
+    "A22": {"id": "A22", "status": "completed", "waterType": "potable", "size": "large", "delayHours": 3, "delayCause": "provider", "received": true, "driver": {"code": "D-03", "rating": 4.6, "plate": "T-105"}}
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "DLY", "domain": "delivery_time",
+  "title": {"ar": "سياسة التأخير والتعويض", "en": "Delay and compensation policy"},
+  "intro": {"ar": "متى يُعد الصهريج متأخرًا، ومتى تستحق تعويضًا، وكم قيمته.", "en": "When a tanker counts as late, when compensation is due and how much it is."},
+  "clauses": [
+    {"n": 1, "topic": "late_definition", "title": {"ar": "متى يُعد الطلب متأخرًا", "en": "When an order is late"},
+     "aliases": {"ar": ["كيف تحسبون التأخير", "متى يبدأ التأخير"], "en": ["how is delay counted", "when does a delay start"]},
+     "facts": [
+      ["a", "s", "يُعد الطلب متأخرًا إذا انتهى الموعد المؤكد دون وصول الصهريج: {on_demand_hours} للطلب الفوري، ونهاية فترة الوصول للطلب المجدول.", "An order is late when its confirmed time ends without the tanker: {on_demand_hours} for on-demand, the end of the window for scheduled orders."],
+      ["b", "c", "يُحسب التأخير داخل ساعات التوصيل من {delivery_start} إلى {delivery_end}، ولا تُحسب ساعات الليل.", "Delay counts within delivery hours, {delivery_start} to {delivery_end}. Night hours do not count."]
+     ]},
+    {"n": 2, "topic": "late_steps", "title": {"ar": "ماذا تفعل عند التأخر", "en": "What to do when it is late"},
+     "aliases": {"ar": ["تأخر الوايت وش أسوي", "الصهريج ما جاء", "السائق متأخر"], "en": ["my tanker is late", "driver has not shown up", "delivery is overdue"]},
+     "facts": [
+      ["a", "p", "افتح صفحة الطلب وراجع الحالة والوقت المتوقع الجديد.", "Open the order page and check the state and the new expected time."],
+      ["b", "p", "راسل المزوّد من الصفحة نفسها واطلب سبب التأخر وموعدًا محدثًا.", "Message the provider from the same page and ask for the reason and an updated time."],
+      ["c", "p", "اضغط «الإبلاغ عن تأخر» ليُسجّل وقت البلاغ ويتابعه الدعم.", "Tap “Report a delay” so the time is logged and support follows up."],
+      ["d", "c", "البلاغ ينبّه المزوّد، والتعويض يعتمد على مدة التأخير لا على وقت البلاغ.", "The report alerts the provider. Compensation depends on the length of the delay, not on when you reported it."]
+     ]},
+    {"n": 3, "topic": "comp_eligibility", "domain": "refund", "title": {"ar": "استحقاق التعويض", "en": "Compensation eligibility"},
+     "aliases": {"ar": ["كم ساعة تأخير عشان أتعوض", "أستحق تعويض", "تعويض تلقائي"], "en": ["how many hours late for compensation", "do I qualify", "automatic compensation"]},
+     "facts": [
+      ["a", "s", "تستحق تعويضًا إذا بلغ التأخير {comp_delay_hours} أو أكثر بعد الموعد المؤكد وكان السبب من المزوّد.", "You qualify for compensation when the delay reaches {comp_delay_hours} or more past the confirmed time and the provider caused it."],
+      ["b", "c", "التأخير الأقل من {comp_delay_hours} لا يوجب تعويضًا، لكنه يؤثر في تقييم المزوّد.", "A delay under {comp_delay_hours} earns no compensation, but it counts in the provider's rating."],
+      ["c", "c", "لا يُصرف التعويض تلقائيًا، بل بعد أن تطلبه.", "Compensation is not automatic. You have to claim it."]
+     ]},
+    {"n": 4, "topic": "comp_amount", "domain": "refund", "title": {"ar": "قيمة التعويض", "en": "Compensation amount"},
+     "aliases": {"ar": ["كم التعويض", "مبلغ التعويض", "كم تعطوني على التأخير"], "en": ["how much compensation", "compensation value", "what do I get for a delay"]},
+     "facts": [
+      ["a", "s", "قيمة التعويض {comp_pct} من قيمة الطلب، بحد أعلى {comp_cap}.", "Compensation is {comp_pct} of the order price, up to {comp_cap}."],
+      ["b", "c", "يُضاف التعويض إلى محفظة مورِد خلال {comp_credit_hours} من قبول المطالبة، ولا يُصرف نقدًا.", "It is credited to the Mowred wallet within {comp_credit_hours} of approval and is not paid in cash."]
+     ]},
+    {"n": 5, "topic": "comp_claim", "domain": "refund", "title": {"ar": "المطالبة بالتعويض", "en": "Claiming compensation"},
+     "aliases": {"ar": ["كيف أطلب التعويض", "أرفع مطالبة", "آخر وقت للمطالبة"], "en": ["how to claim compensation", "submit a claim", "claim deadline"]},
+     "facts": [
+      ["a", "p", "من صفحة الطلب اختر «مطالبة تأخير»، وراجع مدة التأخير المسجلة ثم أرسل.", "On the order page choose “Delay claim”, review the recorded delay and submit."],
+      ["b", "c", "تُقبل المطالبة في {refund_request}، ويمكن تقديمها قبل الوصول متى بلغ التأخير الحد.", "Claims are accepted on {refund_request}, or earlier once the delay reaches the limit."],
+      ["c", "n", "يصلك القرار مع سببه خلال {refund_review_days}.", "You get a decision with its reason within {refund_review_days}."]
+     ]},
+    {"n": 6, "topic": "comp_exclusions", "domain": "refund", "title": {"ar": "حالات لا يشملها التعويض", "en": "Compensation exclusions"},
+     "aliases": {"ar": ["ليش رفضتوا التعويض", "تأخير بسبب المطر", "عنواني غلط وتأخر"], "en": ["compensation rejected", "delay due to weather", "delay caused by me"]},
+     "facts": [
+      ["a", "s", "لا تعويض عن تأخير سببه عنوان غير صحيح أو موقع يتعذر دخوله أو عدم الرد على السائق.", "There is no compensation when the delay came from a wrong address, a blocked site or an unanswered driver."],
+      ["b", "c", "لا يشمل التعويض إغلاق الطرق والأحوال الجوية المعلنة، ويبقى لك الإلغاء مجانًا إذا تغير موعدك.", "Road closures and announced bad weather are excluded, but you can still cancel free if your time changed."]
+     ]},
+    {"n": 7, "topic": "late_options", "domain": "cancellation", "title": {"ar": "الانتظار أو الإلغاء عند التأخر", "en": "Wait or cancel when it is late"},
+     "aliases": {"ar": ["تأخر وأبغى ألغي", "أنتظر ولا ألغي", "ألغي بسبب التأخير"], "en": ["cancel because it is late", "wait or cancel", "cancel a delayed order"]},
+     "facts": [
+      ["a", "s", "إذا بلغ التأخير {comp_delay_hours} بسبب المزوّد، يمكنك الانتظار مع التعويض أو الإلغاء مجانًا واسترداد المبلغ كاملًا.", "Once a delay caused by the provider reaches {comp_delay_hours}, you can wait and claim compensation, or cancel free for a full refund."],
+      ["b", "c", "لا يُجمع بين الاسترداد الكامل وتعويض التأخير عن الطلب نفسه.", "A full refund and delay compensation cannot be combined for the same order."],
+      ["c", "c", "قبل بلوغ هذا الحد، تنطبق رسوم الإلغاء المعتادة إذا كان الصهريج قد انطلق.", "Before that limit, the usual cancellation fee applies if the tanker has already left."]
+     ]}
+  ]
+}

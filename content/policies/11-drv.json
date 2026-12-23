@@ -1,0 +1,52 @@
+{
+  "id": "DRV", "domain": "driver_conduct",
+  "title": {"ar": "سياسة السائقين وسلوكهم", "en": "Driver conduct policy"},
+  "intro": {"ar": "ما نتوقعه من السائق في موقعك، وكيف تتصرف إذا خالف ذلك.", "en": "What we expect from drivers at your site and what to do when they fall short."},
+  "clauses": [
+    {"n": 1, "topic": "driver_id", "title": {"ar": "هوية السائق والصهريج", "en": "Driver and tanker identity"},
+     "aliases": {"ar": ["كيف أتأكد من السائق", "سائق غير المسجل", "لوحة الصهريج"], "en": ["verify the driver", "different driver came", "plate number"]},
+     "facts": [
+      ["a", "s", "يظهر في صفحة الطلب رمز السائق وتقييمه ولوحة الصهريج، ويحمل السائق بطاقة تعريف.", "The order page shows the driver's code, rating and tanker plate. The driver carries an ID card."],
+      ["b", "p", "طابق اللوحة والرمز قبل فتح الخزان، وإذا اختلفا فلا تسمح بالتفريغ وأبلغ الدعم.", "Match the plate and code before opening the tank. If they differ, do not allow unloading and tell support."]
+     ]},
+    {"n": 2, "topic": "conduct", "title": {"ar": "السلوك في الموقع", "en": "Behaviour on site"},
+     "aliases": {"ar": ["السائق أسلوبه سيئ", "دخل البيت بدون إذن", "يدخن عند الخزان"], "en": ["driver was rude", "entered without permission", "smoking near the tank"]},
+     "facts": [
+      ["a", "s", "على السائق أن يتعامل باحترام، وألا يدخل المنزل دون إذن، وألا يدخن قرب الخزان.", "Drivers must be respectful, stay out of the home unless invited and never smoke near the tank."],
+      ["b", "c", "لا يحق للسائق تصوير الموقع إلا لتوثيق قراءة العداد أو عائق في المكان، ولا استخدام رقمك بعد انتهاء الطلب.", "Drivers may only photograph the meter reading or an obstacle on site, and may not use your number after the order ends."]
+     ]},
+    {"n": 3, "topic": "driver_safety", "title": {"ar": "سلامة القيادة والتفريغ", "en": "Safe driving and unloading"},
+     "aliases": {"ar": ["السائق مسرع", "كسر الباب", "أضرار بالممتلكات"], "en": ["reckless driving", "driver damaged my gate", "property damage"]},
+     "facts": [
+      ["a", "s", "يلتزم السائق بأنظمة المرور، ويضع حواجز حول منطقة التفريغ، ولا يترك الخرطوم دون مراقبة.", "Drivers follow traffic rules, mark off the unloading area and never leave the hose unattended."],
+      ["b", "c", "تأمين المزوّد يغطي الضرر الذي يسببه السائق أو الصهريج في موقعك.", "The provider's insurance covers damage the driver or tanker causes at your site."],
+      ["c", "p", "إذا حدث ضرر، صوّره قبل مغادرة الصهريج وأبلغ عنه من صفحة الطلب.", "If something is damaged, photograph it before the tanker leaves and report it from the order page."]
+     ]},
+    {"n": 4, "topic": "extra_money", "title": {"ar": "طلب مبالغ إضافية", "en": "Requests for extra money"},
+     "aliases": {"ar": ["السائق يبي زيادة كاش", "طلب إكرامية", "ما يفرغ إلا بفلوس"], "en": ["driver asked for cash", "tip demanded", "extra money to unload"]},
+     "facts": [
+      ["a", "s", "لا يحق للسائق طلب أي مبلغ منك، فالتفريغ مدفوع ضمن الطلب.", "A driver may not ask you for money. Unloading is already paid for in the order."],
+      ["b", "p", "لا تدفع، وأبلغ عنه من صفحة الطلب باختيار «سلوك السائق».", "Do not pay, and report it from the order page under “Driver conduct”."],
+      ["c", "c", "إذا دفعت بالفعل، يُعاد المبلغ إليك بعد ثبوته ويُحمّل على المزوّد.", "If you already paid, the amount is returned to you once confirmed and charged to the provider."]
+     ]},
+    {"n": 5, "topic": "driver_complaint", "title": {"ar": "الشكوى على السائق", "en": "Complaining about a driver"},
+     "aliases": {"ar": ["أشتكي على السواق", "بلاغ ضد سائق"], "en": ["complain about the driver", "report a driver"]},
+     "facts": [
+      ["a", "s", "يُحقق في شكوى السائق خلال {driver_complaint_days}، ويصلك ملخص القرار.", "A driver complaint is investigated within {driver_complaint_days}, and you receive a summary of the decision."],
+      ["b", "p", "من صفحة الطلب اختر «تقديم شكوى»، ثم «سلوك السائق»، واذكر ما قاله أو فعله ووقته.", "On the order page choose “File a complaint”, then “Driver conduct”, and note what was said or done and when."],
+      ["c", "c", "تتدرج الإجراءات من التنبيه إلى إعادة التدريب ثم الإيقاف النهائي.", "Measures range from a warning to retraining and then permanent removal."]
+     ]},
+    {"n": 6, "topic": "serious_incident", "title": {"ar": "الحوادث الخطيرة", "en": "Serious incidents"},
+     "aliases": {"ar": ["السائق هددني", "تحرش", "حادث في الموقع"], "en": ["driver threatened me", "harassment", "accident on site"]},
+     "facts": [
+      ["a", "s", "إذا شعرت بتهديد أو وقع حادث، ابتعد عن الموقع واتصل بالطوارئ أولًا، ثم أبلغ مورِد.", "If you feel threatened or there is an accident, move away and call emergency services first, then tell Mowred."],
+      ["b", "c", "يُوقف السائق فورًا عند بلاغ التهديد أو التحرش أو القيادة الخطرة، حتى ينتهي التحقيق.", "A driver reported for threats, harassment or dangerous driving is suspended at once until the investigation ends."]
+     ]},
+    {"n": 7, "topic": "driver_limits", "title": {"ar": "حدود عمل السائق", "en": "What the driver does and does not do"},
+     "aliases": {"ar": ["السائق ما رضي يطلع السطح", "يصلح المضخة", "خرطوم أطول"], "en": ["driver refused to go to the roof", "fix my pump", "longer hose"]},
+     "facts": [
+      ["a", "s", "مهمة السائق إيصال الخرطوم إلى فتحة الخزان وتفريغ الكمية وتسجيل العداد.", "The driver connects the hose to the tank opening, unloads the water and logs the meter."],
+      ["b", "c", "لا يشمل عمله إصلاح المضخات، ولا الصعود إلى سطح غير آمن، ولا التوصيل أبعد من {hose_m}.", "It does not include repairing pumps, climbing onto an unsafe roof or reaching beyond {hose_m}."]
+     ]}
+  ]
+}

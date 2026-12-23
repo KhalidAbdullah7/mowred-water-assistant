@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "model": {
+    "id": "onnx-community/LFM3-1.7B-ONNX",
+    "revision": "65693412fd6c53fe9bddcebf5e0a99fa08f2a870",
+    "dtype": "q4f16",
+    "license": "LFM Open License v1.0 (see the pinned model card)"
+  },
+  "runtime": {
+    "transformers": "4.3.2",
+    "onnxruntimeWeb": "1.31.0-dev.20260914-8d85527a0",
+    "bundle": "transformers.min.js",
+    "wasmRuntime": "ort-wasm-simd-threaded.asyncify.mjs",
+    "wasmBinary": "ort-wasm-simd-threaded.asyncify.wasm"
+  },
+  "library": {
+    "url": "https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.2/dist/transformers.min.js",
+    "bytes": 587917,
+    "sha256": "8b5a3171f8876bab2b1820a7d65eb87628e3d30bb5ea85b9dd398e76eb34decb",
+    "license": "Apache-2.0"
+  },
+  "maxFileBytes": 50000000,
+  "notices": [
+    {
+      "name": "@huggingface/transformers",
+      "version": "4.3.2",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "@huggingface/tokenizers",
+      "version": "0.2.0",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "@huggingface/jinja",
+      "version": "0.5.13",
+      "license": "MIT"
+    },
+    {
+      "name": "onnxruntime-web",
+      "version": "1.31.0-dev.20260914-8d85527a0",
+      "license": "MIT"
+    },
+    {
+      "name": "onnxruntime-common",
+      "version": "1.30.0",
+      "license": "MIT"
+    },
+    {
+      "name": "flatbuffers",
+      "version": "25.9.23",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "guid-typescript",
+      "version": "1.0.9",
+      "license": "ISC"
+    },
+    {
+      "name": "long",
+      "version": "5.3.2",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "platform",
+      "version": "1.3.6",
+      "license": "MIT"
+    },
+    {
+      "name": "protobufjs",
+      "version": "7.6.6",
+      "license": "BSD-3-Clause"
+    }
+  ],
+  "files": [
+    {
+      "path": "ort-wasm-simd-threaded.asyncify.mjs",
+      "source": "node_modules/onnxruntime-web/dist/ort-wasm-simd-threaded.asyncify.mjs",
+      "package": "onnxruntime-web",
+      "version": "1.31.0-dev.20260914-8d85527a0",
+      "bytes": 53057,
+      "sha256": "0966b6105cd936744498aa60df7a22cbd47af3374dbc64a9ab561c08a71e3611",
+      "license": "MIT"
+    },
+    {
+      "path": "ort-wasm-simd-threaded.asyncify.wasm",
+      "source": "node_modules/onnxruntime-web/dist/ort-wasm-simd-threaded.asyncify.wasm",
+      "package": "onnxruntime-web",
+      "version": "1.31.0-dev.20260914-8d85527a0",
+      "bytes": 26861777,
+      "sha256": "49871f5a4409519797e127440868a6d1923339d9185907f301a5b2a1d90af082",
+      "license": "MIT"
+    },
+    {
+      "path": "LICENSE-transformers.txt",
+      "source": "node_modules/@huggingface/transformers/LICENSE",
+      "package": "@huggingface/transformers",
+      "version": "4.3.2",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "LICENSE-tokenizers.txt",
+      "source": "node_modules/@huggingface/tokenizers/LICENSE",
+      "package": "@huggingface/tokenizers",
+      "version": "0.2.0",
+      "bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "LICENSE-jinja.txt",
+      "source": "node_modules/@huggingface/jinja/LICENSE",
+      "package": "@huggingface/jinja",
+      "version": "0.5.13",
+      "bytes": 1069,
+      "sha256": "d6e7b19451c1b3d1d66353bb4b1274138953b3bfd9ae60c56e77b1f548796982",
+      "license": "MIT"
+    },
+    {
+      "path": "LICENSE-onnxruntime.txt",
+      "source": "ONNX Runtime web licence (MIT), pinned package has no LICENSE file",
+      "package": "onnxruntime-web",
+      "version": "1.31.0-dev.20260914-8d85527a0",
+      "bytes": 1095,
+      "sha256": "d25deed12d803f6c973597348627b1939e2d19bbc28fda83c93ea0cde44702da",
+      "license": "MIT"
+    },
+    {
+      "path": "LICENSE-flatbuffers.txt",
+      "source": "node_modules/flatbuffers/LICENSE",
+      "package": "flatbuffers",
+      "version": "25.9.23",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "LICENSE-long.txt",
+      "source": "node_modules/long/LICENSE",
+      "package": "long",
+      "version": "5.3.2",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "license": "Apache-2.0"
+    },
+    {
+      "path": "LICENSE-platform.txt",
+      "source": "node_modules/platform/LICENSE",
+      "package": "platform",
+      "version": "1.3.6",
+      "bytes": 1095,
+      "sha256": "4a161ebed4f1ef933e16ccfa00d86c718703f5d015a9987ea7ce1bb72a43cd22",
+      "license": "MIT"
+    },
+    {
+      "path": "LICENSE-protobufjs.txt",
+      "source": "node_modules/protobufjs/LICENSE",
+      "package": "protobufjs",
+      "version": "7.6.6",
+      "bytes": 1937,
+      "sha256": "49d6a1c9a623784c61c6cb70f773f3457faceb1914a13c8560a9823b7631950c",
+      "license": "BSD-3-Clause"
+    }
+  ]
+}

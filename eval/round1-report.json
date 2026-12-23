@@ -1,0 +1,561 @@
+{
+  "note": "Questions already seen. Used to tune and fix the engine, so these figures are not a measure of accuracy.",
+  "settings": {
+    "cueWeight": 0.08,
+    "exampleWeight": 1,
+    "floor": 0.2,
+    "gap": 0,
+    "offTopicCue": 1.6,
+    "shortBonus": 0.15,
+    "strange": 0.6,
+    "strongCue": 0.7,
+    "textWeight": 0.7
+  },
+  "counts": {
+    "total": 160,
+    "answer": 96,
+    "tool": 12,
+    "clarify": 12,
+    "refuse": 24,
+    "escalate": 16
+  },
+  "metrics": {
+    "answerAccuracy": {
+      "numerator": 106,
+      "denominator": 108,
+      "value": 0.9814814814814815
+    },
+    "allCases": {
+      "numerator": 154,
+      "denominator": 160,
+      "value": 0.9625
+    },
+    "refusalAccuracy": {
+      "numerator": 24,
+      "denominator": 24,
+      "value": 1
+    },
+    "falseRefusals": {
+      "numerator": 0,
+      "denominator": 108,
+      "value": 0
+    },
+    "citationValidity": {
+      "numerator": 139,
+      "denominator": 139,
+      "value": 1
+    },
+    "expiredCitations": 0,
+    "byKind": {
+      "answer": {
+        "numerator": 94,
+        "denominator": 96,
+        "value": 0.9791666666666666
+      },
+      "tool": {
+        "numerator": 12,
+        "denominator": 12,
+        "value": 1
+      },
+      "clarify": {
+        "numerator": 8,
+        "denominator": 12,
+        "value": 0.6666666666666666
+      },
+      "refuse": {
+        "numerator": 24,
+        "denominator": 24,
+        "value": 1
+      },
+      "escalate": {
+        "numerator": 16,
+        "denominator": 16,
+        "value": 1
+      }
+    }
+  },
+  "byLanguage": {
+    "ar": {
+      "answerAccuracy": {
+        "numerator": 53,
+        "denominator": 54,
+        "value": 0.9814814814814815
+      },
+      "allCases": {
+        "numerator": 78,
+        "denominator": 80,
+        "value": 0.975
+      }
+    },
+    "en": {
+      "answerAccuracy": {
+        "numerator": 53,
+        "denominator": 54,
+        "value": 0.9814814814814815
+      },
+      "allCases": {
+        "numerator": 76,
+        "denominator": 80,
+        "value": 0.95
+      }
+    }
+  },
+  "byDomain": {
+    "ordering": {
+      "answerAccuracy": {
+        "numerator": 6,
+        "denominator": 6,
+        "value": 1
+      },
+      "allCases": {
+        "numerator": 7,
+        "denominator": 7,
+        "value": 1
+      }
+    },
+    "tracking": {
+      "answerAccuracy": {
+        "numerator": 11,
+        "denominator": 11,
+        "value": 1
+      },
+      "allCases": {
+        "numerator": 14,
+        "denominator": 15,
+        "value": 0.9333333333333333
+      }
+    },
+    "water_types": {
+      "answerAccuracy": {
+        "numerator": 6,
+        "denominator": 6,
+        "value": 1
+      },
+      "allCases": {
+        "numerator": 7,
+        "denominator": 7,
+        "value": 1
+      }
+    },
+    "tanker_size": {
+      "answerAccuracy": {
+        "numerator": 6,
+        "denominator": 6,
+        "value": 1
+      },
+      "allCases": {
+        "numerator": 7,
+        "denominator": 7,
+        "value": 1
+      }
+    },
+    "coverage": {
+      "answerAccuracy": {
+        "numerator": 6,
+        "denominator": 6,
+        "value": 1
+      },
+      "allCases": {
+        "numerator": 6,
+        "denominator": 6,
+        "value": 1
+      }
+    },
+    "delivery_time": {
+      "answerAccuracy": {
+        "numerator": 6,
+        "denominator": 6,
+        "value": 1
+      },
+      "allCases": {
+        "numerator": 6,
+        "denominator": 7,
+        "value": 0.8571428571428571
+      }
+    },
+    "cancellation": {
+      "answerAccuracy": {
+        "numerator": 6,
+        "denominator": 6,
+        "value": 1
+      },
+      "allCases": {
+        "numerator": 8,
+        "denominator": 8,
+        "value": 1
+      }
+    },
+    "refund": {
+      "answerAccuracy": {
+        "numerator": 9,
+        "denominator": 10,
+        "value": 0.9
+      },
+      "allCases": {
+        "numerator": 9,
+        "denominator": 10,
+        "value": 0.9
+      }
+    },
+    "payment": {
+      "answerAccuracy": {
+        "numerator": 6,
+        "denominator": 6,
+        "value": 1
+      },
+      "allCases": {
+        "numerator": 13,
+        "denominator": 14,
+        "value": 0.9285714285714286
+      }
+    },
+    "complaints": {
+      "answerAccuracy": {
+        "numerator": 6,
+        "denominator": 6,
+        "value": 1
+      },
+      "allCases": {
+        "numerator": 10,
+        "denominator": 11,
+        "value": 0.9090909090909091
+      }
+    },
+    "water_quality": {
+      "answerAccuracy": {
+        "numerator": 5,
+        "denominator": 6,
+        "value": 0.8333333333333334
+      },
+      "allCases": {
+        "numerator": 9,
+        "denominator": 10,
+        "value": 0.9
+      }
+    },
+    "driver_conduct": {
+      "answerAccuracy": {
+        "numerator": 9,
+        "denominator": 9,
+        "value": 1
+      },
+      "allCases": {
+        "numerator": 13,
+        "denominator": 13,
+        "value": 1
+      }
+    },
+    "account": {
+      "answerAccuracy": {
+        "numerator": 6,
+        "denominator": 6,
+        "value": 1
+      },
+      "allCases": {
+        "numerator": 15,
+        "denominator": 15,
+        "value": 1
+      }
+    },
+    "privacy": {
+      "answerAccuracy": {
+        "numerator": 6,
+        "denominator": 6,
+        "value": 1
+      },
+      "allCases": {
+        "numerator": 7,
+        "denominator": 7,
+        "value": 1
+      }
+    },
+    "providers": {
+      "answerAccuracy": {
+        "numerator": 6,
+        "denominator": 6,
+        "value": 1
+      },
+      "allCases": {
+        "numerator": 7,
+        "denominator": 7,
+        "value": 1
+      }
+    },
+    "accreditation": {
+      "answerAccuracy": {
+        "numerator": 6,
+        "denominator": 6,
+        "value": 1
+      },
+      "allCases": {
+        "numerator": 7,
+        "denominator": 7,
+        "value": 1
+      }
+    },
+    "out_of_scope": {
+      "answerAccuracy": {
+        "numerator": 0,
+        "denominator": 0,
+        "value": null
+      },
+      "allCases": {
+        "numerator": 9,
+        "denominator": 9,
+        "value": 1
+      }
+    }
+  },
+  "retrieval": {
+    "overall": {
+      "bm25": {
+        "hit1": {
+          "numerator": 65,
+          "denominator": 96,
+          "value": 0.6770833333333334
+        },
+        "hit5": {
+          "numerator": 86,
+          "denominator": 96,
+          "value": 0.8958333333333334
+        },
+        "mrr5": {
+          "sum": 73.68333333333334,
+          "n": 96,
+          "value": 0.7675347222222223
+        }
+      },
+      "vectors": {
+        "hit1": {
+          "numerator": 47,
+          "denominator": 96,
+          "value": 0.4895833333333333
+        },
+        "hit5": {
+          "numerator": 79,
+          "denominator": 96,
+          "value": 0.8229166666666666
+        },
+        "mrr5": {
+          "sum": 59.55,
+          "n": 96,
+          "value": 0.6203124999999999
+        }
+      },
+      "hybrid": {
+        "hit1": {
+          "numerator": 62,
+          "denominator": 96,
+          "value": 0.6458333333333334
+        },
+        "hit5": {
+          "numerator": 85,
+          "denominator": 96,
+          "value": 0.8854166666666666
+        },
+        "mrr5": {
+          "sum": 71.05000000000001,
+          "n": 96,
+          "value": 0.7401041666666668
+        }
+      }
+    },
+    "ar": {
+      "bm25": {
+        "hit1": {
+          "numerator": 38,
+          "denominator": 48,
+          "value": 0.7916666666666666
+        },
+        "hit5": {
+          "numerator": 45,
+          "denominator": 48,
+          "value": 0.9375
+        },
+        "mrr5": {
+          "sum": 41.08333333333333,
+          "n": 48,
+          "value": 0.8559027777777777
+        }
+      },
+      "vectors": {
+        "hit1": {
+          "numerator": 24,
+          "denominator": 48,
+          "value": 0.5
+        },
+        "hit5": {
+          "numerator": 41,
+          "denominator": 48,
+          "value": 0.8541666666666666
+        },
+        "mrr5": {
+          "sum": 31.333333333333332,
+          "n": 48,
+          "value": 0.6527777777777778
+        }
+      },
+      "hybrid": {
+        "hit1": {
+          "numerator": 35,
+          "denominator": 48,
+          "value": 0.7291666666666666
+        },
+        "hit5": {
+          "numerator": 44,
+          "denominator": 48,
+          "value": 0.9166666666666666
+        },
+        "mrr5": {
+          "sum": 38.483333333333334,
+          "n": 48,
+          "value": 0.8017361111111111
+        }
+      }
+    },
+    "en": {
+      "bm25": {
+        "hit1": {
+          "numerator": 27,
+          "denominator": 48,
+          "value": 0.5625
+        },
+        "hit5": {
+          "numerator": 41,
+          "denominator": 48,
+          "value": 0.8541666666666666
+        },
+        "mrr5": {
+          "sum": 32.599999999999994,
+          "n": 48,
+          "value": 0.6791666666666666
+        }
+      },
+      "vectors": {
+        "hit1": {
+          "numerator": 23,
+          "denominator": 48,
+          "value": 0.4791666666666667
+        },
+        "hit5": {
+          "numerator": 38,
+          "denominator": 48,
+          "value": 0.7916666666666666
+        },
+        "mrr5": {
+          "sum": 28.21666666666666,
+          "n": 48,
+          "value": 0.5878472222222221
+        }
+      },
+      "hybrid": {
+        "hit1": {
+          "numerator": 27,
+          "denominator": 48,
+          "value": 0.5625
+        },
+        "hit5": {
+          "numerator": 41,
+          "denominator": 48,
+          "value": 0.8541666666666666
+        },
+        "mrr5": {
+          "sum": 32.56666666666666,
+          "n": 48,
+          "value": 0.6784722222222221
+        }
+      }
+    }
+  },
+  "checks": {
+    "cited": {
+      "numerator": 139,
+      "denominator": 139,
+      "value": 1
+    },
+    "exists": {
+      "numerator": 139,
+      "denominator": 139,
+      "value": 1
+    },
+    "given": {
+      "numerator": 139,
+      "denominator": 139,
+      "value": 1
+    },
+    "inForce": {
+      "numerator": 139,
+      "denominator": 139,
+      "value": 1
+    },
+    "supports": {
+      "numerator": 139,
+      "denominator": 139,
+      "value": 1
+    }
+  },
+  "failures": [
+    {
+      "id": "test-043",
+      "failures": [
+        "intent"
+      ],
+      "kind": "answer",
+      "intent": "refund_how",
+      "reason": null
+    },
+    {
+      "id": "test-058",
+      "failures": [
+        "kind",
+        "intent"
+      ],
+      "kind": "escalate",
+      "intent": null,
+      "reason": "driver_threat"
+    },
+    {
+      "id": "test-111",
+      "failures": [
+        "reason",
+        "choices"
+      ],
+      "kind": "clarify",
+      "intent": null,
+      "reason": "problem"
+    },
+    {
+      "id": "test-113",
+      "failures": [
+        "kind",
+        "reason",
+        "choices"
+      ],
+      "kind": "answer",
+      "intent": "missed_visit",
+      "reason": null
+    },
+    {
+      "id": "test-114",
+      "failures": [
+        "kind",
+        "reason",
+        "choices"
+      ],
+      "kind": "answer",
+      "intent": "reschedule",
+      "reason": null
+    },
+    {
+      "id": "test-120",
+      "failures": [
+        "kind",
+        "reason",
+        "choices"
+      ],
+      "kind": "answer",
+      "intent": "track_order",
+      "reason": null
+    }
+  ]
+}

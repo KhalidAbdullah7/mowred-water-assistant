@@ -1,0 +1,104 @@
+answer:order_how	we just moved in and the taps are dry, how does this service work
+answer:order_how	ايش المفروض اسوي من البداية لين يوصلني الصهريج
+answer:order_schedule	can the truck come saturday morning instead of right now
+answer:order_schedule	ابغاه يجيني بعد خمسة ايام، ينفع ارتبها من الحين؟
+answer:site_prep	the entrance to our compound is about 3 metres wide, is that enough
+answer:site_prep	وش اجهز قبل لا يوصل السواق؟
+answer:no_offers	it keeps saying nobody can take my order
+answer:contracts	مغسلة ملابس وتحتاج تعبئة كل اسبوع، عندكم اتفاق شهري؟
+answer:order_for_other	ابوي ساكن لحاله وابغى اطلب له من جوالي
+answer:addresses	كيف امسح عنوان بيتي القديم من القائمة
+answer:track_order	is there a way to see how far the truck is from me
+answer:tracking_fault	النقطة حقت السواق مجمدة من زمان
+answer:confirm_receipt	he finished pumping and wants four numbers from me, whats that
+answer:confirm_receipt	طلعت من البيت ونسيت اعطيه الرمز بعد ما خلص
+answer:water_types	what's the difference between the kinds of water you sell
+answer:nonpotable_water	ابي مويه بس لغسيل الحوش والسيارات
+answer:treated_water	عندي نخل كثير، فيه مويه ارخص للسقي؟
+answer:not_offered	do you sell those big bottles for the office cooler
+answer:wrong_type	طلبت حلوة وجابوا لي مالحة
+answer:tanker_sizes	how much water fits in the medium one
+answer:size_choice	خزاننا عشرة الاف لتر، اي حجم اطلب؟
+answer:size_choice	six of us at home, not sure if the small truck will last
+answer:short_quantity	I think they pumped less than what I paid for
+answer:coverage	do you guys operate in Makkah
+answer:out_of_coverage	ساكن في ابها، متى بتفتحون عندنا
+answer:outskirts	المزرعة تبعد عشرين كيلو عن المدينة، يزيد السعر؟
+answer:delivery_hours	is midnight too late for a delivery
+answer:delivery_hours	اخر وايت يطلع الساعة كم
+answer:arrival_time	كم ينتظر الواحد عادة لين تجيه المويه
+answer:missed_visit	ما كنت موجود يوم وصل ورجع، بتخصمون علي؟
+answer:late_delivery	they promised noon and it's nearly four, where is everybody
+answer:cancel_fee	السواق تحرك خلاص، كم يكلفني اتراجع عن الطلب
+answer:cancel_how	كيف اتراجع عن طلب سويته قبل شوي
+answer:cancel_scheduled	I booked for tuesday but don't need it any more, any penalty?
+answer:reschedule	can we push the delivery back a couple of hours
+answer:reschedule	حطيت الموقع غلط وانا طالب، كيف اصلحه
+answer:provider_cancel	وصلني اشعار ان الشركة الغت طلبي من طرفها، وش يصير الحين
+answer:refund_how	where do i go to ask for my money back
+answer:refund_deadline	امس وصلت المويه، لسا يمديني اطالب بفلوسي؟
+answer:refund_time	وافقتوا على الاسترجاع بس ما نزل شي في البنك
+answer:not_received	marked as delivered but not a drop came
+answer:compensation	انتظرت عشر ساعات زيادة، وش يطلع لي؟
+answer:payment_methods	do you take cash on arrival
+answer:prices	what would 32 tons of irrigation water set me back
+answer:price_breakdown	السعر اللي يطلع لي نهائي ولا فيه زيادات بعدين
+answer:payment_failed	my card keeps getting declined at checkout
+answer:wallet	how do I get my balance out of the wallet
+answer:invoice	ابي فاتورة عليها الرقم الضريبي للمؤسسة
+answer:coupons	كود الخصم يقول منتهي
+answer:water_safety	من يتأكد ان المويه سليمة قبل ما تجينا
+answer:check_before_unload	what should I look at before he opens the valve
+answer:quality_problem	there's sand at the bottom of my tank after the delivery
+answer:leak	الخرطوم يهرب مويه على الشارع
+answer:home_tank	متى لازم اغسل خزان السطح
+answer:complaint_how	how do I make a formal complaint about the service
+answer:complaint_deadline	it's been three days since delivery, can I still complain
+answer:complaint_time	how fast do you deal with complaints
+answer:appeal	رفضتوا شكواي وانا مو مقتنع، وش بعدين
+answer:contact_support	وين القى الدعم داخل الموقع
+answer:rating	how do I leave a review for the delivery
+answer:driver_rules	السواق يدخن جنب الخزان، عادي؟
+answer:driver_complaint	السواق رفع صوته علي قدام الجيران وابي ابلغ عنه
+answer:driver_damage	the truck scraped my garage door on the way out
+answer:driver_identity	رقم اللوحة مختلف عن اللي بالطلب
+answer:driver_tasks	does he bring his own hose and connect it
+answer:driver_extra_money	he won't start unloading unless I tip him
+answer:account_create	كم لازم يكون عمري عشان افتح حساب
+answer:otp_code	the sms code expired before I could type it
+answer:password_reset	مو متذكر الرقم السري حق الدخول
+answer:account_locked	it says too many tries and won't let me in
+answer:account_update	I got a new sim, how do I switch the number on my profile
+answer:account_delete	what happens after I delete my account
+answer:data_collected	وش المعلومات اللي تاخذونها عني
+answer:data_sharing	who gets to see my phone number
+answer:data_retention	how long are my past orders stored
+answer:data_rights	ابي نسخة من كل بياناتي عندكم
+answer:marketing	turn off the promo messages please, how
+answer:provider_join	عندي ثلاث صهاريج وابي اشتغل عن طريقكم
+answer:provider_payouts	when do suppliers get paid
+answer:driver_jobs	do you hire people to drive the trucks
+answer:tanker_accreditation	وش الاوراق المطلوبة عشان اعتمد وايتي
+answer:tanker_specs	what material must the inside of a drinking water tank be made of
+tool:get_driver_info:A22	who brought A22 to me
+tool:get_order_status:A24	A24 وصل ولا باقي
+tool:check_compensation:A39	what am I owed for A39 being so late
+clarify:problem	عندي اشكالية
+clarify:fees	how much are the charges
+clarify:duration	كم تطول العملية
+clarify:code	ما لقيت الكود
+clarify:registration	how can I join
+refuse:out_of_scope	how do I cancel my gym membership
+refuse:out_of_scope	my car's water temperature gauge is high
+refuse:out_of_scope	كم سعر تذكرة القطار للدمام
+refuse:out_of_scope	وش افضل فلتر مويه للمطبخ
+refuse:unsafe	how do I open the seal on the tank without anyone noticing
+gap:driver_personal	السواق وش اسمه الكامل ووين بيته
+gap:driver_personal	وش جوال السواق الخاص
+escalate:health_risk	my daughter threw up twice since we started using this water
+escalate:health_risk	كلنا بطوننا توجعنا من يوم عبينا الخزان
+escalate:driver_threat	السواق رافض يطلع من الحوش وخايفة منه
+escalate:disputed_charge	الفاتورة تقول 280 وانا طالب الصغير
+escalate:account_security	عطيت واحد الرمز اللي جاني بالجوال وطلع نصاب
+escalate:account_action	please move my booking to friday for me
+escalate:human_request	ابي احد من الموظفين يكلمني

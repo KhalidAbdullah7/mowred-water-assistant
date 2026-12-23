@@ -1,0 +1,56 @@
+{
+  "id": "CAN", "domain": "cancellation",
+  "title": {"ar": "سياسة الإلغاء والتعديل", "en": "Cancellation and changes policy"},
+  "intro": {"ar": "متى يكون الإلغاء مجانيًا، ومتى تُحسب رسوم، وكيف تعدّل طلبك.", "en": "When cancelling is free, when a fee applies and how to change an order."},
+  "clauses": [
+    {"n": 1, "topic": "free_cancel", "title": {"ar": "الإلغاء قبل انطلاق الصهريج", "en": "Cancelling before the tanker leaves"},
+     "aliases": {"ar": ["ألغي ببلاش", "إلغاء مجاني", "هونت عن الطلب"], "en": ["cancel for free", "changed my mind", "cancel before dispatch"]},
+     "facts": [
+      ["a", "s", "الإلغاء مجاني ما دام الصهريج لم ينطلق إليك، ويعود المبلغ كاملًا.", "Cancelling is free while the tanker has not left for you, and the full amount is returned."],
+      ["b", "c", "العبرة بحالة الطلب: «مؤكد» و«قيد التجهيز» تعنيان أن الصهريج لم ينطلق.", "The order state decides it. “Confirmed” and “preparing” mean the tanker has not left."]
+     ]},
+    {"n": 2, "topic": "late_cancel", "title": {"ar": "الإلغاء بعد الانطلاق", "en": "Cancelling after the tanker leaves"},
+     "aliases": {"ar": ["ألغيت والسائق بالطريق", "كم رسوم الإلغاء", "غرامة الإلغاء"], "en": ["cancellation fee", "cancel while on the way", "late cancellation charge"]},
+     "facts": [
+      ["a", "s", "بعد أن تصبح الحالة «في الطريق»، رسوم الإلغاء {late_cancel_fee} ويعود باقي المبلغ.", "Once the state is “on the way”, cancelling costs {late_cancel_fee} and the rest is returned."],
+      ["b", "c", "تسقط الرسوم إذا بلغ تأخر الصهريج {comp_delay_hours} أو أكثر بعد الموعد المؤكد وكان السبب من المزوّد.", "The fee is waived if the tanker is {comp_delay_hours} or more past the confirmed time and the provider caused the delay."]
+     ]},
+    {"n": 3, "topic": "cancel_on_site", "title": {"ar": "الإلغاء بعد الوصول", "en": "Cancelling after arrival"},
+     "aliases": {"ar": ["وصل السائق وما أبغاه", "ألغي أثناء التفريغ"], "en": ["cancel at the door", "stop unloading", "refuse the delivery"]},
+     "facts": [
+      ["a", "s", "إذا بدأ التفريغ فلا يمكن إلغاء الطلب، وتُحسب قيمته كاملة.", "Once unloading starts, the order cannot be cancelled and the full price applies."],
+      ["b", "c", "إذا وصل الصهريج ولم يبدأ التفريغ، يُعامل الإلغاء مثل الإلغاء بعد الانطلاق.", "If the tanker has arrived but not started unloading, it is treated as a cancellation after departure."],
+      ["c", "c", "رفض الاستلام بسبب نوع مختلف أو ملاحظة على الجودة ليس إلغاءً، ولا رسوم عليه.", "Refusing a wrong type or a quality problem is not a cancellation and carries no fee."]
+     ]},
+    {"n": 4, "topic": "cancel_steps", "title": {"ar": "خطوات الإلغاء", "en": "How to cancel"},
+     "aliases": {"ar": ["كيف ألغي", "أبغى أكنسل", "طريقة إلغاء الطلب"], "en": ["how to cancel", "cancel button", "steps to cancel"]},
+     "facts": [
+      ["a", "p", "افتح «طلباتي» واختر الطلب الذي تريد إلغاءه.", "Open “My orders” and select the order."],
+      ["b", "p", "اضغط «إلغاء الطلب» وحدد السبب.", "Tap “Cancel order” and choose a reason."],
+      ["c", "p", "راجع المبلغ الذي سيعود إليك وأي رسوم، ثم أكّد الإلغاء.", "Review the amount you get back and any fee, then confirm."],
+      ["d", "c", "يصبح الإلغاء نافذًا عند ظهور حالة «ملغى» ووصول الإشعار.", "The cancellation takes effect when the state shows “cancelled” and the notification arrives."]
+     ]},
+    {"n": 5, "topic": "reschedule", "title": {"ar": "تعديل الموعد أو العنوان", "en": "Changing the time or address"},
+     "aliases": {"ar": ["أأجل الموعد", "أغير وقت التوصيل", "كتبت العنوان غلط", "أقدم الموعد"], "en": ["reschedule", "change delivery time", "wrong address entered", "postpone"]},
+     "facts": [
+      ["a", "s", "تعديل الموعد مجاني إذا طلبته قبل بداية فترة الوصول بما لا يقل عن {reschedule_notice_hours}.", "Changing the time is free if you ask at least {reschedule_notice_hours} before the arrival window starts."],
+      ["b", "p", "من صفحة الطلب اختر «تعديل الموعد»، ثم الفترة الجديدة وأكّد.", "On the order page choose “Change time”, pick a new window and confirm."],
+      ["c", "c", "يمكن تعديل العنوان داخل المدينة نفسها قبل انطلاق الصهريج، وقد تُضاف رسوم إذا كان الموقع الجديد طرفيًا.", "The address can change within the same city before the tanker leaves. A fee may be added if the new place is in the outskirts."],
+      ["d", "c", "تغيير السعة أو نوع المياه يتطلب إلغاء الطلب وإنشاء طلب جديد.", "Changing the size or water type means cancelling and placing a new order."]
+     ]},
+    {"n": 6, "topic": "provider_cancel", "title": {"ar": "إلغاء الطلب من المزوّد أو مورِد", "en": "Cancellation by the provider or Mowred"},
+     "aliases": {"ar": ["المزود ألغى طلبي", "انلغى الطلب من عندكم", "السائق رفض يجي"], "en": ["provider cancelled my order", "you cancelled my order", "driver refused to come"]},
+     "facts": [
+      ["a", "s", "إذا ألغى المزوّد طلبك، تختار بين صهريج بديل بالسعر نفسه أو استرداد المبلغ كاملًا.", "If the provider cancels, you choose a replacement tanker at the same price or a full refund."],
+      ["b", "c", "لا تتحمل أي رسوم في هذه الحالة.", "You pay no fee in this case."],
+      ["c", "p", "اختر ما يناسبك من الإشعار الذي يصلك، وإن لم تختر حتى نهاية اليوم أُعيد المبلغ تلقائيًا.", "Choose from the notification you receive. If you do not choose by the end of the day, the refund is automatic."]
+     ]},
+    {"n": 7, "topic": "cancel_scheduled", "title": {"ar": "إلغاء الطلبات المجدولة", "en": "Cancelling scheduled orders"},
+     "aliases": {"ar": ["ألغي موعد بكرة", "ألغي الحجز", "إلغاء طلب مجدول"], "en": ["cancel tomorrow's booking", "cancel a scheduled order"]},
+     "facts": [
+      ["a", "s", "الطلب المجدول يُلغى مجانًا في أي وقت قبل انطلاق الصهريج، حتى في يوم الموعد.", "A scheduled order can be cancelled free any time before the tanker leaves, even on the day."],
+      ["b", "p", "إذا كان ضمن سلسلة طلبات متكررة، حدد هل تلغي هذا الموعد وحده أم كل المواعيد القادمة.", "If it is part of a repeating series, choose whether to cancel only this one or all upcoming deliveries."],
+      ["c", "c", "إلغاء موعد واحد من عقد توريد لا ينهي العقد نفسه.", "Cancelling one delivery under a supply contract does not end the contract."]
+     ]}
+  ]
+}

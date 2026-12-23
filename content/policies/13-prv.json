@@ -1,0 +1,73 @@
+{
+  "id": "PRV", "domain": "privacy",
+  "title": {"ar": "سياسة الخصوصية", "en": "Privacy policy"},
+  "intro": {"ar": "ما البيانات التي تحتاجها الخدمة، وكيف تُستخدم، وما حقوقك فيها.", "en": "What data the service needs, how it is used and what rights you have."},
+  "clauses": [
+    {"n": 1, "topic": "data_collected", "title": {"ar": "البيانات التي نجمعها", "en": "Data we collect"},
+     "aliases": {"ar": ["وش تعرفون عني", "المعلومات اللي تجمعونها"], "en": ["what data do you have", "information you collect"]},
+     "facts": [
+      ["a", "s", "نجمع ما يلزم لإتمام الطلب: الاسم، ورقم الجوال، والعناوين، وتفاصيل الطلبات، وسجل الدفع.", "We collect what an order needs: name, mobile number, addresses, order details and payment history."],
+      ["b", "c", "رقم البطاقة كاملًا لا يُحفظ لدى مورِد، ويظهر منه جزء مختصر فقط لتمييزها.", "Mowred does not store the full card number. Only a short part is shown so you can recognise it."],
+      ["c", "c", "لا نطلب بيانات صحية ولا بصمات ولا صور هوية من العملاء.", "We do not ask customers for health data, fingerprints or identity photos."]
+     ]},
+    {"n": 2, "topic": "data_use", "title": {"ar": "استخدام البيانات", "en": "How data is used"},
+     "aliases": {"ar": ["ليش تحتاجون بياناتي", "وش تسوون بمعلوماتي"], "en": ["why do you need my data", "purpose of processing"]},
+     "facts": [
+      ["a", "s", "نستخدم بياناتك لتنفيذ الطلب، وإصدار الفاتورة، والرد على الشكاوى، ومنع الاحتيال.", "Your data is used to fulfil orders, issue invoices, handle complaints and prevent fraud."],
+      ["b", "c", "تحليل الأداء يعتمد على أرقام مجمّعة لا تكشف هويتك.", "Performance analysis uses combined figures that do not identify you."]
+     ]},
+    {"n": 3, "topic": "sharing", "title": {"ar": "مشاركة البيانات", "en": "Sharing data"},
+     "aliases": {"ar": ["تبيعون بياناتي", "مين يشوف رقمي", "السائق يعرف رقمي"], "en": ["do you sell my data", "who can see my number", "third parties"]},
+     "facts": [
+      ["a", "s", "لا نبيع بياناتك، ولا يرى المزوّد والسائق إلا ما يحتاجانه لتوصيل طلبك.", "We do not sell your data. The provider and driver see only what they need to deliver your order."],
+      ["b", "c", "يتواصل السائق معك عبر رقم وسيط، ويتوقف بعد إغلاق الطلب.", "The driver reaches you through a relay number that stops working once the order closes."],
+      ["c", "c", "قد نقدم بيانات محددة إلى الجهة المختصة إذا ألزمنا النظام بذلك.", "We may give specific data to the competent authority when the law requires it."]
+     ]},
+    {"n": 4, "topic": "location_data", "title": {"ar": "بيانات الموقع", "en": "Location data"},
+     "aliases": {"ar": ["تتبعون موقعي", "إذن الموقع", "أوقف الموقع"], "en": ["do you track my location", "location permission", "turn off location"]},
+     "facts": [
+      ["a", "s", "يُستخدم موقعك لتحديد عنوان التوصيل فقط، ولا يُتتبع جوالك بعد ذلك.", "Your location is used only to set the delivery address. Your phone is not tracked afterwards."],
+      ["b", "p", "يمكنك إيقاف إذن الموقع من إعدادات الجوال وكتابة العنوان يدويًا.", "You can turn off location access in your phone settings and type the address instead."],
+      ["c", "c", "مسار الصهريج يُحفظ {location_days} لمراجعة الشكاوى، ثم يُمحى.", "The tanker's route is kept for {location_days} to review complaints, then erased."]
+     ]},
+    {"n": 5, "topic": "retention", "title": {"ar": "مدة الاحتفاظ", "en": "How long data is kept"},
+     "aliases": {"ar": ["كم تحتفظون ببياناتي", "متى تنحذف معلوماتي"], "en": ["how long do you keep data", "data retention"]},
+     "facts": [
+      ["a", "s", "يُحفظ سجل الطلبات والفواتير {retention_months}، ومسار التتبع {location_days}.", "Order records and invoices are kept for {retention_months}, and tracking routes for {location_days}."],
+      ["b", "c", "قد تطول المدة إذا كانت هناك شكوى مفتوحة أو التزام نظامي، وتنتهي بانتهائه.", "It may be longer while a complaint or legal duty is open, and ends with it."]
+     ]},
+    {"n": 6, "topic": "rights", "title": {"ar": "حقوقك في بياناتك", "en": "Your data rights"},
+     "aliases": {"ar": ["أبغى نسخة من بياناتي", "أصحح بياناتي", "أحذف معلوماتي"], "en": ["copy of my data", "correct my data", "erase my information"]},
+     "facts": [
+      ["a", "s", "يحق لك الاطلاع على بياناتك، والحصول على نسخة منها، وتصحيحها، وطلب حذفها، وسحب موافقتك.", "You can see your data, get a copy, correct it, ask for deletion and withdraw consent."],
+      ["b", "c", "لا يشمل الحذف ما يلزم الاحتفاظ به، مثل الفواتير والشكاوى المفتوحة.", "Deletion does not cover what must be kept, such as invoices and open complaints."]
+     ]},
+    {"n": 7, "topic": "rights_request", "title": {"ar": "تقديم طلب خصوصية", "en": "Making a privacy request"},
+     "aliases": {"ar": ["كيف أطلب نسخة بياناتي", "متى تردون على طلب الخصوصية"], "en": ["how to request my data", "privacy request reply time"]},
+     "facts": [
+      ["a", "p", "افتح «ملفي»، ثم «الخصوصية»، ثم «طلب بيانات»، واختر نوع الطلب.", "Open “Profile”, then “Privacy”, then “Data request”, and choose the type."],
+      ["b", "c", "يصلك رد أولي خلال {privacy_reply_days}، ويكتمل الطلب خلال {privacy_done_days}.", "You get a first reply within {privacy_reply_days}, and the request is completed within {privacy_done_days}."],
+      ["c", "c", "تُرسل النسخة إلى حسابك أنت فقط بعد التحقق من هويتك.", "The copy goes only to your own account after your identity is verified."]
+     ]},
+    {"n": 8, "topic": "privacy_complaint", "title": {"ar": "شكوى الخصوصية وتسرب البيانات", "en": "Privacy complaints and data breaches"},
+     "aliases": {"ar": ["السائق أزعجني على رقمي", "تسربت بياناتي", "أشتكي عن الخصوصية"], "en": ["my data leaked", "privacy violation", "complain about privacy"]},
+     "facts": [
+      ["a", "s", "قدّم شكوى الخصوصية من «ملفي» ثم «الخصوصية»، ولا ترتبط بمهلة شكاوى التوصيل.", "File a privacy complaint under “Profile”, then “Privacy”. The delivery complaint window does not apply."],
+      ["b", "c", "إذا وقع تسرب يمس بياناتك، نبلغك خلال {breach_hours} من اكتشافه بما حدث وما عليك فعله.", "If a breach affects your data, we tell you within {breach_hours} of finding it what happened and what to do."],
+      ["c", "c", "إذا لم تصل إلى حل، يمكنك الرجوع إلى الجهة المختصة بحماية البيانات.", "If it is not resolved, you can go to the competent data protection authority."]
+     ]},
+    {"n": 9, "topic": "marketing", "title": {"ar": "الرسائل التسويقية", "en": "Marketing messages"},
+     "aliases": {"ar": ["أوقف الرسائل الإعلانية", "إشعارات مزعجة"], "en": ["stop marketing messages", "unsubscribe", "too many notifications"]},
+     "facts": [
+      ["a", "s", "لا نرسل عروضًا إلا إذا وافقت، ويمكنك إيقافها في أي وقت.", "We send offers only if you agree, and you can stop them any time."],
+      ["b", "p", "افتح «ملفي»، ثم «الإشعارات»، وأوقف «العروض والتسويق».", "Open “Profile”, then “Notifications”, and turn off “Offers and marketing”."],
+      ["c", "c", "إشعارات الطلب والأمان تبقى مفعّلة لأنها جزء من الخدمة.", "Order and security notifications stay on because they are part of the service."]
+     ]},
+    {"n": 10, "topic": "policy_changes", "title": {"ar": "تحديث سياسة الخصوصية", "en": "Privacy policy changes"},
+     "aliases": {"ar": ["غيرتوا السياسة", "آخر تحديث للخصوصية"], "en": ["policy updated", "changes to the privacy policy"]},
+     "facts": [
+      ["a", "s", "ننشر أي تغيير في سياسة الخصوصية قبل العمل به بمدة {policy_notice_days}، ونرسل إشعارًا إلى حسابك.", "Any change to the privacy policy is published {policy_notice_days} before it applies, with a notice to your account."],
+      ["b", "c", "إذا لم توافق على التغيير، يمكنك حذف حسابك قبل بدء العمل به.", "If you do not agree, you can delete your account before it takes effect."]
+     ]}
+  ]
+}

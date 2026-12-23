@@ -1,0 +1,55 @@
+{
+  "id": "COV", "domain": "coverage",
+  "title": {"ar": "سياسة التغطية ومواعيد التوصيل", "en": "Coverage and delivery times policy"},
+  "intro": {"ar": "المدن المخدومة، والأحياء الطرفية، وساعات العمل ومدة الوصول.", "en": "Covered cities, outskirts, working hours and arrival times."},
+  "clauses": [
+    {"n": 1, "topic": "cities", "title": {"ar": "المدن المغطاة", "en": "Covered cities"},
+     "aliases": {"ar": ["توصلون لمدينتي", "هل تغطون جدة", "وين تشتغلون"], "en": ["do you deliver to my city", "service area", "where do you operate"]},
+     "facts": [
+      ["a", "s", "يخدم مورِد حاليًا {cities}.", "Mowred currently serves {cities}."],
+      ["b", "p", "أدخل عنوانك في صفحة الطلب، فتظهر العروض مباشرة إذا كان داخل التغطية.", "Enter your address on the order page. Offers appear straight away if it is covered."],
+      ["c", "c", "ظهور العروض داخل المدينة يعتمد على وجود صهريج متاح لحيّك وقت الطلب.", "Within a city, offers also depend on a tanker being free for your district at that time."]
+     ]},
+    {"n": 2, "topic": "outskirts", "title": {"ar": "الأحياء الطرفية", "en": "Outskirts"},
+     "aliases": {"ar": ["بيتي برا المدينة", "مزرعة خارج النطاق", "استراحة بعيدة"], "en": ["outside the city", "far district", "farm outside town"]},
+     "facts": [
+      ["a", "s", "نوصل إلى ما يبعد حتى {outskirts_km} عن حدود المدينة المغطاة، برسوم {outskirts_fee} بعد الحد.", "We deliver up to {outskirts_km} beyond a covered city's edge, for {outskirts_fee} past the boundary."],
+      ["b", "c", "تظهر الرسوم الإضافية في ملخص السعر قبل الدفع، ولا تُطلب نقدًا عند الوصول.", "The extra fee shows in the price summary before you pay. It is never collected in cash on arrival."]
+     ]},
+    {"n": 3, "topic": "out_of_coverage", "title": {"ar": "العناوين خارج التغطية", "en": "Addresses outside coverage"},
+     "aliases": {"ar": ["يقول خارج النطاق", "مدينتي غير موجودة", "الخدمة ما تشمل عنواني"], "en": ["out of coverage message", "city not listed", "not available at my address"]},
+     "facts": [
+      ["a", "s", "لا يمكن إكمال طلب لعنوان خارج التغطية، ولا يُخصم منك شيء.", "An address outside coverage cannot take an order, and you are not charged."],
+      ["b", "p", "راجع موضع الدبوس على الخريطة أولًا، فقد يقع خارج الحي بالخطأ.", "Check the map pin first. It may have landed outside your district by mistake."],
+      ["c", "p", "سجّل المدينة في «أبلغني عند التوسع» ليصلك إشعار عند بدء الخدمة فيها.", "Add the city under “Tell me when you expand” to be notified when service starts there."],
+      ["d", "c", "لا يعد مورِد بموعد محدد لإضافة مدن جديدة.", "Mowred does not promise a date for adding new cities."]
+     ]},
+    {"n": 4, "topic": "delivery_hours", "domain": "delivery_time", "title": {"ar": "ساعات التوصيل", "en": "Delivery hours"},
+     "aliases": {"ar": ["متى أوقات التوصيل", "تشتغلون الجمعة", "توصلون بالليل", "أوقات الدوام"], "en": ["working hours", "open on Friday", "night delivery", "weekend delivery"]},
+     "facts": [
+      ["a", "s", "التوصيل يوميًا من {delivery_start} حتى {delivery_end}، بما في ذلك الجمعة والسبت.", "Deliveries run daily from {delivery_start} to {delivery_end}, including Friday and Saturday."],
+      ["b", "c", "الطلب المدفوع خارج هذه الساعات يُجدول لأول فترة في اليوم التالي.", "An order paid outside these hours moves to the first window of the next day."],
+      ["c", "c", "في رمضان والأعياد تظهر المواعيد المعدلة داخل صفحة الطلب قبل التأكيد.", "In Ramadan and on public holidays, adjusted times appear on the order page before you confirm."]
+     ]},
+    {"n": 5, "topic": "arrival_time", "domain": "delivery_time", "title": {"ar": "مدة الوصول", "en": "Arrival time"},
+     "aliases": {"ar": ["كم ياخذ التوصيل", "متى يوصل الوايت", "كم ساعة يحتاج"], "en": ["how long does delivery take", "when will it arrive", "delivery estimate"]},
+     "facts": [
+      ["a", "s", "الطلب الفوري يصل خلال {on_demand_hours} من تأكيد الدفع، والطلب المجدول خلال فترة الوصول التي اخترتها.", "An on-demand order arrives within {on_demand_hours} of payment. A scheduled order arrives within the window you chose."],
+      ["b", "c", "تُحسب المدة داخل ساعات التوصيل فقط، من {delivery_start} إلى {delivery_end}.", "The time counts only within delivery hours, {delivery_start} to {delivery_end}."],
+      ["c", "n", "إذا انتهى الموعد ولم يصل الصهريج، يبدأ احتساب التأخير من تلك اللحظة.", "If the promised time ends without the tanker, the delay starts counting from that moment."]
+     ]},
+    {"n": 6, "topic": "waiting", "domain": "delivery_time", "title": {"ar": "انتظار السائق والزيارة المتعذرة", "en": "Driver waiting and missed visits"},
+     "aliases": {"ar": ["ما كنت في البيت", "السائق وصل وما لقاني", "كم ينتظر السائق"], "en": ["I was not home", "driver could not reach me", "how long will the driver wait"]},
+     "facts": [
+      ["a", "s", "ينتظر السائق {wait_minutes} مجانًا بعد وصوله إلى الموقع.", "The driver waits {wait_minutes} free of charge after reaching the site."],
+      ["b", "p", "رد على اتصال السائق أو رسالته، أو كلّف شخصًا بالاستلام وأعطه رمز الاستلام.", "Answer the driver's call or message, or ask someone to receive it and give them the receipt code."],
+      ["c", "c", "إذا انتهى الانتظار دون استلام، تُسجل زيارة متعذرة ويُخصم {late_cancel_fee}، ويعود باقي المبلغ إليك.", "If waiting ends with nobody to receive it, a missed visit is recorded, {late_cancel_fee} is deducted and the rest is returned."]
+     ]},
+    {"n": 7, "topic": "busy_periods", "domain": "delivery_time", "title": {"ar": "أوقات الضغط والظروف الطارئة", "en": "Busy periods and emergencies"},
+     "aliases": {"ar": ["زحمة الصيف", "انقطاع المويه في الحي", "مطر وعواصف", "ضغط الطلبات"], "en": ["peak season", "storm", "road closure", "high demand"]},
+     "facts": [
+      ["a", "s", "في أوقات الضغط أو الأحوال الجوية الصعبة قد تطول مدة الوصول، ويظهر الموعد المعدل قبل الدفع.", "In busy periods or bad weather arrival may take longer. The adjusted time shows before you pay."],
+      ["b", "c", "إذا تغير الموعد بعد الدفع، يصلك إشعار ولك أن تقبله أو تلغي مجانًا.", "If the time changes after payment, you are notified and can accept it or cancel free."]
+     ]}
+  ]
+}

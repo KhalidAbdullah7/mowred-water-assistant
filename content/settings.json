@@ -1,0 +1,11 @@
+{
+  "cueWeight": 0.08,
+  "exampleWeight": 1,
+  "floor": 0.2,
+  "gap": 0,
+  "offTopicCue": 1.6,
+  "shortBonus": 0.15,
+  "strange": 0.6,
+  "strongCue": 0.7,
+  "textWeight": 0.7
+}

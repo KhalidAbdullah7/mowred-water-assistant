@@ -1,0 +1,62 @@
+{
+  "id": "QLT", "domain": "water_quality",
+  "title": {"ar": "سياسة جودة المياه وسلامتها", "en": "Water quality and safety policy"},
+  "intro": {"ar": "كيف نحافظ على المياه من المحطة حتى خزانك، وماذا تفعل إذا لاحظت تغيرًا.", "en": "How water is protected from the station to your tank, and what to do if something looks wrong."},
+  "clauses": [
+    {"n": 1, "topic": "testing", "title": {"ar": "مصدر المياه وفحصها", "en": "Source and testing"},
+     "aliases": {"ar": ["المويه نظيفة", "من وين تجيبون المويه", "هل المياه مفحوصة"], "en": ["is the water safe", "where does the water come from", "lab test"]},
+     "facts": [
+      ["a", "s", "تُعبأ مياه الشرب من محطات معتمدة، وتُفحص عينة من كل صهريج في مختبر كل {sample_days} على الأكثر.", "Drinking water is filled at approved stations, and a sample from each tanker is lab tested at least every {sample_days}."],
+      ["b", "c", "إذا لم تجتز العينة الفحص، يتوقف الصهريج عن العمل حتى تنجح إعادة الفحص.", "If a sample fails, the tanker stops working until a repeat test passes."],
+      ["c", "n", "اطلب من السائق بطاقة الجودة، ففيها اسم المحطة ووقت التعبئة وتاريخ آخر فحص.", "Ask the driver for the quality card. It lists the station, filling time and last test date."]
+     ]},
+    {"n": 2, "topic": "sanitizing", "title": {"ar": "تعقيم الصهاريج", "en": "Tanker sanitising"},
+     "aliases": {"ar": ["كل متى تنظفون الصهريج", "تعقيم الوايت", "الصهريج وسخ"], "en": ["how often is the tanker cleaned", "disinfection", "dirty tanker"]},
+     "facts": [
+      ["a", "s", "يُغسل صهريج مياه الشرب ويُعقم من الداخل كل {sanitize_days}، وبعد أي صيانة داخلية.", "Drinking water tankers are washed and sanitised inside every {sanitize_days} and after any internal repair."],
+      ["b", "c", "يُسجل تاريخ التعقيم في ملف الصهريج، ولا يستقبل طلبات إذا تجاوز المدة.", "The date is kept in the tanker's file. It takes no orders once the period has passed."]
+     ]},
+    {"n": 3, "topic": "transit", "title": {"ar": "سلامة المياه أثناء النقل", "en": "Water safety in transit"},
+     "aliases": {"ar": ["المويه جلست في الصهريج", "كم تبقى المياه صالحة", "الختم مفتوح"], "en": ["how long water stays in the tanker", "seal is broken", "contamination on the way"]},
+     "facts": [
+      ["a", "s", "يجب ألا تمر أكثر من {fill_to_delivery_hours} بين تعبئة مياه الشرب وتفريغها.", "No more than {fill_to_delivery_hours} may pass between filling drinking water and unloading it."],
+      ["b", "c", "تبقى الفتحات مغلقة بختم من المحطة حتى الوصول، ويُنظف الخرطوم قبل التوصيل وبعده.", "Openings stay sealed by the station until arrival, and the hose is cleaned before and after delivery."]
+     ]},
+    {"n": 4, "topic": "check_before", "title": {"ar": "الفحص قبل التفريغ", "en": "Checks before unloading"},
+     "aliases": {"ar": ["وش أشيك قبل التفريغ", "كيف أتأكد من المويه"], "en": ["what should I check", "inspect before unloading"]},
+     "facts": [
+      ["a", "p", "تأكد أن الختم سليم وأن النوع المكتوب على الصهريج يطابق طلبك.", "Check that the seal is intact and the type on the tanker matches your order."],
+      ["b", "p", "اطلب من السائق صب كمية قليلة في وعاء شفاف، ولاحظ اللون والرائحة.", "Ask the driver to pour a little into a clear container, and check its colour and smell."],
+      ["c", "c", "من حقك رفض التفريغ إذا كان الختم مكسورًا أو تغير لون المياه أو رائحتها، دون رسوم.", "You may refuse unloading at no cost if the seal is broken or the colour or smell is off."]
+     ]},
+    {"n": 5, "topic": "quality_report", "title": {"ar": "إذا لاحظت تغيرًا في المياه", "en": "If the water looks or smells wrong"},
+     "aliases": {"ar": ["ريحة المويه غريبة", "لون المويه متغير", "المويه عكرة", "طعمها مو طبيعي"], "en": ["water smells bad", "water is cloudy", "strange taste", "dirty water"]},
+     "facts": [
+      ["a", "s", "أوقف استخدام المياه فورًا وأبلغ من صفحة الطلب ببلاغ «جودة المياه».", "Stop using the water at once and send a “Water quality” report from the order page."],
+      ["b", "p", "أغلق محبس الخزان حتى لا تنتقل المياه إلى بقية المنزل.", "Close the tank valve so the water does not reach the rest of the house."],
+      ["c", "p", "احتفظ بعينة في عبوة نظيفة مغلقة، وصوّر الماء وبطاقة الجودة ولوحة الصهريج.", "Keep a sample in a clean sealed bottle, and photograph the water, the quality card and the tanker plate."],
+      ["d", "c", "يرد فريق السلامة خلال {safety_reply_hours}، ويتوقف الصهريج عن العمل حتى تظهر نتيجة الفحص.", "The safety team replies within {safety_reply_hours} and the tanker stops working until results are in."],
+      ["e", "c", "يُقبل بلاغ الجودة خلال {complaint_hours} من التوصيل.", "Quality reports are accepted within {complaint_hours} of delivery."]
+     ]},
+    {"n": 6, "topic": "quality_remedy", "title": {"ar": "حقك إذا ثبتت مشكلة الجودة", "en": "Your remedy for a confirmed quality problem"},
+     "aliases": {"ar": ["تعويض عن مويه ملوثة", "تبدلون المويه", "مين يدفع تنظيف الخزان"], "en": ["replace bad water", "refund for contaminated water", "who pays for cleaning the tank"]},
+     "facts": [
+      ["a", "s", "إذا ثبتت المشكلة، تختار بين صهريج بديل مجاني خلال {replace_hours} أو استرداد المبلغ كاملًا.", "If the problem is confirmed, you choose a free replacement within {replace_hours} or a full refund."],
+      ["b", "c", "يتحمل المزوّد سحب المياه غير السليمة وتنظيف خزانك.", "The provider pays for removing the bad water and cleaning your tank."]
+     ]},
+    {"n": 7, "topic": "leaks", "title": {"ar": "التسرب والانسكاب", "en": "Leaks and spills"},
+     "aliases": {"ar": ["الصهريج يسرب", "غرق الشارع", "الخرطوم يهرب مويه"], "en": ["tanker is leaking", "water spill", "hose is dripping"]},
+     "facts": [
+      ["a", "s", "إذا ظهر تسرب من الصهريج أو الخرطوم، يوقف السائق التفريغ ويصلحه قبل أن يكمل.", "If the tanker or hose leaks, the driver stops unloading and fixes it before carrying on."],
+      ["b", "p", "ابتعد عن المكان المبتل قرب الكهرباء، وصوّر التسرب وقراءة العداد.", "Stay clear of wet areas near electricity, and photograph the leak and the meter reading."],
+      ["c", "c", "لا تُحسب عليك المياه المتسربة، وتُخصم من الكمية المسلّمة.", "Leaked water is not charged to you. It is taken off the delivered quantity."]
+     ]},
+    {"n": 8, "topic": "home_tank", "title": {"ar": "العناية بخزان المنزل", "en": "Looking after your home tank"},
+     "aliases": {"ar": ["كل متى أنظف الخزان", "خزاني فيه رواسب", "أغسل الخزان"], "en": ["how often to clean my tank", "sediment in the tank", "tank maintenance"]},
+     "facts": [
+      ["a", "s", "ننصح بتنظيف خزان المنزل كل {tank_clean_months}، لأن الرواسب القديمة قد تغير لون المياه الجديدة.", "We advise cleaning the home tank every {tank_clean_months}, since old sediment can discolour fresh water."],
+      ["b", "p", "أحكم غطاء الخزان وافحص العوامة والفتحات قبل كل تعبئة.", "Keep the lid tight and check the float valve and openings before each fill."],
+      ["c", "c", "نظافة خزان المنزل مسؤولية صاحب العقار، ولا تدخل ضمن خدمة التوصيل.", "Keeping the home tank clean is the property owner's job and is not part of the delivery."]
+     ]}
+  ]
+}

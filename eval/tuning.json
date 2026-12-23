@@ -1,0 +1,138 @@
+{
+  "note": "Tuned on questions already seen. Round 2 was added only after its published score was frozen. The other settings were chosen by hand on the same data.",
+  "devHash": "697b945d35856b0a5f990892e7561df22fda61a4ad6afe45fb56e902c32244c4",
+  "round1Hash": "7c2046cd112eac6595b2fa4794a846f4e388a66cbac89ea32b3bd2daa78364e6",
+  "round2Hash": "e6a1134293119b1f04376c105d91d7f1fe1303b85b930c6a3bfd94809e5a2f8b",
+  "rows": {
+    "dev": 80,
+    "round1": 160,
+    "round2": 160
+  },
+  "examplesSampled": 738,
+  "chosen": {
+    "floor": 0.2,
+    "gap": 0
+  },
+  "grid": [
+    {
+      "floor": 0.2,
+      "gap": 0,
+      "dev": 80,
+      "round1": 154,
+      "round2": 142,
+      "examples": 596,
+      "refusals": 57,
+      "expired": 0
+    },
+    {
+      "floor": 0.2,
+      "gap": 0.03,
+      "dev": 80,
+      "round1": 152,
+      "round2": 142,
+      "examples": 592,
+      "refusals": 57,
+      "expired": 0
+    },
+    {
+      "floor": 0.2,
+      "gap": 0.06,
+      "dev": 80,
+      "round1": 152,
+      "round2": 139,
+      "examples": 580,
+      "refusals": 57,
+      "expired": 0
+    },
+    {
+      "floor": 0.25,
+      "gap": 0,
+      "dev": 80,
+      "round1": 154,
+      "round2": 142,
+      "examples": 595,
+      "refusals": 57,
+      "expired": 0
+    },
+    {
+      "floor": 0.25,
+      "gap": 0.03,
+      "dev": 80,
+      "round1": 152,
+      "round2": 142,
+      "examples": 591,
+      "refusals": 57,
+      "expired": 0
+    },
+    {
+      "floor": 0.25,
+      "gap": 0.06,
+      "dev": 80,
+      "round1": 152,
+      "round2": 139,
+      "examples": 579,
+      "refusals": 57,
+      "expired": 0
+    },
+    {
+      "floor": 0.3,
+      "gap": 0,
+      "dev": 80,
+      "round1": 154,
+      "round2": 142,
+      "examples": 593,
+      "refusals": 57,
+      "expired": 0
+    },
+    {
+      "floor": 0.3,
+      "gap": 0.03,
+      "dev": 80,
+      "round1": 152,
+      "round2": 142,
+      "examples": 589,
+      "refusals": 57,
+      "expired": 0
+    },
+    {
+      "floor": 0.3,
+      "gap": 0.06,
+      "dev": 80,
+      "round1": 152,
+      "round2": 139,
+      "examples": 579,
+      "refusals": 57,
+      "expired": 0
+    },
+    {
+      "floor": 0.35,
+      "gap": 0,
+      "dev": 80,
+      "round1": 154,
+      "round2": 140,
+      "examples": 587,
+      "refusals": 57,
+      "expired": 0
+    },
+    {
+      "floor": 0.35,
+      "gap": 0.03,
+      "dev": 80,
+      "round1": 152,
+      "round2": 140,
+      "examples": 583,
+      "refusals": 57,
+      "expired": 0
+    },
+    {
+      "floor": 0.35,
+      "gap": 0.06,
+      "dev": 80,
+      "round1": 152,
+      "round2": 138,
+      "examples": 575,
+      "refusals": 57,
+      "expired": 0
+    }
+  ]
+}
